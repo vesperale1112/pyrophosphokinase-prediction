@@ -1,0 +1,48 @@
+{
+  "sequence_identical": true,
+  "numbering_identical": true,
+  "n_residues": 158,
+  "n_heavy_atoms_matched": 1266,
+  "apo_vs_holo_benchmarks": {
+    "global_ca_rmsd": 1.8565,
+    "global_bb_rmsd": 1.8289,
+    "global_heavy_rmsd": 2.7816,
+    "rigid_core_ca_rmsd": 0.4422,
+    "pocket_motif_5_0A": {
+      "core_aligned_heavy_rmsd": 4.6428,
+      "core_aligned_bb_rmsd": 3.259,
+      "core_aligned_ca_rmsd": 3.3255,
+      "self_aligned_heavy_rmsd": 3.8201
+    },
+    "pocket_motif_4_5A": {
+      "core_aligned_heavy_rmsd": 4.5831,
+      "core_aligned_bb_rmsd": 2.9242,
+      "core_aligned_ca_rmsd": 2.9619,
+      "self_aligned_heavy_rmsd": 3.7482
+    },
+    "loop2": {
+      "core_aligned_heavy_rmsd": 5.5152,
+      "core_aligned_bb_rmsd": 4.6792,
+      "core_aligned_ca_rmsd": 4.702,
+      "self_aligned_heavy_rmsd": 3.0464
+    },
+    "loop3": {
+      "core_aligned_heavy_rmsd": 8.2638,
+      "core_aligned_bb_rmsd": 5.0862,
+      "core_aligned_ca_rmsd": 5.2421,
+      "self_aligned_heavy_rmsd": 4.9026
+    },
+    "pocket_extended": {
+      "core_aligned_heavy_rmsd": 6.2329,
+      "core_aligned_bb_rmsd": 4.2399,
+      "core_aligned_ca_rmsd": 4.3245,
+      "self_aligned_heavy_rmsd": 5.1342
+    }
+  },
+  "crystallographic_notes": [
+    "1HKA (1.50 A) and 3IP0 (0.89 A) share 100% identical mature sequence (residues 1-158, Thr1-Trp158; N-terminal Met1 of UniProt P26281 is cleaved).",
+    "3IP0 contains 1423 protein hydrogen ATOM records plus 42 hydrogen HETATM records. The pterin site contains AHHR (occ 0.45) and BHHS (occ 0.55).",
+    "Using altloc='occupancy' selects TRP89 altloc B (occ 0.51, 3.56 A from HHS, no clash) and ARG92 altloc A (occ 0.50, 2.65 A H-bond to HHS carboxyl), yielding clean Holo geometry.",
+    "Loop 2 and Loop 3 are more solvent-exposed in 1HKA and enclose HHS in 3IP0. See pocket_motif.json for core-aligned displacements."
+  ]
+}

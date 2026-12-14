@@ -1,0 +1,45 @@
+# Python bytecode & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Inference weights and local ensemble inputs, including compressed trajectories
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+/data/ensembles/*
+!/data/ensembles/README.md
+!/data/ensembles/*/
+/data/ensembles/*/*
+!/data/ensembles/*/.gitkeep
+!/data/ensembles/*/run_metadata.json
+
+# Only aligned receptors belong in the docking handoff
+/data/selected_for_docking/*/*
+!/data/selected_for_docking/*/.gitkeep
+!/data/selected_for_docking/*/*_sel[0-9][0-9]_*.pdb
+!/data/selected_for_docking/controls/*_control.pdb
+
+# Local previews, fpocket work files, and docking poses stay off Git
+/results/preview/
+/results/fpocket/*
+!/results/fpocket/.gitkeep
+!/results/fpocket/pocket_metrics.csv
+/results/docking/*
+!/results/docking/.gitkeep
+!/results/docking/docking_summary_template.csv
+!/results/docking/docking_summary.csv

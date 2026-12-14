@@ -1,0 +1,26 @@
+{
+  "model_id": "idpfold2",
+  "display_name": "IDPFold2",
+  "owner": "甘涵文",
+  "paradigm": "MSA-free Flow Matching + MoE",
+  "uses_msa": false,
+  "native_resolution": "CA-only + CG2ALL",
+  "sidechain_reconstructed_by": "CG2ALL",
+  "ligand_included_during_sampling": false,
+  "target_frames": 500,
+  "status": "pending",
+  "raw_generated_frames": null,
+  "valid_frames": null,
+  "filtered_out_frames": null,
+  "filter_criterion": "Sequence-only sampling of 500 conformations; MUST complete full-atom sidechain reconstruction via CG2ALL before submission",
+  "gpu_model": null,
+  "peak_vram_gb": null,
+  "total_runtime_seconds": null,
+  "avg_seconds_per_frame": null,
+  "random_seeds": [],
+  "model_version_or_weights": "IDPFold2 + CG2ALL",
+  "key_parameters": {
+    "cg2all_conversion_type": "CalphaBasedModel"
+  },
+  "notes": "Record runtime separately in notes if possible (IDPFold2 sampling vs CG2ALL reconstruction), and put combined total in total_runtime_seconds."
+}

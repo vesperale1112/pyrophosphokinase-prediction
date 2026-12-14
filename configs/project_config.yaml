@@ -1,0 +1,150 @@
+# ==============================================================================
+# Project Configuration: E. coli HPPK Cryptic Pocket Conformational Ensemble Study
+# Single source of truth for Stage 1 reference prep, Stage 3 analysis, and Stage 4 docking
+# ==============================================================================
+
+project:
+  name: "E. coli HPPK Cryptic Pocket Prediction & Docking"
+  protein_name: "6-hydroxymethyl-7,8-dihydropterin pyrophosphokinase (HPPK)"
+  uniprot_id: "P26281"
+  expected_length: 158
+  chain_id: "A"
+  apo_pdb_id: "1HKA"
+  holo_pdb_id: "3IP0"
+  ligand_resname: "HHS"
+  ligand_name: "6-carboxypterin"
+  # Official RCSB CCD canonical SMILES (neutral form; at pH 7.4 the 6-carboxyl is predominantly carboxylate)
+  ligand_smiles_neutral: "NC1=Nc2ncc(nc2C(=O)N1)C(O)=O"
+  ligand_smiles_ph74: "NC1=Nc2ncc(nc2C(=O)N1)C([O-])=O"
+
+paths:
+  raw_dir: "data/raw"
+  apo_raw_pdb: "data/raw/1HKA.pdb"
+  holo_raw_pdb: "data/raw/3IP0.pdb"
+  apo_clean_pdb: "data/raw/1HKA_clean.pdb"
+  holo_clean_pdb: "data/raw/3IP0_protein_clean.pdb"
+  fasta_file: "data/raw/HPPK.fasta"
+  ligand_crystal_pdb: "data/raw/HHS_crystal.pdb"
+  ligand_cif: "data/raw/HHS.cif"
+  ligand_ideal_sdf: "data/raw/HHS_ideal.sdf"
+  pocket_motif_json: "data/raw/pocket_motif.json"
+  reference_report_json: "data/raw/reference_report.json"
+  ensembles_dir: "data/ensembles"
+  selected_dir: "data/selected_for_docking"
+  controls_dir: "data/selected_for_docking/controls"
+  docking_manifest_csv: "data/selected_for_docking/manifest.csv"
+  results_dir: "results"
+  tables_dir: "results/tables"
+  clustering_dir: "results/clustering"
+  fpocket_dir: "results/fpocket"
+  docking_results_dir: "results/docking"
+
+# Verified crystallographic structural definitions (1-based PDB residue indices 1..158)
+# Rigid core = all 158 residues excluding catalytic flexible loops 1, 2, and 3 (127 residues; 1HKA vs 3IP0 CA RMSD = 0.442 A)
+# Pocket motif (5.0 A) = 14 residues within 5.0 A of crystal HHS (symmetry-aware heavy RMSD = 4.643 A)
+structure_definitions:
+  altloc_policy: "occupancy" # Highest occupancy (alphabetical tie-break): selects 3IP0 TRP89-B (0.51) & ARG92-A (0.50)
+  pocket_contact_cutoff_angstrom: 5.0
+  pocket_strict_cutoff_angstrom: 4.5
+  loop1_residues: [8, 9, 10, 11, 12, 13, 14, 15]
+  loop2_residues: [43, 44, 45, 46, 47, 48, 49, 50, 51, 52]
+  loop3_residues: [81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93]
+  # Residues with heavy atom <= 5.0 A to HHS in 3IP0 (auto-verified by 00_prepare_reference.py)
+  pocket_motif_residues: [8, 42, 43, 44, 45, 46, 53, 55, 89, 92, 95, 97, 121, 123]
+  # The rigid core is the complement of the three loops.
+  gate_residues: {trp: 89, leu: 45}
+
+# Canonical 6 models from plan.md (ordered for reports and tables)
+models:
+  - id: "alphafold3"
+    display_name: "AlphaFold3"
+    owner: "王玺然"
+    paradigm: "Static/Co-folding Baseline"
+    uses_msa: true
+    native_resolution: "all-atom"
+    target_frames: 25
+  - id: "bioemu2"
+    display_name: "BioEmu2"
+    owner: "王玺然"
+    paradigm: "All-atom Diffusion Equilibrium"
+    uses_msa: true
+    native_resolution: "all-atom"
+    target_frames: 500
+  - id: "atmos"
+    display_name: "ATMOS"
+    owner: "王玺然"
+    paradigm: "SSM All-atom Trajectory"
+    uses_msa: false
+    native_resolution: "all-atom"
+    target_frames: 500
+  - id: "af_cluster"
+    display_name: "AF-Cluster"
+    owner: "甘涵文"
+    paradigm: "MSA Clustering Perturbation"
+    uses_msa: true
+    native_resolution: "all-atom"
+    target_frames: 100
+  - id: "idpfold2"
+    display_name: "IDPFold2"
+    owner: "甘涵文"
+    paradigm: "MSA-free Flow Matching + MoE"
+    uses_msa: false
+    native_resolution: "CA + CG2ALL"
+    target_frames: 500
+  - id: "alphaflow"
+    display_name: "AlphaFlow"
+    owner: "成继来"
+    paradigm: "AF2-backbone Flow Matching"
+    uses_msa: true
+    native_resolution: "all-atom"
+    target_frames: 200
+
+# Stage 2/3 validation thresholds
+validation:
+  require_all_heavy_atoms: true
+  max_peptide_bond_cn_angstrom: 2.0 # Flag chain breaks where C(i)-N(i+1) > 2.0 A
+  max_ca_ca_angstrom: 4.5           # Flag severe backbone gaps where CA(i)-CA(i+1) > 4.5 A
+  min_core_fold_ca_rmsd_warning: 3.5 # Warn if rigid core CA RMSD > 3.5 A (possible unfolding)
+
+# Stage 3 analysis & selection parameters
+analysis:
+  random_seed: 42
+  # Holo-like hits use the two RMSD cutoffs and the same clash limit.
+  open_pocket_rmsd_strict_cutoff: 2.0   # Primary hit threshold: core-aligned pocket heavy RMSD to 3IP0 <= 2.0 A
+  open_pocket_rmsd_relaxed_cutoff: 2.5  # Secondary sensitivity threshold <= 2.5 A
+  max_global_ca_rmsd_valid: 5.0         # Exclude unfolded outliers from hit counts if global CA RMSD > 5.0 A
+  hhs_clash_cutoff_angstrom: 2.2        # Protein heavy atom < 2.2 A to aligned crystal HHS counts as steric clash
+  max_hhs_clashes: 2
+  hhs_contact_shell_min_angstrom: 2.8
+  hhs_contact_shell_max_angstrom: 5.5
+  cavity_grid_spacing_angstrom: 1.0
+  cavity_box_padding_angstrom: 3.5
+  cavity_max_dist_to_hhs_angstrom: 3.5
+  cavity_ray_radius_angstrom: 6.5
+  cavity_ray_cos_cutoff: 0.88
+  cavity_min_burial_fraction: 0.75
+  # Clustering & PCA
+  pca_n_components: 5
+  clustering_method: "kmedoids"         # Options: "kmedoids" or "hierarchical"
+  n_clusters_default: 5                 # Automatically clamped to min(n_clusters_default, n_valid_frames)
+  # fpocket settings
+  fpocket:
+    enabled: true
+    site_match_cutoff_angstrom: 4.5     # Match fpocket alpha spheres/atoms within 4.5 A of aligned crystal HHS
+    # Volume ranks candidates only. It does not separate the two controls in the expected direction.
+    n_workers: 4
+  # Equal-sample-size bootstrap subsampling (plan.md Stage 3.4)
+  bootstrap:
+    sample_size: 100
+    n_repeats: 100
+  # Representative conformation selection per model (plan.md Stage 3.5: Top 10/model)
+  selection:
+    total_per_model: 10
+    n_cluster_medoids: 3
+    n_best_pocket_rmsd: 4
+    n_best_pocket_geometry: 3           # Uses fpocket_volume if available, else hhs_cavity_grid_vol (with clash penalty)
+
+# Stage 4 molecular docking reference box (centered on 3IP0 HHS heavy centroid)
+docking:
+  box_size_angstrom: [20.0, 20.0, 20.0]
+  success_ligand_rmsd_angstrom: 2.0

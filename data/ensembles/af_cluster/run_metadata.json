@@ -1,0 +1,29 @@
+{
+  "model_id": "af_cluster",
+  "display_name": "AF-Cluster",
+  "owner": "甘涵文",
+  "paradigm": "MSA Clustering Perturbation",
+  "uses_msa": true,
+  "native_resolution": "all-atom",
+  "sidechain_reconstructed_by": null,
+  "ligand_included_during_sampling": false,
+  "target_frames": 100,
+  "status": "pending",
+  "raw_generated_frames": null,
+  "valid_frames": null,
+  "filtered_out_frames": null,
+  "filter_criterion": "MSA DBSCAN clustering -> AF2/ColabFold; filter unfolded low-pLDDT structures (e.g. mean pLDDT < 50)",
+  "gpu_model": null,
+  "peak_vram_gb": null,
+  "total_runtime_seconds": null,
+  "avg_seconds_per_frame": null,
+  "random_seeds": [],
+  "model_version_or_weights": "AF-Cluster + ColabFold/AF2",
+  "key_parameters": {
+    "dbscan_eps": null,
+    "dbscan_min_samples": null,
+    "num_clusters_found": null,
+    "plddt_cutoff": 50.0
+  },
+  "notes": "If cluster count > 100, sample 100 proportionally by cluster size; if < 100, take multiple AF2 models per cluster to reach 100."
+}

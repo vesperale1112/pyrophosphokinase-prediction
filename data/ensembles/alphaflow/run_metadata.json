@@ -1,0 +1,26 @@
+{
+  "model_id": "alphaflow",
+  "display_name": "AlphaFlow",
+  "owner": "成继来",
+  "paradigm": "AF2-backbone Flow Matching",
+  "uses_msa": true,
+  "native_resolution": "all-atom",
+  "sidechain_reconstructed_by": null,
+  "ligand_included_during_sampling": false,
+  "target_frames": 200,
+  "status": "pending",
+  "raw_generated_frames": null,
+  "valid_frames": null,
+  "filtered_out_frames": null,
+  "filter_criterion": "AlphaFlow-MD weights sampling 200 all-atom conformations",
+  "gpu_model": null,
+  "peak_vram_gb": null,
+  "total_runtime_seconds": null,
+  "avg_seconds_per_frame": null,
+  "random_seeds": [],
+  "model_version_or_weights": "AlphaFlow-MD",
+  "key_parameters": {
+    "num_steps": null
+  },
+  "notes": "Optional AlphaFlow-PDB comparison frames should be placed in a separate directory (e.g. data/ensembles/alphaflow_pdb/) rather than mixed with AlphaFlow-MD."
+}

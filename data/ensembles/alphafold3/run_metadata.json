@@ -1,0 +1,27 @@
+{
+  "model_id": "alphafold3",
+  "display_name": "AlphaFold3",
+  "owner": "王玺然",
+  "paradigm": "Static / Co-folding Baseline",
+  "uses_msa": true,
+  "native_resolution": "all-atom",
+  "sidechain_reconstructed_by": null,
+  "ligand_included_during_sampling": false,
+  "target_frames": 25,
+  "status": "pending",
+  "raw_generated_frames": null,
+  "valid_frames": null,
+  "filtered_out_frames": null,
+  "filter_criterion": "5 random seeds x 5 diffusion samples (Apo pure protein); highest-ranked structure also serves as ATMOS initial structure",
+  "gpu_model": null,
+  "peak_vram_gb": null,
+  "total_runtime_seconds": null,
+  "avg_seconds_per_frame": null,
+  "random_seeds": [],
+  "model_version_or_weights": "AlphaFold3",
+  "key_parameters": {
+    "num_seeds": 5,
+    "samples_per_seed": 5
+  },
+  "notes": "Confirm whether default Apo prediction biases toward 1HKA or 3IP0; record filename of top-ranked structure used as ATMOS starting point."
+}

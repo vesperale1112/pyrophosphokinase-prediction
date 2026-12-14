@@ -1,0 +1,28 @@
+{
+  "model_id": "atmos",
+  "display_name": "ATMOS",
+  "owner": "王玺然",
+  "paradigm": "SSM All-atom Continuous Trajectory",
+  "uses_msa": false,
+  "native_resolution": "all-atom",
+  "sidechain_reconstructed_by": null,
+  "ligand_included_during_sampling": false,
+  "target_frames": 500,
+  "status": "pending",
+  "raw_generated_frames": null,
+  "valid_frames": null,
+  "filtered_out_frames": null,
+  "filter_criterion": "5 independent random-seed trajectories x 100 frames starting from top-ranked AF3 Apo structure",
+  "gpu_model": null,
+  "peak_vram_gb": null,
+  "total_runtime_seconds": null,
+  "avg_seconds_per_frame": null,
+  "random_seeds": [],
+  "model_version_or_weights": "ATMOS",
+  "key_parameters": {
+    "num_trajectories": 5,
+    "frames_per_trajectory": 100,
+    "initial_structure": "AF3_top1_apo"
+  },
+  "notes": "If AF3 starting structure already resembles Holo (3IP0), run an additional 1HKA-initialized control group in a separate directory (e.g. data/ensembles/atmos_1hka_init/)."
+}

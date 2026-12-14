@@ -1,0 +1,3 @@
+model_id,frame_id,hhs_min_heavy_dist,hhs_clash_count,hhs_enclosure_contacts,hhs_burial_fraction,hhs_cavity_grid_vol,fpocket_status,fpocket_matched_id,fpocket_volume,fpocket_druggability,fpocket_score,fpocket_n_alpha_spheres,fpocket_hhs_overlap_pts
+control,1HKA_apo_control,2.5664,0,47,0.5383,76.0,matched,1,579.6,0.742,0.209,63,61
+control,3IP0_holo_control,2.6543,0,76,0.7783,208.0,matched,1,554.122,0.52,0.353,74,73
