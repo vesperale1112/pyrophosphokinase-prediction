@@ -23,7 +23,7 @@ from typing import Any
 import numpy as np
 import pandas as pd
 
-from utils_structure import (
+from utils.utils_structure import (
     extract_sequence_from_atoms,
     filter_protein_heavy,
     list_model_pdbs,

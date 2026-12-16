@@ -31,7 +31,7 @@ import numpy as np
 import pandas as pd
 from scipy.spatial.distance import cdist
 
-from utils_structure import (
+from utils.utils_structure import (
     align_by_residues,
     filter_protein_heavy,
     get_rigid_core_residues,

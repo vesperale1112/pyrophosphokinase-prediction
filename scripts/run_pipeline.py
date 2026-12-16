@@ -18,7 +18,7 @@ import argparse
 import importlib
 from pathlib import Path
 
-from utils_structure import list_model_pdbs, load_config, resolve_path
+from utils.utils_structure import list_model_pdbs, load_config, resolve_path
 
 
 def main() -> None:

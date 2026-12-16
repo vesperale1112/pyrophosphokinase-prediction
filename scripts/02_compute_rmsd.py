@@ -24,7 +24,7 @@ from typing import Any
 import numpy as np
 import pandas as pd
 
-from utils_structure import (
+from utils.utils_structure import (
     BACKBONE_ATOMS,
     align_by_residues,
     compute_radius_of_gyration,

@@ -27,7 +27,7 @@ from scipy.cluster.hierarchy import fcluster, linkage
 from scipy.spatial.distance import cdist, squareform
 from sklearn.decomposition import PCA
 
-from utils_structure import (
+from utils.utils_structure import (
     BACKBONE_ATOMS,
     align_by_residues,
     filter_protein_heavy,

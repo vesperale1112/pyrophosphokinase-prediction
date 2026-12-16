@@ -21,7 +21,7 @@ from typing import Any
 
 import numpy as np
 
-from utils_structure import (
+from utils.utils_structure import (
     BACKBONE_ATOMS,
     align_by_residues,
     compute_rmsd_coords,

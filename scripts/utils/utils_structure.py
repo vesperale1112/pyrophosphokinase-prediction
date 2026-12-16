@@ -6,12 +6,15 @@ All coordinate operations operate strictly on protein heavy atoms unless noted.
 
 from __future__ import annotations
 
+import io
 import json
+import warnings
 from pathlib import Path
 from typing import Any, Iterable
 
 import biotite.structure as struc
 import biotite.structure.io.pdb as pdb
+import biotite.structure.io.pdbx as pdbx
 import numpy as np
 import yaml
 
@@ -91,8 +94,8 @@ def compute_symmetry_aware_rmsd(
 
 
 def get_repo_root() -> Path:
-    """Return the repository root directory (parent of scripts/)."""
-    return Path(__file__).resolve().parent.parent
+    """Return the repository root directory (parent of scripts/utils/)."""
+    return Path(__file__).resolve().parent.parent.parent
 
 
 def load_config(config_path: str | Path | None = None) -> dict[str, Any]:
@@ -168,6 +171,58 @@ def load_structure_pdb(
         altloc=altloc,
         extra_fields=["b_factor", "occupancy"],
     )
+
+
+def load_structure_cif(
+    cif_source: str | Path | io.TextIOBase,
+    altloc: str = "occupancy",
+    model: int | None = None,
+    use_author_fields: bool = True,
+) -> struc.AtomArray:
+    """Load one mmCIF frame with b_factor and occupancy fields.
+
+    Parameters
+    ----------
+    cif_source : str, Path, or io.TextIOBase
+        Path to a `.cif` file or a text stream (e.g. `io.StringIO`).
+    altloc : {"first", "occupancy", "all"}, optional
+        Alternate location selection policy (default: `"occupancy"`).
+    model : int or None, optional
+        1-based model index to extract. When `None` (default), enforces a
+        single-model file to match `load_structure_pdb`.
+    use_author_fields : bool, optional
+        Prefer author residue/chain numbering (`auth_seq_id`, `auth_asym_id`)
+        when present (default: `True`).
+    """
+    source: Any = str(cif_source) if isinstance(cif_source, Path) else cif_source
+    cif_file = pdbx.CIFFile.read(source)
+    n_models = pdbx.get_model_count(cif_file)
+    if model is None:
+        if n_models != 1:
+            raise ValueError(f"expected_single_model(found_{n_models})")
+        target_model = 1
+    else:
+        if model < 1 or model > n_models:
+            raise ValueError(f"model_index_out_of_range(requested_{model},found_{n_models})")
+        target_model = model
+
+    with warnings.catch_warnings():
+        # AlphaFold3 mmCIFs provide label_comp_id/label_atom_id alongside auth_seq_id/auth_asym_id
+        warnings.filterwarnings(
+            "ignore",
+            message=r"Attribute 'auth_(comp|atom)_id' not found within 'atom_site' category.*",
+            category=UserWarning,
+        )
+        atoms = pdbx.get_structure(
+            cif_file,
+            model=target_model,
+            altloc=altloc,
+            extra_fields=["b_factor", "occupancy"],
+            use_author_fields=use_author_fields,
+        )
+    if isinstance(atoms, struc.AtomArrayStack):
+        atoms = atoms[0]
+    return atoms
 
 
 def filter_protein_heavy(
