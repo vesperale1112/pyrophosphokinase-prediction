@@ -21,7 +21,7 @@
 | --- | --- |
 | [data/raw/](data/raw/) | 两个原始 PDB、HHS 的 CCD 定义与理想结构、统一 FASTA、清洗结构、晶体配体、口袋定义和参考指标 |
 | [configs/project_config.yaml](configs/project_config.yaml) | 统一管理模型 ID、数量、残基、阈值、路径和筛选配额 |
-| [scripts/](scripts/) | `00` 重建基准，`01`–`05` 分步分析，`run_pipeline.py` 串联阶段 3，`utils_structure.py` 处理结构与对齐 |
+| [scripts/](scripts/) | `00` 重建基准，`01`–`05` 分步分析，`run_pipeline.py` 串联阶段 3，`utils/` 放通用结构工具（`utils_structure.py`）与格式转换脚本（如 `af3_cif_to_pdb.py`） |
 | [data/ensembles/](data/ensembles/) | 通过组内文件传输汇总原始帧。Git 只保留说明、占位和模型运行记录 |
 | [data/selected_for_docking/](data/selected_for_docking/) | 保留两个对照、六个模型目录、精选受体及来源清单 |
 | [results/](results/) | 保留正式汇总表和聚类输出。试跑、fpocket 工作文件和对接姿态只在本地使用 |

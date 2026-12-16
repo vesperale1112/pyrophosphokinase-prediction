@@ -8,20 +8,29 @@
   "sidechain_reconstructed_by": null,
   "ligand_included_during_sampling": false,
   "target_frames": 25,
-  "status": "pending",
-  "raw_generated_frames": null,
-  "valid_frames": null,
-  "filtered_out_frames": null,
+  "status": "completed",
+  "raw_generated_frames": 25,
+  "valid_frames": 25,
+  "filtered_out_frames": 0,
   "filter_criterion": "5 random seeds x 5 diffusion samples (Apo pure protein); highest-ranked structure also serves as ATMOS initial structure",
-  "gpu_model": null,
+  "gpu_model": "AlphaFold Server (Web)",
   "peak_vram_gb": null,
   "total_runtime_seconds": null,
   "avg_seconds_per_frame": null,
-  "random_seeds": [],
-  "model_version_or_weights": "AlphaFold3",
+  "random_seeds": [
+    42,
+    1,
+    99,
+    20,
+    888
+  ],
+  "model_version_or_weights": "AlphaFold3 (AlphaFold Server, version 3)",
   "key_parameters": {
     "num_seeds": 5,
-    "samples_per_seed": 5
+    "samples_per_seed": 5,
+    "use_structure_template": true,
+    "server_dialect": "alphafoldserver",
+    "server_version": 3
   },
-  "notes": "Confirm whether default Apo prediction biases toward 1HKA or 3IP0; record filename of top-ranked structure used as ATMOS starting point."
+  "notes": "Generated via AlphaFold Server web UI (5 jobs trial_1..trial_5, seeds 42/1/99/20/888 x 5 models = 25 Apo frames) and converted from mmCIF to PDB via scripts/utils/af3_cif_to_pdb.py (preserving pLDDT in B-factor). Frame mapping: 0001-0005 (trial_1, seed 42), 0006-0010 (trial_2, seed 1), 0011-0015 (trial_3, seed 99), 0016-0020 (trial_4, seed 20), 0021-0025 (trial_5, seed 888); see local source_manifest.csv. All 25 models tied at rounded ranking_score=0.92 (ptm=0.92, has_clash=0.0); among per-seed top-ranked model_0 structures, alphafold3_frame_0001.pdb (trial_1, seed 42, model_0, mean CA pLDDT 92.935) ranks highest and is designated as the ATMOS initial structure (overall highest mean CA pLDDT is alphafold3_frame_0002.pdb at 92.980). Strong Holo (3IP0) bias observed across 25/25 frames (pocket heavy RMSD to 3IP0: 0.670-1.232 A, median 0.778 A vs 1HKA: 4.510-4.759 A; TRP89 CA-HHS dist: 5.93-6.44 A; server template hits: 3hd2, 3kue, 1hq2, 3hcx), so ATMOS should additionally run a 1HKA-initialized control in data/ensembles/atmos_1hka_init/. peak_vram_gb and runtime fields are null because AlphaFold Server does not expose backend GPU/VRAM or queue-free inference timing."
 }
