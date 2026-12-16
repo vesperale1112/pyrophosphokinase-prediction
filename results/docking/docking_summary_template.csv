@@ -1,3 +1,3 @@
-docking_id,model_id,source_frame_id,vina_top1_affinity,vina_top1_ligand_rmsd,vina_best_rmsd_pose_rank,vina_best_ligand_rmsd,vina_best_rmsd_affinity,gnina_cnn_score,gnina_cnn_affinity,pose_success_lt2A,recovered_pi_stack_tyr53_phe123,recovered_hbonds_count,recovered_key_residues,notes
-1HKA_apo_control,control,1HKA_apo_control,,,,,,,,,,,,pending_negative_control
-3IP0_holo_control,control,3IP0_holo_control,,,,,,,,,,,,pending_positive_control_redocking
+docking_id,model_id,source_frame_id,vina_top1_affinity,vina_top1_ligand_rmsd,vina_best_rmsd_pose_rank,vina_best_ligand_rmsd,vina_best_rmsd_affinity,pose_success_lt2A,recovered_pi_stack_tyr53_phe123,recovered_hbonds_count,recovered_key_residues,notes
+1HKA_apo_control,control,1HKA_apo_control,,,,,,,,,,pending_negative_control
+3IP0_holo_control,control,3IP0_holo_control,,,,,,,,,,pending_positive_control_redocking

@@ -19,11 +19,11 @@
 
 ### 2. 单个 PDB 文件硬性验收标准
 1. **格式**：标准单模型 PDB（若模型原生输出 `.cif`、多模型 `.pdb` 或 `.xtc`/`.dcd` 轨迹，须先拆分为逐帧单模型 `.pdb`）。
-2. **链与编号**：单条蛋白链（建议链 ID 为 `A`），残基编号严格连续为 **`1` 至 `158`**（1-based，禁止 0-based 从 `0` 开始），不得有插入码。单链可使用其他链名，分析时统一为 A。
+2. **链与编号**：单条蛋白链，**链 ID 必须设为 `A`**，残基编号严格连续为 **`1` 至 `158`**（1-based，禁止 0-based 从 `0` 开始），不得有插入码。
 3. **序列一致**：由 Cα 解析出的氨基酸序列必须与 `HPPK.fasta` 100% 逐位一致。
 4. **标准重原子**：必须包含全部 **1266 个**标准非氢重原子（完整主链和侧链，各原子仅出现一次；显式氢原子与 C 端 `OXT` 有或无均可，分析脚本会自动统一过滤为 1266 重原子）。
 5. **几何连续性**：任意相邻残基肽键距离 $d(\mathrm{C}_i, \mathrm{N}_{i+1}) \le 2.0\text{ \AA}$ 且 $d(\mathrm{C}\alpha_i, \mathrm{C}\alpha_{i+1}) \le 4.5\text{ \AA}$，无 `NaN`/`Inf` 坐标。
-6. **pLDDT 字段（若模型输出）**：保留在 PDB B-factor 列中（0–100 或 0–1 均可）。脚本按 Cα 计算均值，整列均为 0 或均为 1 时留空。没有置信度时统一填 0.00，避免将普通 B 因子误读为 pLDDT（数值范围本身不能证明字段含义）。
+6. **pLDDT 字段（若模型输出）**：**统一按 `0–100` 标度**保留在 PDB B-factor 列中（若原始输出为 `0–1`，交付前先乘 `100`）。脚本按 Cα 计算均值，整列均为 0 或均为 1 时留空。没有置信度时统一填 `0.00`，避免将普通 B 因子误读为 pLDDT（数值范围本身不能证明字段含义）。
 
 ---
 
@@ -35,7 +35,7 @@
 | `bioemu2` | 王玺然 | **500** | 纯蛋白 Apo 全原子平衡采样 500 帧。*(可选加分)* 若额外运行带 `HHS` 的诱导契合对照，请另存到 `data/ensembles/bioemu2_holo/`，勿混入主 500 帧。 |
 | `atmos` | 王玺然 | **500** | 以 `alphafold3` 排名第 1 的 Apo 预测结构为起点，**必须拆分为 5 条独立随机种子轨迹 × 每条 100 帧**（避免单条轨迹陷入 Apo 势阱），按顺序编号 `atmos_frame_0001.pdb`–`0500.pdb`（建议在 `run_metadata.json` 中记录每 100 帧对应的种子）。若 AF3 起点本身已偏 Holo，另开目录 `data/ensembles/atmos_1hka_init/` 补跑一组以 `data/raw/1HKA_clean.pdb` 为起点的对照。 |
 | `af_cluster` | 甘涵文 | **100** | MSA → DBSCAN 聚类 → 批量跑 AF2/ColabFold。若有效簇数 > 100，按簇大小抽样取 100 个；若不足 100，每簇多取 AF2 models 补齐至 100。**预先过滤**明显解折叠的低 pLDDT 垃圾结构（如均值 pLDDT < 50），并将过滤前/后数量如实写入 `run_metadata.json`。 |
-| `idpfold2` | 甘涵文 | **500** | 纯序列无 MSA 采样 500 帧。**硬性要求：必须通过 `CG2ALL` 完成全原子侧链重建后才能交付！** 仅含 Cα 的 PDB 无法计算侧链 Pocket RMSD、fpocket 与分子对接，会被质检脚本直接拒绝。建议在 `notes` 中分别备注 IDPFold2 采样耗时与 CG2ALL 重建耗时，并在 `total_runtime_seconds` 中填写总耗时。 |
+| `idpfold2` | 甘涵文 | **500** | 纯序列无 MSA 采样 500 帧。**硬性要求：必须通过 `CG2ALL` 完成全原子侧链重建后才能交付！** 仅含 Cα 的 PDB 无法计算侧链 Pocket RMSD、fpocket 与分子对接，会被质检脚本直接拒绝。若个别重建帧因肽键断裂等原因未通过质检，直接剔除后连续重排编号，并在 `run_metadata.json` 如实填写 `raw_generated_frames`、`filtered_out_frames` 与 `valid_frames`。在 `notes` 中分别备注 IDPFold2 采样耗时与 CG2ALL 重建耗时，并在 `total_runtime_seconds` 中填写总耗时。 |
 | `alphaflow` | 成继来 | **200** | 优先使用 **`AlphaFlow-MD`** 权重采样 200 帧全原子构象。*(可选对比)* 若附带 `AlphaFlow-PDB` 权重采样，请另存 `data/ensembles/alphaflow_pdb/`，勿混入主目录。 |
 
 ---
@@ -63,4 +63,4 @@
 | `status` | 正式交付完成后改为 `completed` |
 
 ### 第三步：整理打包并交付给汇总负责人（王玺然）
-全量采样完成并 100% 通过 `01_validate_ensembles.py` 后，请严格按照 **[02b. 预测构象整理与汇总交付指南](02b_ensemble_handoff_guide.md)** 整理目录树、生成 `sha256sums.txt`、打包为顶层 `<model_id>/` 的压缩包发给王玺然，并遵守 Git 边界（仅同步 `run_metadata.json`，试车帧勿重复计数，组员不要用全组汇总命令覆盖发布正式结果）。
+全量采样完成并 100% 通过 `01_validate_ensembles.py` 后，请严格按照 **[02b. 预测构象整理与汇总交付指南](02b_ensemble_handoff_guide.md)** 整理目录树、生成 `sha256sums.txt`、打包为顶层 `<model_id>/` 的压缩包发给王玺然；Git **只提交**本模型的 `run_metadata.json`（不提交任何 `.pdb` 或压缩包，试车帧勿重复计数，组员不要用全组汇总命令覆盖发布正式结果）。

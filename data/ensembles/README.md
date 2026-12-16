@@ -18,6 +18,6 @@
 | `idpfold2/` | IDPFold2 + CG2ALL | 甘涵文 | 500 | `idpfold2_frame_0001.pdb` |
 | `alphaflow/` | AlphaFlow-MD | 成继来 | 200 | `alphaflow_frame_0001.pdb` |
 
-> 详细交付验收标准（单蛋白链，建议 `A`、残基编号 `1–158`、全原子含侧链、Smoke Test 检查项等）请见 [docs/02_model_sampling_spec.md](../../docs/02_model_sampling_spec.md)。
+> 详细交付验收标准（单蛋白链、链 ID 必须为 `A`、残基编号 `1–158`、全原子含侧链、Smoke Test 检查项等）请见 [docs/02_model_sampling_spec.md](../../docs/02_model_sampling_spec.md)。
 >
-> **向汇总负责人（王玺然）整理打包与发包操作步骤**（压缩包目录树、`sha256sums.txt` 校验、`source_manifest.csv`、打包命令与 Git 边界）请直接按 [docs/02b_ensemble_handoff_guide.md](../../docs/02b_ensemble_handoff_guide.md) 执行。
+> **向汇总负责人（王玺然）整理打包与发包操作步骤**（`.tar.gz` 压缩包目录树、`source_manifest.csv`、`sha256sums.txt`、打包命令与 Git 边界）请直接按 [docs/02b_ensemble_handoff_guide.md](../../docs/02b_ensemble_handoff_guide.md) 执行。

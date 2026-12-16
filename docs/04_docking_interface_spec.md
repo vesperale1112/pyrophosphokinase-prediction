@@ -23,8 +23,8 @@
 - **官方 SMILES 与质子化建议**：
   - 中性形式（RCSB CCD）：`NC1=Nc2ncc(nc2C(=O)N1)C(O)=O`（`C7 H5 N5 O3`，MW 207.15）
   - 本组 pH 7.4 对接采用的羧酸根形式（记录为统一质子化假设）：`NC1=Nc2ncc(nc2C(=O)N1)C([O-])=O`
-- **准备步骤**：由 SMILES（使用 RDKit ETKDG / Open Babel / Meeko）从头生成无偏 3D 构象，完成加氢（pH 7.4）、Gasteiger 电荷分配与可旋转键设置，导出 `.pdbqt`（供 AutoDock Vina）和 `.sdf`（若配合 GNINA 互证）。
-- **受体准备**：对本批清单中的蛋白 PDB 统一加极性氢并计算电荷转为 `.pdbqt`（如 `meeko` / `prepare_receptor4.py` / `obabel`），**保持坐标不变（禁止重新平移居中）**。
+- **准备步骤**：由 pH 7.4 羧酸根 SMILES 使用 **RDKit（ETKDG）+ Meeko** 从头生成无偏 3D 构象，完成加氢、Gasteiger 电荷分配与可旋转键设置，导出 `.pdbqt`（供 AutoDock Vina）。
+- **受体准备**：对本批清单中的蛋白 PDB 统一使用 **Meeko** 加极性氢并计算电荷转为 `.pdbqt`，**保持坐标不变（禁止重新平移居中）**。
 
 ---
 
@@ -41,7 +41,7 @@ size_y:   20.0
 size_z:   20.0
 ```
 
-> 推荐工具：**AutoDock Vina**（如 `exhaustiveness = 16` 或 `32`，`num_modes = 9`），有条件可配合 **GNINA**（输出 `CNNscore` / `CNNaffinity`）交叉验证。
+> 统一对接工具与参数：**AutoDock Vina**，固定设置 `exhaustiveness = 32`、`num_modes = 9`（仅用 AutoDock Vina，不运行 GNINA）。
 
 ---
 
@@ -52,9 +52,9 @@ size_z:   20.0
 - **阴性对照 (`1HKA_apo_control.pdb`)**：记录打分、姿态偏差和关键互作，比较缺少环包覆时的表现。即使 Apo 也能复现晶体姿态，仍按实测值报告，讨论对照的区分能力。
 
 ### 2. 三项定量与定性判定指标
-1. **对接打分**：Top-1 姿态的 Vina Affinity (`kcal/mol`)，及可选 GNINA `CNNscore` / `CNNaffinity`（也可同时记录 Best-RMSD 姿态的对应打分）。
+1. **对接打分**：Top-1 姿态的 Vina Affinity (`kcal/mol`)，同时记录所有 9 个姿态中 Best-RMSD 姿态对应的 Vina Affinity。
 2. **配体姿态 RMSD（Ligand Heavy-atom RMSD）**：由于受体已统一对齐至 `3IP0` 坐标系，直接计算对接所得 `HHS` 姿态与 `data/raw/HHS_crystal.pdb` 的**非拟合（in-place）重原子 RMSD**（注意处理羧基 `O6A`/`O6B` 氧原子对称性，推荐 `spyrmsd` 或 RDKit `CalcRMS` 对称匹配）。**< 2.0 Å 判定为成功复现晶体结合模式**。
-3. **关键非共价互作恢复**（使用 PLIP 或 PyMOL 检查，对照 `3IP0` 真值互作）：
+3. **关键非共价互作恢复**（统一使用 **PyMOL** 检查，对照 `3IP0` 真值互作）：
    - 芳香 π–π 堆积：**`TYR 53`**、**`PHE 123`**
    - 关键氢键/盐桥：**`THR 42`**、**`PRO 43`**（主链 O）、**`ASN 55`**、**`ASP 95`**、**`ARG 92`**（Loop 3 关键门控残基）
    - 疏水封盖接触：**`LEU 45`**（Loop 2）、**`TRP 89`**（Loop 3）
@@ -77,8 +77,6 @@ size_z:   20.0
 | `vina_best_rmsd_pose_rank` | int | 9 个姿态中 Ligand RMSD 最小者的排名（1–9） |
 | `vina_best_ligand_rmsd` | float | 所有姿态中的最小 Ligand 重原子 RMSD（Å） |
 | `vina_best_rmsd_affinity` | float | 最小 RMSD 姿态对应的 Vina Affinity（kcal/mol） |
-| `gnina_cnn_score` | float | *(可选)* GNINA CNNscore（0–1），未跑留空 |
-| `gnina_cnn_affinity` | float | *(可选)* GNINA CNNaffinity，未跑留空 |
 | `pose_success_lt2A` | bool | `vina_top1_ligand_rmsd < 2.0`（固定用 Top-1，其他姿态单列） |
 | `recovered_pi_stack_tyr53_phe123` | int | 恢复的芳香堆积数（0 / 1 / 2） |
 | `recovered_hbonds_count` | int | 恢复的 `3IP0` 关键氢键数（对照 THR42/PRO43/ASN55/ARG92/ASP95） |

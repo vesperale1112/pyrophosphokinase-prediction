@@ -12,7 +12,7 @@
 ## 一、交付压缩包规范与目录树契约（必须严格遵守）
 
 ### 1. 压缩包命名格式
-推荐使用 `.tar.gz`（Windows 环境可用 `.zip`），命名格式：
+统一使用 **`.tar.gz`**（Windows 10/11、macOS、Linux 均自带 `tar` 命令，不使用 `.zip`），命名格式：
 
 ```text
 <model_id>_<负责人拼音>_<YYYYMMDD>.tar.gz
@@ -34,9 +34,8 @@
 ├── ...
 ├── <model_id>_frame_NNNN.pdb      # [必须] NNNN = 本批交付的全部有效帧数（无跳号、无 0000）
 ├── run_metadata.json              # [必须] 基于仓库原模板填完，status="completed"
-├── sha256sums.txt                 # [必须] 包内全部 .pdb 与 run_metadata.json 的 SHA256 校验清单
-├── source_manifest.csv            # [推荐] 帧号与原始输出/簇/种子/pLDDT 的溯源对照表
-└── validation_report.csv          # [推荐] 发包前 01_validate_ensembles.py 的质检结果副本
+├── source_manifest.csv            # [必须] 固定 7 列溯源对照表（见第二节第 3 项）
+└── sha256sums.txt                 # [必须] 以上全部文件的 SHA256 校验清单
 ```
 
 > **为什么顶层必须是 `<model_id>/`？** 王玺然收到后会在仓库根目录直接执行 `tar -xzf <archive>.tar.gz -C data/ensembles/`，确保文件直接落到 `data/ensembles/<model_id>/` 下。
@@ -57,14 +56,14 @@
 ### 1. 单个 PDB 文件验收清单
 - **文件名**：严格匹配正则 `^{model_id}_frame_(?!0000)[0-9]{4}\.pdb$`（4 位零填充，从 `0001` 开始连续编号；若有剔除帧，须在发包前重排为连续编号）。
 - **单模型单文件**：每个 `.pdb` 仅含 1 个模型（禁止 `MODEL 1 ... ENDMDL MODEL 2 ...`；原始 `.cif`、多模型 `.pdb` 或 `.xtc`/`.dcd` 轨迹须先拆帧）。
-- **单链与纯净蛋白**：单条蛋白链（建议链 ID 统一设为 `A`），无插入码（`ins_code == ""`），不含 `HHS` 等任何配体、离子或水分子。
+- **单链与纯净蛋白**：单条蛋白链，**链 ID 必须统一设为 `A`**，无插入码（`ins_code == ""`），不含 `HHS` 等任何配体、离子或水分子。
 - **序列与编号**：与 [data/raw/HPPK.fasta](../data/raw/HPPK.fasta) **100% 逐位一致**（**158 aa**，首残基 `THR 1`，末残基 `TRP 158`，**不含起始 `MET`**）；残基编号严格连续为 **`1..158`**（1-based，禁止 0-based `0..157`）。
 - **完整 1266 个标准重原子**：必须包含全部 1266 个标准蛋白非氢重原子，无缺失侧链、无重复重原子、无非标准重原子名（显式氢 `H`/`D` 与末端 `OXT` 有无均可，脚本会自动统一剔除）。
   - *常见坑（残基名）*：若重建或优化工具（如 CG2ALL / OpenMM / AMBER / CHARMM）输出了 `HSD`/`HSE`/`HSP`/`HID`/`HIE`/`HIP` 或 `CYX`/`CYM` 等非标准三字母残基名，Biotite 的 `filter_amino_acids` 会直接过滤掉这些残基导致质检失败。请先统一规范为标准 PDB 残基名（`HIS`、`CYS` 等）。
 - **骨架连续且坐标有效**：相邻残基肽键 $d(\mathrm{C}_i, \mathrm{N}_{i+1}) \le 2.0\text{ \AA}$ 且 $d(\mathrm{C}\alpha_i, \mathrm{C}\alpha_{i+1}) \le 4.5\text{ \AA}$，无 `NaN`/`Inf` 坐标。
 - **B-factor / pLDDT 约定**：
-  - 模型原生输出逐残基 pLDDT（如 `af_cluster`）：保留在 B-factor 列（0–100 或 0–1 均可，脚本自动归一化为 0–100）。
-  - 模型无置信度输出（如 `idpfold2` 经 CG2ALL 重建后、`alphaflow` 无 pLDDT 时）：将 B-factor 统一置为 **`0.00`**，避免脚本将无关 B-factor 误读为 pLDDT。
+  - 模型原生输出逐残基 pLDDT（如 `af_cluster`）：**统一按 `0–100` 标度**保留在 B-factor 列（若原始工具输出为 `0–1`，发包前先乘 `100` 转为 `0–100`）。
+  - 模型无置信度输出（如 `idpfold2` 经 CG2ALL 重建后、`alphaflow` 无 pLDDT 时）：将 B-factor **统一置为 `0.00`**，避免脚本将无关 B-factor 误读为 pLDDT。
 
 ### 2. `run_metadata.json` 强约束（直接影响报告表 1 效率指标）
 - 请直接基于仓库中对应目录的 `data/ensembles/<model_id>/run_metadata.json` 模板修改，保留所有原始字段名（已完成填写的参考样例见 [data/ensembles/alphafold3/run_metadata.json](../data/ensembles/alphafold3/run_metadata.json)）。
@@ -75,8 +74,8 @@
   - `gpu_model`、`peak_vram_gb`、`total_runtime_seconds`、`avg_seconds_per_frame`：如实填写实测值；未测得的字段保持 `null`，**严禁估算或编造**。多卡或含预处理/重建耗时时在 `notes` 中写明统计口径。
   - `random_seeds`、`model_version_or_weights`、`key_parameters`、`notes`：填写实际种子、权重/版本、关键超参、过滤规则与分段耗时。
 
-### 3. 推荐附带的 `source_manifest.csv`
-参考 `alphafold3` 的溯源做法，建议在 `<model_id>/` 内附带一份 `source_manifest.csv`（非 `.pdb`，不影响流水线读取），记录每一帧的原始来源，方便后续排查异常帧或在报告中追查代表构象来源。推荐列示例如下（按模型增减列即可）：
+### 3. 必须附带的 `source_manifest.csv`（固定 7 列格式）
+在 `<model_id>/` 内必须附带 `source_manifest.csv`（非 `.pdb`，不影响流水线读取），用于记录每一帧的原始来源。请严格使用以下 7 列固定表头（无 pLDDT 的模型将 `mean_ca_plddt` 留空即可）：
 
 ```csv
 frame_id,output_pdb,source_file,seed_or_cluster,model_index,mean_ca_plddt,notes
@@ -89,9 +88,9 @@ af_cluster_frame_0001,af_cluster_frame_0001.pdb,EX_001_unrelaxed_rank_001.pdb,cl
 
 | `model_id` | 负责人 | 目标帧数 | 整理与打包必查项 |
 | :--- | :--- | :---: | :--- |
-| `af_cluster` | 甘涵文 | **100** | 先过滤明显解折叠的低 pLDDT 垃圾结构（如均值 pLDDT < 50），再对保留下来的合格帧**连续编号** `af_cluster_frame_0001.pdb`–`0100.pdb`；B-factor 保留 AF2/ColabFold 的 pLDDT；`run_metadata.json` 如实填写 `dbscan_eps`、`dbscan_min_samples`、`num_clusters_found`、`plddt_cutoff` 及过滤前后数量。 |
-| `idpfold2` | 甘涵文 | **500** | **必须先经 `CG2ALL` 完成全原子侧链重建**（全部 1266 标准重原子），严禁提交 Cα-only PDB；检查并修正非标准残基名；B-factor 统一置 `0.00`；若个别重建帧出现肽键断裂（`chain_break_cn`）请剔除并补采或连续重排编号；`notes` 中分列 IDPFold2 采样耗时与 CG2ALL 重建耗时，`total_runtime_seconds` 填总耗时。 |
-| `alphaflow` | 成继来 | **200** | 主包 `alphaflow/` **只放 `AlphaFlow-MD` 权重**结果并拆成单模型逐帧 `alphaflow_frame_0001.pdb`–`0200.pdb`；无 pLDDT 时 B-factor 统一置 `0.00`；`key_parameters` 写清 `num_steps` 等参数；如有 `AlphaFlow-PDB` 对照，请单独打包为 `alphaflow_pdb_<owner>_<date>.tar.gz`。 |
+| `af_cluster` | 甘涵文 | **100** | 先过滤明显解折叠的低 pLDDT 垃圾结构（如均值 pLDDT < 50），再对保留下来的合格帧**连续编号** `af_cluster_frame_0001.pdb`–`NNNN.pdb`；链 ID 设为 `A`；B-factor 按 `0–100` 保留 AF2/ColabFold 的 pLDDT；`run_metadata.json` 如实填写 `dbscan_eps`、`dbscan_min_samples`、`num_clusters_found`、`plddt_cutoff` 及过滤前后数量。 |
+| `idpfold2` | 甘涵文 | **500** | **必须先经 `CG2ALL` 完成全原子侧链重建**（全部 1266 标准重原子），严禁提交 Cα-only PDB；链 ID 设为 `A`，检查并修正非标准残基名；B-factor 统一置 `0.00`；若个别重建帧出现肽键断裂（`chain_break_cn`）等质检失败项，**直接剔除并将剩余合格帧重新连续编号**为 `idpfold2_frame_0001.pdb`–`NNNN.pdb`，在 `run_metadata.json` 中如实填写 `raw_generated_frames`、`filtered_out_frames` 与 `valid_frames`；`notes` 中分列 IDPFold2 采样耗时与 CG2ALL 重建耗时，`total_runtime_seconds` 填总耗时。 |
+| `alphaflow` | 成继来 | **200** | 主包 `alphaflow/` **只放 `AlphaFlow-MD` 权重**结果并拆成单模型逐帧 `alphaflow_frame_0001.pdb`–`0200.pdb`；链 ID 设为 `A`，无 pLDDT 时 B-factor 统一置 `0.00`；`key_parameters` 写清 `num_steps` 等参数；如有 `AlphaFlow-PDB` 对照，请单独打包为 `alphaflow_pdb_<owner>_<date>.tar.gz`。 |
 
 > 更完整的采样细节与实验设计要求见 [02_model_sampling_spec.md](02_model_sampling_spec.md)。
 
@@ -99,7 +98,7 @@ af_cluster_frame_0001,af_cluster_frame_0001.pdb,EX_001_unrelaxed_rank_001.pdb,cl
 
 ## 四、AI Agent 标准发包执行步骤（可直接照抄执行）
 
-请先将整理好的单帧 `.pdb`、填写完毕的 `run_metadata.json`（及可选 `source_manifest.csv`）放入本地仓库对应目录 `data/ensembles/<model_id>/`，并确认该目录内**没有旧试车帧或其他多余 `.pdb`**。
+请先将整理好的单帧 `.pdb`、填写完毕的 `run_metadata.json` 和 `source_manifest.csv` 放入本地仓库对应目录 `data/ensembles/<model_id>/`，并确认该目录内**没有旧试车帧或其他多余 `.pdb`**。若在未安装本仓库环境的远程 GPU 算力机上采样，**必须先同步到已克隆本仓库且具备 `dev` 环境的机器上完成以下步骤 1–3 后再发包**（不接受未跑质检的半成品包）。
 
 ### 步骤 1：运行官方质检（必须 100% 通过）
 
@@ -111,10 +110,10 @@ python scripts/01_validate_ensembles.py --models af_cluster
 ```
 
 **验收通过标准**（缺一不可）：
-1. 控制台打印 `[validate] af_cluster  : N/N valid all-atom structures`（`N == 预期交付帧数`，不允许 `98/100` 带病发包）。
+1. 控制台打印 `[validate] af_cluster  : N/N valid all-atom structures`（`N == 预期交付帧数`，不允许 `98/100` 带病发包；若存在失败帧，先剔除并连续重排编号后重跑本步骤直到 `N/N` 全过）。
 2. 检查 `results/preview/tables/validation_report.csv`：所有行 `is_valid` 均为 `True`，`issues` 列全部为空。
 
-### 步骤 2：单模型预览校验元数据耦合（推荐）
+### 步骤 2：单模型预览校验元数据耦合（必做）
 
 ```bash
 python scripts/run_pipeline.py --models af_cluster --skip-fpocket --no-export
@@ -126,12 +125,9 @@ python scripts/run_pipeline.py --models af_cluster --skip-fpocket --no-export
 - `total_runtime_seconds` 和 `valid_frames_per_min` 不为 `NaN`（若确有计时）；
 - `best_pocket_rmsd_3ip0`、`best_global_ca_rmsd_3ip0` 数值合理（无异常折叠灾难）。
 
-> **若远程 GPU 算力机未克隆本仓库 / 无法安装 `dev` 环境**：
-> 请先按第一、二节规则在算力机整理好目录，同步到已克隆本仓库的机器跑完步骤 1–2 后再打包发送；如实在只能从算力机直接发包，请先用轻量脚本核对：单模型、158 aa（`THR 1`–`TRP 158`）、每帧恰好 1266 标准重原子、无 `NaN`、命名连续、JSON 合法，并在交接消息中明确标注“**尚未在本地跑 `01_validate_ensembles.py`**”。
-
 ### 步骤 3：核对 JSON、生成校验和并打包
 
-在仓库根目录执行（按需替换 `MODEL` 和 `OWNER`）：
+在仓库根目录执行（按需替换 `MODEL` 和 `OWNER`；`validation_report.csv` 仅本地核对，**无需放进交付包**，王玺然收包后会独立重跑质检）：
 
 ```bash
 MODEL=af_cluster
@@ -142,52 +138,49 @@ ARCHIVE="${MODEL}_${OWNER}_${DATE}.tar.gz"
 # 1) 校验 run_metadata.json 语法合法
 python -m json.tool "data/ensembles/${MODEL}/run_metadata.json" > /dev/null
 
-# 2) （推荐）把本次质检表副本放入交付包，便于接收方留档核对
-cp results/preview/tables/validation_report.csv "data/ensembles/${MODEL}/validation_report.csv"
-
-# 3) 生成 SHA256 校验清单（macOS 若无 sha256sum 可改用 shasum -a 256）
+# 2) 生成 SHA256 校验清单（覆盖包内全部正式文件；macOS 若无 sha256sum 可用 shasum -a 256）
 (
   cd "data/ensembles/${MODEL}"
-  sha256sum ${MODEL}_frame_*.pdb run_metadata.json > sha256sums.txt
+  sha256sum ${MODEL}_frame_*.pdb run_metadata.json source_manifest.csv > sha256sums.txt
 )
 
-# 4) 从 data/ensembles/ 打包，保证解压后顶层目录恰好是 <model_id>/
+# 3) 从 data/ensembles/ 打包为 .tar.gz，保证解压后顶层目录恰好是 <model_id>/
 tar -czf "${ARCHIVE}" -C data/ensembles \
   --exclude='.gitkeep' \
   --exclude='.DS_Store' \
   --exclude='__pycache__' \
   "${MODEL}"
 
-# 5) 发包前自查压缩包结构与 PDB 数量
+# 4) 发包前自查压缩包结构与 PDB 数量
 tar -tzf "${ARCHIVE}" | head -n 15
 echo "PDB count in archive:"
 tar -tzf "${ARCHIVE}" | grep -c '\.pdb$'
 ```
 
-若使用 `.zip` 打包（同样确保顶层目录是 `<model_id>/`）：
-
-```bash
-(cd data/ensembles && zip -r "../../${MODEL}_${OWNER}_${DATE}.zip" "${MODEL}" -x "*/.gitkeep" "*/.DS_Store")
-```
-
-发包自查通过的标志：`tar -tzf`（或 `unzip -l`）输出的前几行形如 `af_cluster/af_cluster_frame_0001.pdb`、`af_cluster/run_metadata.json`、`af_cluster/sha256sums.txt`，且 `.pdb` 计数与 `run_metadata.json` 中的 `valid_frames` 完全一致。
+发包自查通过的标志：`tar -tzf` 输出包含 `<model_id>/<model_id>_frame_0001.pdb`、`<model_id>/run_metadata.json`、`<model_id>/source_manifest.csv`、`<model_id>/sha256sums.txt`，且 `.pdb` 计数与 `run_metadata.json` 中的 `valid_frames` 完全一致。
 
 ---
 
-## 五、交付通道与 Git 边界（切勿误提交大文件）
+## 五、统一交付规则（唯一流程，切勿误提交大文件）
 
-1. **大文件通道（发给王玺然）**：将 `<model_id>_<owner>_<YYYYMMDD>.tar.gz`（或 `.zip`）通过网盘 / 微信 / 校内文件传输发给王玺然，并附上一段简短交接摘要（AI Agent 可直接输出给同学复制发送）：
+1. **压缩包发给王玺然（不进 Git）**：将 `<model_id>_<owner>_<YYYYMMDD>.tar.gz` 通过网盘 / 微信 / 校内文件传输发给王玺然，并附上一段简短交接摘要（AI Agent 可直接输出给同学复制发送）：
    ```text
    【模型构象交付】
    - model_id: <af_cluster / idpfold2 / alphaflow>
-   - 压缩包文件名: <archive_name>
+   - 压缩包文件名: <archive_name>.tar.gz
    - 交付帧数: <valid_frames>（原始生成 <raw_generated_frames>，过滤 <filtered_out_frames>）
-   - 质检结果: 01_validate_ensembles.py <N>/<N> 通过（或注明待接收方复验）
+   - 质检结果: 01_validate_ensembles.py <N>/<N> 通过，单模型预览已核对
    - 备注: <是否有额外可选对照包 / 特殊说明>
    ```
-2. **Git 同步方式（二选一，避免冲突）**：
-   - **方式 A（推荐，组员提 PR / Push 元数据）**：仅提交自己模型的 `data/ensembles/<model_id>/run_metadata.json`。提交前必须执行 `git status`，确认改动列表里**只有**这一份 JSON；**严禁 `git add -f` 任何 `.pdb`、`.tar.gz`、`.zip` 或 `results/preview/`**。
-   - **方式 B（随包统一合入）**：若不想操作 Git，只需保证压缩包内的 `run_metadata.json` 已填完，由王玺然解包验收后统一提交到 Git。
+2. **Git 仓库只提交 `run_metadata.json`（唯一提交文件）**：
+   - 组员完成采样与验收后，**只向 Git 提交自己模型的 `data/ensembles/<model_id>/run_metadata.json` 这一个文件**（且必须与压缩包内的 `run_metadata.json` 完全一致）：
+     ```bash
+     git status -s                                        # 确认只有本模型的 run_metadata.json 变更
+     git add data/ensembles/<model_id>/run_metadata.json
+     git commit -m "<model_id>: update run_metadata"
+     git push
+     ```
+   - **严禁 `git add -f`** 任何 `.pdb`、`.tar.gz`、`sha256sums.txt`、`source_manifest.csv` 或 `results/preview/`。
 3. **禁止操作**：在仅有单模型数据时，**禁止**运行无参数的 `python scripts/run_pipeline.py` 并将单模型预览结果提交覆盖 `results/` 或 `data/selected_for_docking/manifest.csv`。
 
 ---
@@ -200,7 +193,8 @@ tar -tzf "${ARCHIVE}" | grep -c '\.pdb$'
 MODEL=af_cluster
 ARCHIVE=af_cluster_ganhanwen_YYYYMMDD.tar.gz
 
-# 1) 若该目录此前留有旧试车帧，先清理旧 PDB 再解压（保留 .gitkeep）
+# 1) 先同步 Git 上组员提交的 run_metadata.json；若目录此前留有旧试车帧，清理旧 PDB 再解压（保留 .gitkeep）
+git pull
 rm -f "data/ensembles/${MODEL}"/*.pdb
 tar -xzf "${ARCHIVE}" -C data/ensembles/
 
@@ -214,7 +208,8 @@ python scripts/01_validate_ensembles.py --models "${MODEL}"
 # 4) 单模型快速核对元数据与指标（写入 results/preview/）
 python scripts/run_pipeline.py --models "${MODEL}" --skip-fpocket --no-export
 
-# 5) 确认 git status 仅新增/变更了 data/ensembles/${MODEL}/run_metadata.json
+# 5) 核对压缩包内的 run_metadata.json 与 Git 版本一致，且工作区干净
+git diff "data/ensembles/${MODEL}/run_metadata.json"
 git status -s
 ```
 
