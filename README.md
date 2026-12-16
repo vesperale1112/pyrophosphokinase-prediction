@@ -10,6 +10,7 @@
 | --- | --- | --- |
 | 了解课题、出图或统稿 | [项目总览](docs/01_project_overview.md) 和 [分工方案](plan.md) | 组内计划为 5 图 + 1 表，正文控制在 5000 字以内 |
 | 在各自服务器跑模型 | [采样与验收规范](docs/02_model_sampling_spec.md) | 本地全量 PDB 和对应的 `run_metadata.json` |
+| 整理预测结果发给王玺然 | [预测构象整理与汇总交付指南](docs/02b_ensemble_handoff_guide.md) | 顶层为 `<model_id>/` 的验收压缩包（含 PDB、`run_metadata.json`、`sha256sums.txt`） |
 | 汇总六组构象 | [阶段 3 指标与脚本](docs/03_ensemble_analysis_spec.md) 和 [配置](configs/project_config.yaml) | [统计表](results/)、对齐的代表构象和 `manifest.csv` |
 | 准备 HHS 和对接 | [对接接口](docs/04_docking_interface_spec.md) 和 [受体清单](data/selected_for_docking/manifest.csv) | 按 [模板](results/docking/docking_summary_template.csv) 回填 `results/docking/docking_summary.csv` |
 

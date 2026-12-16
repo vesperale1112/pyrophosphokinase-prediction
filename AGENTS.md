@@ -64,9 +64,9 @@
 
 根据用户指派给你的具体任务，请按对应规范文档执行：
 
-- **任务 A：在远程 GPU 上帮组员跑某个预测模型 / 整理采样结果**
-  - 必读：`docs/02_model_sampling_spec.md`
-  - 必做：使用 `data/raw/HPPK.fasta` → 先跑 10 帧 Smoke Test 并用 `scripts/01_validate_ensembles.py --models <model_id>` 验过 → 正式放量命名为 `<model_id>_frame_0001.pdb` → 如实填写 `data/ensembles/<model_id>/run_metadata.json`。
+- **任务 A：在远程 GPU 上帮组员跑某个预测模型 / 整理并交付采样结果给王玺然**
+  - 必读：`docs/02_model_sampling_spec.md` 与 `docs/02b_ensemble_handoff_guide.md`
+  - 必做：使用 `data/raw/HPPK.fasta` → 先跑 10 帧 Smoke Test 并用 `scripts/01_validate_ensembles.py --models <model_id>` 验过 → 正式放量命名为 `<model_id>_frame_0001.pdb` → 如实填写 `data/ensembles/<model_id>/run_metadata.json`（确保 `status="completed"` 且 `valid_frames` 等于通过数）→ 按 `docs/02b_ensemble_handoff_guide.md` 校验、生成 `sha256sums.txt` 并以顶层 `<model_id>/` 打包发给汇总负责人**王玺然**。
 - **任务 B：运行或扩展阶段 3 系综分析与代表构象筛选**
   - 必读：`docs/03_ensemble_analysis_spec.md` 与 `configs/project_config.yaml`
   - 入口：`python scripts/run_pipeline.py`（环境：`conda activate dev`，本次验证使用 Biotite 2.0.0）。
