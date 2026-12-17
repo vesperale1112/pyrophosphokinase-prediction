@@ -1,4 +1,4 @@
-# 02. 六大模型构象采样交付规范（供组员及远程算力 AI 助手）
+# 02. 7 个主模型的构象采样交付规范（供组员及远程算力 AI 助手）
 
 本文件定义阶段 2 各模型构象采样的**统一输入、输出文件契约、Smoke Test 验收标准及 `run_metadata.json` 日志规范**。无论在任何 GPU 服务器上运行模型，最终整理交付到本地 `data/ensembles/<model_id>/` 时均须严格符合本规范。
 
@@ -14,7 +14,7 @@
 
 ### 1. 存放路径与命名规则
 - 本地路径：`data/ensembles/<model_id>/<model_id>_frame_0001.pdb`（4 位零填充递增编号：`0001`, `0002`, ..., `0500`）
-- 合法 `model_id` 仅限以下 6 个小写标识：`alphafold3`、`bioemu2`、`atmos`、`af_cluster`、`idpfold2`、`alphaflow`。
+- 主流程接受[配置文件](../configs/project_config.yaml)中 `models` 列出的 7 个 ID，依次为 `alphafold3`、`bioemu2_static`、`bioemu2`、`atmos`、`af_cluster`、`idpfold2`、`alphaflow`，目标共 1850 帧。
 - **注意**：`data/ensembles/**/*.pdb` 已被 `.gitignore` 忽略，**不要强制 `git add -f`** 大量原始 PDB；仅通过网盘/校内传输汇总到执行阶段 3 脚本的机器本地即可。唯一需要提交到 Git 的是各目录下的 `run_metadata.json`。
 
 ### 2. 单个 PDB 文件硬性验收标准
@@ -31,16 +31,26 @@
 
 | `model_id` | 负责人 | 目标数量 | 专属要求与防踩坑提示 |
 | :--- | :--- | :---: | :--- |
-| `alphafold3` | 王玺然 | **25** | 纯蛋白 Apo，5 个随机种子 × 5 个模型样本。记录 25 个结构偏向 `1HKA` 还是 `3IP0`，并明确记录 ranking 最高的那一帧文件名（供 `atmos` 作起点）。若 AF3 输出 `.cif`，须转为标准 `.pdb`。 |
-| `bioemu2` | 王玺然 | **500** | 纯蛋白 Apo 全原子平衡采样 500 帧。*(可选加分)* 若额外运行带 `HHS` 的诱导契合对照，请另存到 `data/ensembles/bioemu2_holo/`，勿混入主 500 帧。 |
-| `atmos` | 王玺然 | **500** | 以 `alphafold3` 排名第 1 的 Apo 预测结构为起点，**必须拆分为 5 条独立随机种子轨迹 × 每条 100 帧**（避免单条轨迹陷入 Apo 势阱），按顺序编号 `atmos_frame_0001.pdb`–`0500.pdb`（建议在 `run_metadata.json` 中记录每 100 帧对应的种子）。若 AF3 起点本身已偏 Holo，另开目录 `data/ensembles/atmos_1hka_init/` 补跑一组以 `data/raw/1HKA_clean.pdb` 为起点的对照。 |
+| `alphafold3` | 王玺然 | **25** | 纯蛋白 Apo，5 个随机种子 × 5 个模型样本。将 `.cif` 转为标准 `.pdb`。本批选定 `alphafold3_frame_0001.pdb` 作为 `atmos` 起点，选择依据见[运行记录](../data/ensembles/alphafold3/run_metadata.json)。 |
+| `bioemu2_static` | 王玺然 | **25** | 纯蛋白 Apo，无模板静态预测 `predict_structure`（`mode=structure`，`step_scale=1.5`），复用 ColabFold MSA。与 AF3 相同的 5 个种子各取 5 个样本，单独编号、统计和选取对接受体。 |
+| `bioemu2` | 王玺然 | **500** | 纯蛋白 Apo 全原子平衡采样，5 批 × 100 帧，使用 ColabFold MSA。与静态组分开交付，各组独立选取最多 10 个对接受体。 |
+| `atmos` | 王玺然 | **500** | 从 AF3 指定帧出发，Protenix Pairformer 使用 MSA（`uses_msa: true`，实载 16,384 条）。5 条独立种子轨迹各跳过输入帧，保留第 1–100 帧，连续编号并记录每条轨迹对应的种子。 |
 | `af_cluster` | 甘涵文 | **100** | MSA → DBSCAN 聚类 → 批量跑 AF2/ColabFold。若有效簇数 > 100，按簇大小抽样取 100 个；若不足 100，每簇多取 AF2 models 补齐至 100。**预先过滤**明显解折叠的低 pLDDT 垃圾结构（如均值 pLDDT < 50），并将过滤前/后数量如实写入 `run_metadata.json`。 |
 | `idpfold2` | 甘涵文 | **500** | 纯序列无 MSA 采样 500 帧。**硬性要求：必须通过 `CG2ALL` 完成全原子侧链重建后才能交付！** 仅含 Cα 的 PDB 无法计算侧链 Pocket RMSD、fpocket 与分子对接，会被质检脚本直接拒绝。若个别重建帧因肽键断裂等原因未通过质检，直接剔除后连续重排编号，并在 `run_metadata.json` 如实填写 `raw_generated_frames`、`filtered_out_frames` 与 `valid_frames`。在 `notes` 中分别备注 IDPFold2 采样耗时与 CG2ALL 重建耗时，并在 `total_runtime_seconds` 中填写总耗时。 |
 | `alphaflow` | 成继来 | **200** | 优先使用 **`AlphaFlow-MD`** 权重采样 200 帧全原子构象。*(可选对比)* 若附带 `AlphaFlow-PDB` 权重采样，请另存 `data/ensembles/alphaflow_pdb/`，勿混入主目录。 |
 
 ---
 
-## 四、两步交付验收流程
+## 四、独立消融对照
+
+以下 2 组已单独完成，保留各自的 `run_metadata.json`。仅用于构象与机制讨论，不传给默认配置的 `--models`，不进入主表或对接。
+
+- `data/ensembles/atmos_1hka_init/`（500 帧）以 `data/raw/1HKA_clean.pdb` 为起点，与主组 `atmos` 保持权重、MSA、种子 101–105 和采样设置一致，用于比较起点敏感性。
+- `data/ensembles/bioemu2_holo/`（25 帧）采样时包含 HHS。即使导出的蛋白 PDB 已去除 HHS，仍只作共折叠对照。
+
+---
+
+## 五、主模型交付验收流程
 
 ### 第一步：10 构象 Smoke Test（正式放量前必做）
 1. 先仅采样 **10 个构象**，转换为全原子 PDB 并按 `<model_id>_frame_0001.pdb`–`0010.pdb` 放入 `data/ensembles/<model_id>/`。

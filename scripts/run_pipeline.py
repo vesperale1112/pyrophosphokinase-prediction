@@ -2,13 +2,13 @@
 """Unified Stage 3 CLI: run validation -> RMSD -> clustering/PCA -> pocket geometry -> summary & Top 10 export.
 
 Example usage:
-  # Run full pipeline across all 6 models in data/ensembles/
+  # Run the full pipeline for all primary models listed in project_config.yaml
   python scripts/run_pipeline.py
 
   # Smoke test only specific models without touching data/selected_for_docking/
-  python scripts/run_pipeline.py --models alphafold3 bioemu2 --skip-fpocket --no-export
+  python scripts/run_pipeline.py --models bioemu2_static --skip-fpocket --no-export
 
-  # Run on a custom directory (e.g. isolated test or bonus control group)
+  # Run on a custom directory using the configured model IDs
   python scripts/run_pipeline.py --ensembles-dir /tmp/test_ens --output-dir /tmp/test_res --selected-dir /tmp/test_sel
 """
 

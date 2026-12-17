@@ -6,14 +6,18 @@
 
 从仓库根目录运行。正式输入为 `data/ensembles/<model_id>/<model_id>_frame_0001.pdb` 等单帧文件。每个模型的测时信息在同目录的 `run_metadata.json`。
 
+主流程仅处理配置 `models` 列出的 7 个主模型，目标共 1850 帧。无模板 Apo 静态预测 `bioemu2_static`（`predict_structure`，25 帧）和 Apo 平衡采样 `bioemu2`（500 帧）分别聚类、统计和选样。ATMOS 主组 `atmos` 使用 AF3 起点及 MSA（实载 16,384 条）。
+
+两组独立消融对照 `atmos_1hka_init`（1HKA 起点，500 帧）和 `bioemu2_holo`（采样含 HHS，25 帧）仅供构象和机制讨论。它们不在默认配置的 `--models` 可选范围内，也不参与主组 PCA、汇总或受体导出。
+
 ```bash
 conda activate dev
 
 # 组员单独验收 10 帧
 python scripts/01_validate_ensembles.py --models idpfold2
 
-# 预览部分模型，不写交付目录
-python scripts/run_pipeline.py --models alphafold3 bioemu2 --skip-fpocket --no-export
+# 预览 BioEmu2 静态组，不写交付目录
+python scripts/run_pipeline.py --models bioemu2_static --skip-fpocket --no-export
 
 # 如果还要检查试跑导出的 PDB，显式指定独立目录
 python scripts/run_pipeline.py --models alphafold3 --output-dir results/preview/af3 --selected-dir results/preview/af3/selected
@@ -24,8 +28,8 @@ python scripts/run_pipeline.py
 
 | 参数或输入状态 | 默认行为 |
 | --- | --- |
-| 无参数，六个模型目录各有 PDB | 写入正式 `results/` 子目录，更新 `data/selected_for_docking/` |
-| 指定 `--models`、`--ensembles-dir`、`--no-export` 或缺任一模型的 PDB | 写入 `results/preview/`，默认不导出受体 |
+| 无参数，7 个主模型目录各有 PDB | 写入正式 `results/` 子目录，更新 `data/selected_for_docking/` |
+| 指定 `--models`、`--ensembles-dir`、`--no-export` 或缺任一主模型的 PDB | 写入 `results/preview/`，默认不导出受体 |
 | `--output-dir DIR` | 写入指定结果目录，默认不导出受体。指定目录内同名表会被覆盖 |
 | `--selected-dir DIR` | 将受体与清单写到指定目录。`--no-export` 优先，禁止写受体和清单 |
 | `--skip-fpocket` | 仅跳过外部计算，单独使用此参数仍可能更新正式结果和清单 |
@@ -75,10 +79,10 @@ python scripts/run_pipeline.py
 ### 05 统计口径
 
 - **严格命中率**为满足三个条件的帧数除以全部有效帧数。三个条件是相对 3IP0 的全局 Cα RMSD ≤ 5.0 Å、核心对齐口袋重原子 RMSD ≤ 2.0 Å、HHS 冲突原子数 ≤ 2。宽松命中仅把口袋阈值放宽到 2.5 Å。无有效帧时比例留空。
-- **等量比较**采用每轮无放回抽 100 帧、重复 100 轮的子采样。记录每轮最小口袋 RMSD 与严格命中率，汇总均值与样本标准差。种子为配置的基础种子加模型在列表中的零起始位置。有效帧少于 100 不适用，恰好 100 时每轮样本相同。重复抽样不能消除轨迹自相关，轮次间波动不能直接当作独立实验误差。
+- **等量比较**采用每轮无放回抽 100 帧、重复 100 轮的子采样。记录每轮最小口袋 RMSD 与严格命中率，汇总均值与样本标准差。种子为配置的基础种子加模型在列表中的零起始位置，调整列表顺序会改变后续组的抽样。有效帧少于 100 时不适用，包括各 25 帧的 `alphafold3` 和 `bioemu2_static`。恰好 100 帧时每轮样本相同。重复抽样不能消除轨迹自相关，轮次间波动不能直接当作独立实验误差。
 - **效率**仅在元数据 `status=completed` 且 `valid_frames` 与本批一致时使用测时。总秒数为正时计算每分钟有效帧及严格命中帧数。对比时保留 GPU、显存、重建步骤和计时范围。
 
-### 最多 10 个代表构象
+### 每个主模型最多 10 个代表构象
 
 先保留相对 3IP0 全局 Cα RMSD ≤ 5.0 Å 的帧。按以下顺序选择，每次跳过已选的来源帧 ID。
 
@@ -87,4 +91,6 @@ python scripts/run_pipeline.py
 3. 从匹配到正体积的候选中按 fpocket 体积降序取最多 3 帧，标记为 `max_fpocket_vol`。若该模型无正体积匹配，在低冲突帧中按内置埋藏体积降序选取，标记为 `max_cavity_vol`。
 4. 空余名额从其余合格帧中按口袋 RMSD 补齐，标记为 `backfill_pocket_rmsd`。合格帧不足时少交。按 ID 去重无法排除不同帧具有相同坐标的情况。
 
-[结果目录说明](../results/README.md) 列出各张表。`model_summary.csv` 中的 `selected_for_docking` 为入选数量，预览也会计算。交付以实际写出的 [manifest.csv](../data/selected_for_docking/manifest.csv) 和对应文件为准。对接同学从 [接口规范](04_docking_interface_spec.md) 接手。
+两个 BioEmu2 主组各有 10 个名额。7 个主模型合计最多 70 个代表构象，加 1HKA 和去配体 3IP0 共最多 72 个受体。
+
+[结果目录说明](../results/README.md) 列出各张表。单模型预览的 `model_summary.csv` 仍列出 7 个主模型，`status` 来自运行记录，`found_frames` 和 `valid_frames` 只统计本次输入。`selected_for_docking` 在预览时也会计算。交付以实际写出的 [manifest.csv](../data/selected_for_docking/manifest.csv) 和对应文件为准。对接同学从[接口规范](04_docking_interface_spec.md)接手。

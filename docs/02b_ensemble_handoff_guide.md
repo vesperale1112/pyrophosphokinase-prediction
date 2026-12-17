@@ -2,10 +2,12 @@
 
 本指南面向**已完成模型采样、需要把预测构象整理并发给汇总负责人（王玺然）**的组员及其协作 AI Agent（Claude / Gemini / Codex / Cursor 等）。
 
-- **汇总负责人**：王玺然（负责在本地汇总全组 6 个模型的原始构象，统一运行阶段 3 `scripts/run_pipeline.py` 分析、选样与报告出图）。
-- **主要交付对象**：`af_cluster`（甘涵文）、`idpfold2`（甘涵文）、`alphaflow`（成继来），以及任何可选对照分支（如 `alphaflow_pdb`）。
+- **汇总负责人**为王玺然，负责汇总 7 个主模型的原始构象（目标 1850 帧），统一运行阶段 3 `scripts/run_pipeline.py` 分析、选样与报告出图。
+- **需要跨成员交付的主模型**包括 `af_cluster`（甘涵文）、`idpfold2`（甘涵文）和 `alphaflow`（成继来）。王玺然本地的 `alphafold3`、`bioemu2_static`、`bioemu2` 和 `atmos` 分别验收。
 - **核心目标**：让王玺然收到压缩包后，只需**一条命令解压到 `data/ensembles/`**，即可直接通过 `01_validate_ensembles.py` 质检并跑通 `run_pipeline.py`，**零手动重命名、零目录二次整理、零元数据返工**。
 - **范围边界**：本指南针对阶段 2 → 阶段 3 的**预测构象系综交付**；阶段 4 分子对接回填契约见 [04_docking_interface_spec.md](04_docking_interface_spec.md)。
+
+BioEmu2 的无模板 Apo 静态预测（`bioemu2_static`，25 帧）与 Apo 平衡采样（`bioemu2`，500 帧）各有独立目录和运行记录，各自选取最多 10 个受体。另有 2 组独立消融对照，分别是 `atmos_1hka_init`（1HKA 起点，500 帧）与 `bioemu2_holo`（含 HHS 采样，25 帧）。两组单独存放，不纳入主包、主表或对接，也不作为正式汇总的前置条件。
 
 ---
 
@@ -25,7 +27,7 @@
 
 ### 2. 压缩包内部目录树（顶层目录必须就是 `<model_id>/`）
 
-**硬性要求**：压缩包解压后，**顶层只能有一个目录，且目录名必须严格等于规范 `model_id`**（`af_cluster` / `idpfold2` / `alphaflow`）。不要在顶层散放上百个 `.pdb`，也不要再多套一层 `data/ensembles/` 或日期目录。
+**硬性要求**：压缩包解压后，**顶层只能有一个目录，且目录名必须严格等于规范 `model_id`**（例如 `af_cluster` / `idpfold2` / `alphaflow`）。不要在顶层散放上百个 `.pdb`，也不要再多套一层 `data/ensembles/` 或日期目录。
 
 ```text
 <model_id>/
@@ -213,7 +215,7 @@ git diff "data/ensembles/${MODEL}/run_metadata.json"
 git status -s
 ```
 
-当六组模型（`alphafold3`、`bioemu2`、`atmos`、`af_cluster`、`idpfold2`、`alphaflow`）全部验收入库且 `run_metadata.json` 均为 `completed` 后，运行全组正式汇总：
+当[配置](../configs/project_config.yaml)中的 7 个主模型（`alphafold3`、`bioemu2_static`、`bioemu2`、`atmos`、`af_cluster`、`idpfold2`、`alphaflow`）全部验收入库且 `run_metadata.json` 均为 `completed` 后，运行全组正式汇总。含两个晶体对照的受体清单最多 72 行。
 
 ```bash
 python scripts/run_pipeline.py

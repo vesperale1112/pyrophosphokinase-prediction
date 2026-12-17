@@ -6,8 +6,8 @@
 
 ## 1. 仓库边界与硬性禁令
 
-1. **禁止提交模型源码与权重**：本仓库**只包含**原始基准数据、阶段 3 统一分析代码、精选待对接代表构象（含对照最多 62 个）、汇总统计表及文档。各模型（AF3 / BioEmu2 / ATMOS / AF-Cluster / IDPFold2 / AlphaFlow）的推理代码、环境与权重必须在各自算力服务器上独立运行。
-2. **禁止提交全量原始构象 PDB**：主组计划采样 1825 帧，原始帧仅在本地放入 `data/ensembles/<model_id>/`（已被 `.gitignore` 忽略）。除基准、配置、分析代码、说明和占位文件外，实验产物仅提交以下内容。
+1. **禁止提交模型源码与权重**：本仓库**只包含**原始基准数据、阶段 3 统一分析代码、精选待对接代表构象（含两个晶体对照最多 72 个）、汇总统计表及文档。各模型的推理代码、环境与权重必须在各自算力服务器上独立运行。
+2. **禁止提交全量原始构象 PDB**：7 个主模型计划采样 1850 帧，另有 2 组独立消融对照。原始帧仅在本地放入 `data/ensembles/<model_id>/`（已被 `.gitignore` 忽略）。除基准、配置、分析代码、说明和占位文件外，实验产物仅提交以下内容。
    - 每个模型的运行效率日志：`data/ensembles/<model_id>/run_metadata.json`
    - 经阶段 3 筛选并刚体对齐到 `3IP0` 的代表构象：`data/selected_for_docking/<model_id>/*.pdb`（每模型 ≤ 10 个）+ `controls/*.pdb`（2 个）+ `manifest.csv`
    - 阶段 3 / 阶段 4 的轻量汇总结果：`results/tables/*.csv`、`results/clustering/*`、`results/fpocket/pocket_metrics.csv`、`results/docking/docking_summary.csv`
@@ -32,7 +32,7 @@
 
 ### 接手时先核对进度
 
-- 以六份 `run_metadata.json`、[受体清单](data/selected_for_docking/manifest.csv) 和实际结果表判断进度。占位目录、模板和配置中的目标数都不能作为已完成证据。清单只有两行时，仅两个晶体对照可用。
+- 按配置的 `models` 核对 7 个主模型的本地帧、`run_metadata.json`、[受体清单](data/selected_for_docking/manifest.csv) 和实际结果表。两组独立对照的运行记录另计。占位目录、模板和配置中的目标数都不能作为已完成证据。清单只有两行时，仅两个晶体对照可用。
 - 分模型验证默认输出到 `results/preview/tables/validation_report.csv`。检查通过数和 `issues`。试跑使用 `python scripts/run_pipeline.py --models alphafold3 --no-export`，按需替换模型 ID。预览目录和对接姿态不提交。
 - 正式汇总前核对全组输入和运行记录，只有本地收到完整数据的汇总负责人才能复现全组统计。对接按清单的相对路径读文件，并保留当批的来源帧 ID。
 - “开口”按几何条件判为 Holo 样。内置埋藏体积和 fpocket 位点体积须分列。检查 `fpocket_status`，不可用内置格点体积替代外部实测值。核心对齐后的对称感知 Loop 2 和 Loop 3 重原子 RMSD 见 [参考报告](data/raw/reference_report.json)。
@@ -47,16 +47,22 @@
 
 ## 3. 规范模型 ID 与团队分工（全仓库统一标识符）
 
-六组预测数据的目录、文件前缀和 CSV 中的 `model_id` 使用下表 ID。晶体对照在 CSV 中使用 `control`，对应目录为 `controls/`。
+阶段 3 主表与阶段 4 对接使用下表 7 个主模型。目录、文件前缀和 CSV 中的 `model_id` 保持一致。晶体对照在 CSV 中使用 `control`，对应目录为 `controls/`。
 
 | `model_id` | 显示名 | 负责人 | 范式 | 目标构象数 | 关键约束 |
 | :--- | :--- | :--- | :--- | :---: | :--- |
-| `alphafold3` | AlphaFold3 | 王玺然 | 静态/共折叠基线 | 25 | 纯蛋白 Apo（5 seed × 5 models），最高排名结构兼作 `atmos` 起点 |
-| `bioemu2` | BioEmu2 | 王玺然 | 全原子扩散平衡系综 | 500 | 纯蛋白 Apo 平衡采样；可选 Holo 对照须放独立目录，不得混入 |
-| `atmos` | ATMOS | 王玺然 | SSM 全原子连续轨迹 | 500 | 5 条独立种子轨迹 × 100 帧（AF3 最优结构为起点）；如 AF3 已偏 Holo 则另目录补跑 `1HKA` 起点对照 |
+| `alphafold3` | AlphaFold3 | 王玺然 | 静态/共折叠基线 | 25 | 纯蛋白 Apo（5 个种子 × 5 个样本），`alphafold3_frame_0001.pdb` 兼作 `atmos` 起点 |
+| `bioemu2_static` | BioEmu2 (Static) | 王玺然 | 无模板静态预测 | 25 | 纯蛋白 Apo，`predict_structure`，使用 MSA，单独选 Top 10 |
+| `bioemu2` | BioEmu2 | 王玺然 | 全原子扩散平衡系综 | 500 | 纯蛋白 Apo 平衡采样，单独选 Top 10 |
+| `atmos` | ATMOS | 王玺然 | SSM 全原子连续轨迹 | 500 | AF3 起点，5 条独立种子轨迹 × 100 帧，Protenix Pairformer 使用 MSA（实载 16,384 条） |
 | `af_cluster` | AF-Cluster | 甘涵文 | MSA 聚类扰动 | 100 | DBSCAN 聚类 + AF2/ColabFold；过滤明显解折叠的低 pLDDT 垃圾结构 |
 | `idpfold2` | IDPFold2 | 甘涵文 | 无 MSA 流匹配 + MoE | 500 | 采样后**必须**经 `CG2ALL` 完成全原子侧链重建 |
 | `alphaflow` | AlphaFlow | 成继来 | AF2 底座流匹配 | 200 | 优先使用 `AlphaFlow-MD` 权重；可选 `AlphaFlow-PDB` 放独立目录 |
+
+**独立消融对照**由王玺然完成，各自存放在 `data/ensembles/<model_id>/`，仅用于构象与机制讨论。两组均在配置的 `models` 列表之外，不计入 1850 帧的采样目标，不进入主表或阶段 4 对接。
+
+- `atmos_1hka_init`（500 帧）从 `data/raw/1HKA_clean.pdb` 出发，与主组 `atmos` 比较起始结构敏感性。仅 AF3 起点组参与对接。
+- `bioemu2_holo`（25 帧）在采样时加入 HHS，单独作为共折叠或诱导契合对照。
 
 ---
 

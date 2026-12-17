@@ -54,7 +54,8 @@ structure_definitions:
   # The rigid core is the complement of the three loops.
   gate_residues: {trp: 89, leu: 45}
 
-# Canonical 6 models from plan.md (ordered for reports and tables)
+# Stage 3 and docking: 7 primary groups, 1850 target frames (report order).
+# Independent controls atmos_1hka_init and bioemu2_holo stay outside this list.
 models:
   - id: "alphafold3"
     display_name: "AlphaFold3"
@@ -63,10 +64,17 @@ models:
     uses_msa: true
     native_resolution: "all-atom"
     target_frames: 25
+  - id: "bioemu2_static"
+    display_name: "BioEmu2 (Static)"
+    owner: "王玺然"
+    paradigm: "Template-free Apo Static Prediction (predict_structure)"
+    uses_msa: true
+    native_resolution: "all-atom"
+    target_frames: 25
   - id: "bioemu2"
     display_name: "BioEmu2"
     owner: "王玺然"
-    paradigm: "All-atom Diffusion Equilibrium"
+    paradigm: "All-atom Diffusion Equilibrium (Apo)"
     uses_msa: true
     native_resolution: "all-atom"
     target_frames: 500
@@ -74,7 +82,7 @@ models:
     display_name: "ATMOS"
     owner: "王玺然"
     paradigm: "SSM All-atom Trajectory"
-    uses_msa: true
+    uses_msa: true  # Protenix Pairformer, 16,384 MSA sequences loaded (run_metadata.json)
     native_resolution: "all-atom"
     target_frames: 500
   - id: "af_cluster"

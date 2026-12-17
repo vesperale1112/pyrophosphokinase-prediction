@@ -7,14 +7,17 @@
 ## 一、输入文件与统一坐标系
 
 ### 1. 核对本批受体
-以 [manifest.csv](../data/selected_for_docking/manifest.csv) 为准，`relative_pdb_path` 相对于 `data/selected_for_docking/`。初始清单只有两行，可先验收对照。六个模型全部选满后才有 62 行。开始对接后保留该批清单，回填前核对来源帧。
+以 [manifest.csv](../data/selected_for_docking/manifest.csv) 为准，`relative_pdb_path` 相对于 `data/selected_for_docking/`。初始清单只有两行，可先验收晶体对照。7 个主模型（采样目标共 1850 帧）各选最多 10 个代表构象，另加两个晶体对照，清单最多 72 行。开始对接后保留该批清单，回填前核对来源帧。
 
 - **对照结构（2 个，已就绪）**：
   - `controls/3IP0_holo_control.pdb`：**阳性对照（Redocking）**，去除了 `HHS`/`HHR`/`APC`/`MG`/水分子，保留 `altloc="occupancy"` 清洗重原子（1266 原子，含兼容 `HHS` 的 `TRP 89-B` 和 `ARG 92-A`）。
   - `controls/1HKA_apo_control.pdb`：**阴性对照（Apo Docking）**，已按刚体核心对齐至 `3IP0` 坐标系。
 - **预测代表构象（待阶段 3 导出，每个模型最多 10 个）**：
-  - 存放于 `alphafold3/`、`bioemu2/`、`atmos/`、`af_cluster/`、`idpfold2/`、`alphaflow/` 下，命名格式为 `<model_id>_sel01_<reason>.pdb`；
+  - 存放于 `alphafold3/`、`bioemu2_static/`、`bioemu2/`、`atmos/`、`af_cluster/`、`idpfold2/`、`alphaflow/` 下，命名格式为 `<model_id>_sel01_<reason>.pdb`。
+  - BioEmu2 的无模板 Apo 静态预测组 `bioemu2_static` 与 Apo 平衡采样组 `bioemu2` 分别对接和回填。ATMOS 只对接 AF3 起点的 `atmos`。
   - 阶段 3 先质检，再按刚体核心对齐至 `3IP0`。对已导出的结构统一准备受体并共用同一个对接盒子。
+
+**两组独立消融对照不进入阶段 4。** `atmos_1hka_init` 仅用于比较 ATMOS 起点敏感性。`bioemu2_holo` 采样时已加入 HHS，即使导出时去除配体也不参与盲对接。
 
 ### 2. 配体 `HHS`（6-羧基喋呤）参考文件与准备规范
 位于 `data/raw/`：
@@ -63,14 +66,14 @@ size_z:   20.0
 
 ## 四、回填结果文件契约（`results/docking/docking_summary.csv`）
 
-每个已对接受体占一行，按实际清单数量回填。将汇总表保存为 **`results/docking/docking_summary.csv`**（模板见 `results/docking/docking_summary_template.csv`），并把各模型**最佳对接复合物姿态**（如 Top-1 每模型 1 个 + 2 个对照 = 8 个 `.pdb`/`.sdf`）留在本地 `results/docking/best_poses/`，另行交给出图同学。该目录由 Git 忽略。
+每个已对接受体占一行，按实际清单数量回填。将汇总表保存为 **`results/docking/docking_summary.csv`**（模板见 `results/docking/docking_summary_template.csv`）。将各组**最佳对接复合物姿态**留在本地 `results/docking/best_poses/`，另行交给出图同学。若每个主模型保留 1 个 Top-1 姿态，加上两个晶体对照，最多共 9 个 `.pdb`/`.sdf` 文件。该目录由 Git 忽略。
 
 `docking_summary.csv` 约定列名如下：
 
 | 列名 | 类型 | 含义 |
 | :--- | :--- | :--- |
 | `docking_id` | string | 与 `data/selected_for_docking/manifest.csv` 严格一致的唯一 ID |
-| `model_id` | string | `control` / `alphafold3` / `bioemu2` / `atmos` / `af_cluster` / `idpfold2` / `alphaflow` |
+| `model_id` | string | `control` / `alphafold3` / `bioemu2_static` / `bioemu2` / `atmos` / `af_cluster` / `idpfold2` / `alphaflow` |
 | `source_frame_id` | string | 原始帧名（对应 `per_frame_metrics.csv`） |
 | `vina_top1_affinity` | float | AutoDock Vina 第 1 姿态预测打分（kcal/mol，同一协议下越负越有利） |
 | `vina_top1_ligand_rmsd` | float | 第 1 姿态相对 `HHS_crystal.pdb` 的重原子 RMSD（Å） |

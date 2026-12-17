@@ -1,8 +1,15 @@
 # HPPK 动态构象预测与隐藏口袋验证
 
-本组用 6 种方法对同一条 158 aa 的大肠杆菌 HPPK 序列做无配体采样，比较各方法能否得到接近 3IP0 的喋呤结合口袋，再用 HHS 对接检验结合姿态。分工与报告安排见 [plan.md](plan.md)，课程任务见 [introduction.pdf](introduction.pdf) 第 28–30、32 页。
+本组用 7 个主模型对同一条 158 aa 的大肠杆菌 HPPK 序列做无配体预测，比较各组能否得到接近 3IP0 的喋呤结合口袋，再用 HHS 对接检验结合姿态。分工与报告安排见 [plan.md](plan.md)，课程任务见 [introduction.pdf](introduction.pdf) 第 28–30、32 页。
 
-**交付进度以文件为准。** 六份 [运行记录](data/ensembles/) 的初始状态为 `pending`。[对接清单](data/selected_for_docking/manifest.csv) 初始只有两个晶体对照。1825 帧是采样目标，62 个受体是六个模型各选满 10 个时的交付总数。两者都不能用作已完成的实验计数。
+**主实验目标为 1850 帧，最多交付 72 个受体。** [配置](configs/project_config.yaml) 中的 7 个主模型各选最多 10 个代表构象，另加 1HKA 和去配体 3IP0 两个晶体对照。BioEmu2 的无模板 Apo 静态预测（`bioemu2_static`，`predict_structure`，25 帧）和 Apo 平衡采样（`bioemu2`，500 帧）分开统计、各自选样和对接。
+
+**另有 2 组独立消融对照**，只用于构象和机制讨论，不进入主表或对接。
+
+- `atmos_1hka_init`（500 帧）从 1HKA 出发，与 AF3 起点的主组 `atmos`（500 帧）比较起点敏感性。两组均加载相同的 16,384 条 MSA，仅 `atmos` 进入对接。
+- `bioemu2_holo`（25 帧）在平衡采样时加入 HHS，单独存放，仅作共折叠对照。
+
+**交付进度以文件为准。** 对照各组的[运行记录](data/ensembles/)与本地 PDB 数量判断采样进度。实际可对接的受体以[对接清单](data/selected_for_docking/manifest.csv)为准，清单只有两行时仅可用两个晶体对照。
 
 ## 从哪里开始
 
@@ -11,7 +18,7 @@
 | 了解课题、出图或统稿 | [项目总览](docs/01_project_overview.md) 和 [分工方案](plan.md) | 组内计划为 5 图 + 1 表，正文控制在 5000 字以内 |
 | 在各自服务器跑模型 | [采样与验收规范](docs/02_model_sampling_spec.md) | 本地全量 PDB 和对应的 `run_metadata.json` |
 | 整理预测结果发给王玺然 | [预测构象整理与汇总交付指南](docs/02b_ensemble_handoff_guide.md) | 顶层为 `<model_id>/` 的 `.tar.gz` 验收包（含 PDB、`run_metadata.json`、`source_manifest.csv`、`sha256sums.txt`）发给王玺然；Git 只提交 `run_metadata.json` |
-| 汇总六组构象 | [阶段 3 指标与脚本](docs/03_ensemble_analysis_spec.md) 和 [配置](configs/project_config.yaml) | [统计表](results/)、对齐的代表构象和 `manifest.csv` |
+| 汇总 7 个主模型 | [阶段 3 指标与脚本](docs/03_ensemble_analysis_spec.md) 和 [配置](configs/project_config.yaml) | [统计表](results/)、对齐的代表构象和 `manifest.csv` |
 | 准备 HHS 和对接 | [对接接口](docs/04_docking_interface_spec.md) 和 [受体清单](data/selected_for_docking/manifest.csv) | 按 [模板](results/docking/docking_summary_template.csv) 回填 `results/docking/docking_summary.csv` |
 
 协作大模型先读 [AGENTS.md](AGENTS.md)。运行命令前请切换到仓库根目录。
@@ -24,11 +31,11 @@
 | [configs/project_config.yaml](configs/project_config.yaml) | 统一管理模型 ID、数量、残基、阈值、路径和筛选配额 |
 | [scripts/](scripts/) | `00` 重建基准，`01`–`05` 分步分析，`run_pipeline.py` 串联阶段 3，`utils/` 放通用结构工具（`utils_structure.py`）与格式转换脚本（如 `af3_cif_to_pdb.py`） |
 | [data/ensembles/](data/ensembles/) | 通过组内文件传输汇总原始帧。Git 只保留说明、占位和模型运行记录 |
-| [data/selected_for_docking/](data/selected_for_docking/) | 保留两个对照、六个模型目录、精选受体及来源清单 |
+| [data/selected_for_docking/](data/selected_for_docking/) | 保留两个晶体对照、7 个主模型目录、精选受体及来源清单 |
 | [results/](results/) | 保留正式汇总表和聚类输出。试跑、fpocket 工作文件和对接姿态只在本地使用 |
 | [docs/](docs/) | 按任务拆分的操作与报告规范 |
 
-各模型的代码、权重和独立运行环境留在算力服务器。新克隆的仓库没有全量构象，可以先重建参考数据、检查对照。复现全组统计还需要收到六组原始帧。
+各模型的代码、权重和独立运行环境留在算力服务器。新克隆的仓库没有全量构象，可以先重建参考数据、检查对照。复现主表需要收到 7 个主模型的原始帧。
 
 ## 快速运行
 
@@ -51,7 +58,7 @@ python scripts/run_pipeline.py --models alphafold3 --skip-fpocket --no-export
 
 上述命令默认输出到 Git 忽略的 `results/preview/`。质检明细见 `tables/validation_report.csv`。只有试车数据时，请持续使用分模型命令。
 
-**全组汇总。** 确认正式输入及运行记录齐备后执行以下命令。默认会重写正式结果和对接清单。任一模型没有本地 PDB 时，流水线自动进入预览模式。
+**全组汇总。** 确认 7 个主模型的正式输入及运行记录齐备后执行以下命令。默认会重写正式结果和对接清单。任一主模型没有本地 PDB 时，流水线自动进入预览模式。
 
 ```bash
 python scripts/run_pipeline.py

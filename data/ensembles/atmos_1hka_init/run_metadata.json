@@ -1,0 +1,52 @@
+{
+  "model_id": "atmos_1hka_init",
+  "display_name": "ATMOS (1HKA Apo-Init Control)",
+  "owner": "王玺然",
+  "paradigm": "SSM All-atom Continuous Trajectory (Apo-Initialized Control)",
+  "uses_msa": true,
+  "native_resolution": "all-atom",
+  "sidechain_reconstructed_by": null,
+  "ligand_included_during_sampling": false,
+  "target_frames": 500,
+  "status": "completed",
+  "raw_generated_frames": 600,
+  "valid_frames": 500,
+  "filtered_out_frames": 100,
+  "filter_criterion": "5 independent random-seed trajectories (seeds 101-105) x schedule 6:20;20:1 from Apo crystal structure 1HKA_clean.pdb generated 600 raw frames (120/seed = 1 input init frame_0 + 119 predicted frames); skipped frame_0 and retained frames 1..100 per seed (500 delivered frames, 100 excluded by frame_0 skip and schedule truncation, 0 validation failures); 500/500 passed validate_single_pdb(..., model_id='atmos_1hka_init')",
+  "gpu_model": "NVIDIA GeForce RTX 4070 Laptop GPU (8.00 GiB, WSL2, 6.89 GiB free)",
+  "peak_vram_gb": 3.08,
+  "total_runtime_seconds": 1231.39,
+  "avg_seconds_per_frame": 2.46,
+  "random_seeds": [
+    101,
+    102,
+    103,
+    104,
+    105
+  ],
+  "model_version_or_weights": "VectorShi/ATMOS (commit 64c2f23; checkpoints: mdCATH_i20.pt + mdCATH_i1.pt)",
+  "key_parameters": {
+    "num_trajectories": 5,
+    "frames_per_trajectory": 100,
+    "initial_structure": "data/raw/1HKA_clean.pdb (hppk_1hka_0)",
+    "infer_trajectory_schedule": "6:20;20:1",
+    "infer_trajectory_mode": "long_traj:multiple_model_multiple_interval_w_stitching",
+    "infer_trajectory_stitching_prefix_num": 5,
+    "model_max_track_length_coarse_fine": [
+      20,
+      30
+    ],
+    "N_cycle": 4,
+    "N_step": 50,
+    "noise_scale_lambda": 1.5,
+    "step_scale_eta": 1.5,
+    "dtype": "bf16",
+    "cpu_offload": true,
+    "msa_chunk_size": 2048,
+    "msa_depth_loaded": 16384,
+    "msa_source": "colabfold (reused from BioEmu2)",
+    "triangle_attention": "triattention",
+    "triangle_multiplicative": "cuequivariance"
+  },
+  "notes": "Apo-initialized control group paired with primary ATMOS ensemble (data/ensembles/atmos/) to test initial-structure sensitivity (since alphafold3_frame_0001.pdb starts Holo-like). Generated locally under identical model weights, MSA (N_msa=16384), seeds (101-105), schedule (6:20;20:1), and two-stage CPU offload on NVIDIA GeForce RTX 4070 Laptop GPU (8.00 GiB, WSL2, 6.89 GiB free): seed 101 (0001-0100, 225.47s, 2.846/3.037 GiB), seed 102 (0101-0200, 236.65s, 2.887/3.078 GiB), seed 103 (0201-0300, 226.17s, 2.802/3.008 GiB), seed 104 (0301-0400, 228.04s, 2.753/2.939 GiB), seed 105 (0401-0500, 229.20s, 2.713/2.881 GiB). total_runtime_seconds=1231.39s includes 85.86s CPU model initialization + 1145.54s 5-seed GPU sampling (sampling-only avg=2.29s/valid frame, 1.91s/raw frame). peak_vram_gb=3.08 reports max PyTorch reserved VRAM (3.078 GiB; max allocated=2.887 GiB on seed 102). Converted via scripts/utils/atmos_traj_to_pdb.py (--prefix atmos_1hka_init_frame_ --skip-first --frames-per-seed 100); 500/500 passed validate_single_pdb(..., model_id='atmos_1hka_init') with 0 issues (max_cn_dist 1.355-1.387 A, max_caca_dist 3.886-3.937 A); kept strictly separate from primary data/ensembles/atmos/."
+}
