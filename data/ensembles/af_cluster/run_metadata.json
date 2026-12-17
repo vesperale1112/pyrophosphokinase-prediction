@@ -8,22 +8,50 @@
   "sidechain_reconstructed_by": null,
   "ligand_included_during_sampling": false,
   "target_frames": 100,
-  "status": "pending",
-  "raw_generated_frames": null,
-  "valid_frames": null,
-  "filtered_out_frames": null,
-  "filter_criterion": "MSA DBSCAN clustering -> AF2/ColabFold; filter unfolded low-pLDDT structures (e.g. mean pLDDT < 50)",
-  "gpu_model": null,
-  "peak_vram_gb": null,
-  "total_runtime_seconds": null,
-  "avg_seconds_per_frame": null,
-  "random_seeds": [],
-  "model_version_or_weights": "AF-Cluster + ColabFold/AF2",
+  "status": "completed",
+  "raw_generated_frames": 140,
+  "valid_frames": 100,
+  "filtered_out_frames": 40,
+  "filter_criterion": "MSA DBSCAN clusters (eps=11.0, min_samples=3) -> ColabFold/AF2; reject mean CA pLDDT < 50 and any frame failing official 01_validate_ensembles.py; deliver first 100 valid candidates in pre-registered rank order.",
+  "gpu_model": "Tesla T4 (Google Colab)",
+  "peak_vram_gb": 2.38,
+  "total_runtime_seconds": 2405.9,
+  "avg_seconds_per_frame": 24.06,
+  "random_seeds": [
+    20261217
+  ],
+  "model_version_or_weights": "AF-Cluster commit 6b22451 + ColabFold 1.6.3 / AlphaFold2 alphafold2_ptm parameters",
   "key_parameters": {
-    "dbscan_eps": null,
-    "dbscan_min_samples": null,
-    "num_clusters_found": null,
-    "plddt_cutoff": 50.0
+    "dbscan_eps": 11,
+    "dbscan_min_samples": 3,
+    "num_clusters_found": 538,
+    "plddt_cutoff": 50,
+    "pre_registered_candidates": 200,
+    "candidate_batches": 10,
+    "batches_completed": 7,
+    "generated_predictions": 140,
+    "selection_seed": 20261217,
+    "af2_random_seed": 20261217,
+    "af2_model_type": "alphafold2_ptm",
+    "af2_num_models": 1,
+    "af2_num_recycles": 3,
+    "af2_max_msa": "128:256",
+    "af2_compile_mode": "fast",
+    "smoke_clusters_excluded": [
+      0,
+      149,
+      153,
+      219,
+      254,
+      294,
+      303,
+      332,
+      451,
+      461
+    ],
+    "official_qc_excluded_jobs": [
+      "HPPK_314"
+    ]
   },
-  "notes": "If cluster count > 100, sample 100 proportionally by cluster size; if < 100, take multiple AF2 models per cluster to reach 100."
+  "notes": "ColabFold/AF2 inference ran in Colab on a Tesla T4. Pre-registered 200 candidate clusters in 10 batches of 20 (selection seed 20261217; the 10 af_fast smoke clusters 000,149,153,219,254,294,303,332,451,461 were excluded). The notebook ran batches 1-7 (140 queries) and stopped after reaching 110 predictions with mean CA pLDDT >= 50. Local collection selected the first 100 valid candidates in candidate_rank order. HPPK_314 failed official QC (ca_gap max 4.52 A) and was replaced by the next reserve candidate HPPK_184. Filter breakdown: 30 low pLDDT (<50), 1 official-QC failure, 9 pLDDT-valid but unused reserve; 60 further candidates were not run. AF2 settings: alphafold2_ptm, model 1, 1 seed, seed 20261217, 3 recycles, max-msa 128:256, compile-mode fast, unrelaxed, no templates, no MSA server query (local A3Ms used). B-factor is pLDDT on the 0-100 scale. Total runtime is the sum of the 7 Colab batch wall times (2405.9 s; AF2 inference only); the earlier MSA retrieval and DBSCAN clustering were run locally and not timed/included. Peak VRAM 2437 MiB from whole-GPU nvidia-smi. Per-frame provenance is in source_manifest.csv."
 }

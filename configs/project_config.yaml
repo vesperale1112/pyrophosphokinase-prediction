@@ -74,7 +74,7 @@ models:
     display_name: "ATMOS"
     owner: "王玺然"
     paradigm: "SSM All-atom Trajectory"
-    uses_msa: false
+    uses_msa: true
     native_resolution: "all-atom"
     target_frames: 500
   - id: "af_cluster"
