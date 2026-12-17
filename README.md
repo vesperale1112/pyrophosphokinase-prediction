@@ -29,10 +29,10 @@
 | --- | --- |
 | [data/raw/](data/raw/) | 两个原始 PDB、HHS 的 CCD 定义与理想结构、统一 FASTA、清洗结构、晶体配体、口袋定义和参考指标 |
 | [configs/project_config.yaml](configs/project_config.yaml) | 统一管理模型 ID、数量、残基、阈值、路径和筛选配额 |
-| [scripts/](scripts/) | `00` 重建基准，`01`–`05` 分步分析，`run_pipeline.py` 串联阶段 3，`utils/` 放通用结构工具（`utils_structure.py`）与格式转换脚本（如 `af3_cif_to_pdb.py`） |
+| [scripts/](scripts/) | `00` 重建基准，`01`–`05` 分步分析，`run_pipeline.py` 串联阶段 3，`06_analyze_ablations.py` 生成独立消融对照统计，`utils/` 放通用结构工具（`utils_structure.py`）与格式转换脚本（如 `af3_cif_to_pdb.py`） |
 | [data/ensembles/](data/ensembles/) | 通过组内文件传输汇总原始帧。Git 只保留说明、占位和模型运行记录 |
 | [data/selected_for_docking/](data/selected_for_docking/) | 保留两个晶体对照、7 个主模型目录、精选受体及来源清单 |
-| [results/](results/) | 保留正式汇总表和聚类输出。试跑、fpocket 工作文件和对接姿态只在本地使用 |
+| [results/](results/) | 保留正式汇总表、聚类输出及独立消融对照轻量表（[results/ablations/](results/ablations/README.md)）。试跑、fpocket 工作文件和对接姿态只在本地使用 |
 | [docs/](docs/) | 按任务拆分的操作与报告规范 |
 
 各模型的代码、权重和独立运行环境留在算力服务器。新克隆的仓库没有全量构象，可以先重建参考数据、检查对照。复现主表需要收到 7 个主模型的原始帧。

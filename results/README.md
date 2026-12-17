@@ -13,5 +13,6 @@
 | `clustering/cluster_assignments.csv`、`clustering/cluster_summary.csv` | 逐帧簇标签、簇大小和中心帧 |
 | [fpocket/pocket_metrics.csv](fpocket/pocket_metrics.csv) | 初始只含两个晶体对照的实测结果。正式汇总时会更新为两对照和模型有效帧 |
 | [docking/docking_summary_template.csv](docking/docking_summary_template.csv) | 按 [对接接口](../docs/04_docking_interface_spec.md) 将结果另存为 `docking/docking_summary.csv` |
+| [ablations/](ablations/README.md) | 2 组独立消融对照（`atmos_1hka_init`、`bioemu2_holo`）的轻量统计与配对对比表，由 `scripts/06_analyze_ablations.py` 生成，不进入主表或阶段 4 对接 |
 
 对接时按 [manifest.csv](../data/selected_for_docking/manifest.csv) 取受体。工作目录、原始姿态和可视化用的最佳姿态均留在本地。组内另行传递出图所需姿态文件。

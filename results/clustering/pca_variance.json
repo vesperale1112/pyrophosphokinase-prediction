@@ -1,0 +1,21 @@
+{
+  "n_components": 5,
+  "feature_description": "Rigid-core aligned backbone (N,CA,C,O) coordinates of extended pocket (Pocket 5.0A U Loop2 U Loop3)",
+  "n_features": 372,
+  "fit_source": "models",
+  "n_fit_frames": 1850,
+  "explained_variance_ratio": [
+    0.297962,
+    0.170008,
+    0.120873,
+    0.083275,
+    0.064797
+  ],
+  "cumulative_variance_ratio": [
+    0.297962,
+    0.46797,
+    0.588843,
+    0.672118,
+    0.736915
+  ]
+}
