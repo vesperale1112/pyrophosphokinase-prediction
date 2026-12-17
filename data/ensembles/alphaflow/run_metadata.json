@@ -8,19 +8,33 @@
   "sidechain_reconstructed_by": null,
   "ligand_included_during_sampling": false,
   "target_frames": 200,
-  "status": "pending",
-  "raw_generated_frames": null,
-  "valid_frames": null,
-  "filtered_out_frames": null,
-  "filter_criterion": "AlphaFlow-MD weights sampling 200 all-atom conformations",
-  "gpu_model": null,
-  "peak_vram_gb": null,
-  "total_runtime_seconds": null,
-  "avg_seconds_per_frame": null,
-  "random_seeds": [],
-  "model_version_or_weights": "AlphaFlow-MD",
+  "status": "completed",
+  "raw_generated_frames": 200,
+  "valid_frames": 200,
+  "filtered_out_frames": 0,
+  "filter_criterion": "Pure-protein Apo sampling with official AlphaFlow-MD distilled weights (two independent random seeds x 100 samples); all 200 generated all-atom conformations passed 01_validate_ensembles.py (1266 standard heavy atoms, sequence 1-158, no chain breaks), so no filtering was required.",
+  "gpu_model": "NVIDIA A100-PCIE-40GB (2 GPUs, SJTU 'para' SLURM gpu partition)",
+  "peak_vram_gb": 2.62,
+  "total_runtime_seconds": 143.33,
+  "avg_seconds_per_frame": 0.717,
+  "random_seeds": [
+    42,
+    43
+  ],
+  "model_version_or_weights": "AlphaFlow-MD distilled (alphaflow_md_distilled_202402.pt, bjing-mit/alphaflow; AlphaFlow commit 0408d7c + OpenFold commit 103d037)",
   "key_parameters": {
-    "num_steps": null
+    "num_steps": 1,
+    "noisy_first": true,
+    "no_diffusion": true,
+    "diffusion": false,
+    "tmax": 1.0,
+    "mode": "alphafold",
+    "max_msa_clusters": 128,
+    "max_extra_msa": 1024,
+    "samples_per_seed": 100,
+    "msa_source": "ColabFold MMseqs2 API (env mode, scripts.mmseqs_query)",
+    "msa_sequences": 16930,
+    "plddt_scale": "0-100 in PDB B-factor column"
   },
-  "notes": "Optional AlphaFlow-PDB comparison frames should be placed in a separate directory (e.g. data/ensembles/alphaflow_pdb/) rather than mixed with AlphaFlow-MD."
+  "notes": "AlphaFlow-MD distilled one-step inference (noisy_first=true, no_diffusion=true) on the 158-aa HPPK sequence (data/raw/HPPK.fasta, first residue THR1, no starting MET). MSA generated once via ColabFold MMseqs2 API (16,930 sequences, ~5 s API query, not included in runtime). Two independent chunks were run concurrently, one per A100 GPU: seed 42 -> alphaflow_frame_0001-0100, seed 43 -> alphaflow_frame_0101-0200. All 200 frames are native all-atom predictions (1,266 standard heavy atoms; CG2ALL not needed; no hydrogens/ligands); single chain A, residue numbering 1-158, B-factor holds AlphaFlow pLDDT on the 0-100 scale (mean CA pLDDT 95.07-96.62). Total runtime 143.33 s is the sum of measured per-sample inference times from runtime_seed42.json (71.67 s) and runtime_seed43.json (71.66 s), excluding MSA query, model loading (~14 s per chunk), feature preprocessing and PDB splitting; wall-clock was ~109 s per chunk on 2 GPUs concurrently (sum of chunk wall times 210 s). peak_vram_gb is the per-GPU PyTorch max_memory_reserved (2.617 GB; max_memory_allocated 2.399 GB). An earlier 10-frame AlphaFlow-MD base 10-step smoke test (separate, not included in this delivery) passed 10/10 official QC and is not counted in raw_generated_frames. Optional AlphaFlow-PDB comparison sampling was not run. Per-frame provenance is in source_manifest.csv."
 }
