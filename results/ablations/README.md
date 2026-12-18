@@ -8,6 +8,7 @@
 
 1. **`atmos_1hka_init`（500 帧）**：ATMOS 从 Apo 晶体 `1HKA_clean.pdb` 出发，与 AF3 起点的主组 `atmos` 使用完全相同的权重、16,384 条 MSA、种子 `101–105` 与采样计划，用于检验连续轨迹模型的**起始结构敏感性**。
 2. **`bioemu2_holo`（25 帧）**：BioEmu2 平衡采样时加入共折叠配体 `HHS`（5 种子 `101–105` × 5 帧），与主组 `bioemu2`（Apo 平衡，500 帧）及 `bioemu2_static`（Apo 静态，25 帧）对比，用于量化**配体诱导契合效应**及共折叠配体姿态准确度。
+3. **柔性侧链 Vina 对接消融（`--flex A:55,A:92`，37 受体）**：不修改阶段 4 刚性主表 [docking_summary.csv](../docking/docking_summary.csv)，使用 Meeko `-f A:55,A:92` 仅放开 `ASN 55` 与 `ARG 92` 侧链旋转（零真值泄漏），在 2 个晶体对照及 7 个主模型各自无偏预选的 5 个代表构象（`sel01_cluster_medoid_c1` + `sel04–sel07_best_pocket_rmsd`）上检验 Apo 侧链诱导契合瓶颈。
 
 ## 文件清单
 
@@ -19,6 +20,8 @@
 | [atmos_init_seed_comparison.csv](atmos_init_seed_comparison.csv) | `atmos`（AF3 起点）与 `atmos_1hka_init`（1HKA 起点）在 5 个配对种子及汇总上的对比（含前 10 帧与后 10 帧中位 Pocket RMSD 漂移） |
 | [bioemu2_holo_ligand_metrics.csv](bioemu2_holo_ligand_metrics.csv) | `bioemu2_holo` 25 帧共折叠 `HHS` 配体相对晶体 `HHS_crystal.pdb` 的质心偏移与对称感知重原子 RMSD（允许羧基 `O6A`/`O6B` 互换） |
 | [bioemu2_mode_comparison.csv](bioemu2_mode_comparison.csv) | BioEmu2 三种模式（`bioemu2_static`、`bioemu2`、`bioemu2_holo`）并排对比表 |
+| [docking_flex_ablation.csv](docking_flex_ablation.csv) | 阶段 4 柔性侧链对接消融（`-f A:55,A:92`，无真值泄漏）逐受体刚性 vs 柔性配对表（37 个受体：2 晶体对照 + 7 模型各自 `sel01` 与 `sel04–sel07`，含 `ASN 55` 自主翻转与 `ARG 92` 侧链 RMSD 变化及互作恢复） |
+| [docking_flex_ablation_summary.csv](docking_flex_ablation_summary.csv) | 柔性侧链对接消融的分模型汇总对比表（刚性 vs 柔性 Top-1 命中率、RMSD 变化、`ASN 55` 翻转率与互作恢复） |
 
 ## 复现方式
 
@@ -27,4 +30,11 @@
 ```bash
 conda activate dev
 python scripts/06_analyze_ablations.py
+```
+
+在完成正式阶段 4 刚性对接（`python scripts/08_run_docking.py`）后，运行柔性侧链对接消融（不修改主表 `results/docking/docking_summary.csv`）：
+
+```bash
+conda activate relax
+python scripts/09_flex_docking_ablation.py --panel best_plus_medoid --flex-residues A:55,A:92
 ```

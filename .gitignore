@@ -34,12 +34,19 @@ Thumbs.db
 !/data/selected_for_docking/*/*_sel[0-9][0-9]_*.pdb
 !/data/selected_for_docking/controls/*_control.pdb
 
-# Local previews, fpocket work files, and docking poses stay off Git
+# Local previews, fpocket work files, and raw docking intermediates stay off Git;
+# curated docking tables, best complexes, and lightweight ligand SDFs are tracked for Stage 5 plotting/PyMOL
 /results/preview/
 /results/fpocket/*
 !/results/fpocket/.gitkeep
 !/results/fpocket/pocket_metrics.csv
 /results/docking/*
 !/results/docking/.gitkeep
+!/results/docking/README.md
 !/results/docking/docking_summary_template.csv
 !/results/docking/docking_summary.csv
+!/results/docking/docking_interaction_details.csv
+!/results/docking/rigid_top1_ligands.sdf
+!/results/docking/rigid_best_rmsd_ligands.sdf
+!/results/docking/best_poses/
+!/results/docking/best_poses_flex/

@@ -12,7 +12,7 @@
 | `clustering/pca_projection.csv`、`clustering/pca_variance.json` | 坐标投影、拟合来源和解释方差 |
 | `clustering/cluster_assignments.csv`、`clustering/cluster_summary.csv` | 逐帧簇标签、簇大小和中心帧 |
 | [fpocket/pocket_metrics.csv](fpocket/pocket_metrics.csv) | 初始只含两个晶体对照的实测结果。正式汇总时会更新为两对照和模型有效帧 |
-| [docking/docking_summary_template.csv](docking/docking_summary_template.csv) | 按 [对接接口](../docs/04_docking_interface_spec.md) 将结果另存为 `docking/docking_summary.csv` |
-| [ablations/](ablations/README.md) | 2 组独立消融对照（`atmos_1hka_init`、`bioemu2_holo`）的轻量统计与配对对比表，由 `scripts/06_analyze_ablations.py` 生成，不进入主表或阶段 4 对接 |
+| [docking/](docking/README.md) | 阶段 4 刚性对接正式汇总（`docking_summary.csv`、`docking_interaction_details.csv`）、72 受体轻量化配体 SDF（`rigid_top1_ligands.sdf`、`rigid_best_rmsd_ligands.sdf`）及 9 组刚性/柔性代表复合物与 PyMOL 脚本（`best_poses/`、`best_poses_flex/`） |
+| [ablations/](ablations/README.md) | 独立消融对照轻量表：阶段 3 消融（`atmos_1hka_init`、`bioemu2_holo`）及阶段 4 柔性侧链对接消融（`docking_flex_ablation*.csv`），不修改主表 |
 
-对接时按 [manifest.csv](../data/selected_for_docking/manifest.csv) 取受体。工作目录、原始姿态和可视化用的最佳姿态均留在本地。组内另行传递出图所需姿态文件。
+对接时按 [manifest.csv](../data/selected_for_docking/manifest.csv) 取受体。中间工作目录 `results/docking/work/`（`.pdbqt`、原始 9 姿态输出与日志）留在本地由 Git 忽略；精选代表复合物与轻量配体 SDF 已随仓库提交，可直接用于阶段 5 作图与 PyMOL 展示。
