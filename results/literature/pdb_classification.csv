@@ -1,0 +1,57 @@
+pdb_id,class,rcsb_bound_components,title,source
+1DY3,organic_ligand_complex,"87Y,ATP,MG","Ternary complex of 7,8-dihydro-6-hydroxymethylpterinpyrophosphokinase from Escherichia coli with ATP and a substrate analogue.",https://www.rcsb.org/structure/1DY3
+1EQM,organic_ligand_complex,"ADP,MG","CRYSTAL STRUCTURE OF BINARY COMPLEX OF 6-HYDROXYMETHYL-7,8-DIHYDROPTERIN PYROPHOSPHOKINASE WITH ADENOSINE-5'-DIPHOSPHATE",https://www.rcsb.org/structure/1EQM
+1EX8,organic_ligand_complex,"A4P,MG","CRYSTAL STRUCTURE OF 6-HYDROXYMETHYL-7,8-DIHYDROPTERIN PYROPHOSPHOKINASE COMPLEXED WITH HP4A, THE TWO-SUBSTRATE-MIMICKING INHIBITOR",https://www.rcsb.org/structure/1EX8
+1F9H,organic_ligand_complex,"APC,MG,PH2","CRYSTAL STRUCTURE OF THE TERNARY COMPLEX OF E. COLI HPPK(R92A) WITH MGAMPCPP AND 6-HYDROXYMETHYL-7,8-DIHYDROPTERIN AT 1.50 ANGSTROM RESOLUTION",https://www.rcsb.org/structure/1F9H
+1G4C,metal_only,MG,CRYSTAL STRUCTURE OF A COMPLEX OF HPPK(R92A) FROM E.COLI WITH MG2+ AT 1.65 ANGSTROM RESOLUTION,https://www.rcsb.org/structure/1G4C
+1HKA,apo_or_no_organic_ligand,,"6-HYDROXYMETHYL-7,8-DIHYDROPTERIN PYROPHOSPHOKINASE",https://www.rcsb.org/structure/1HKA
+1HQ2,organic_ligand_complex,"APC,MG,PH2","CRYSTAL STRUCTURE OF A TERNARY COMPLEX OF E.COLI HPPK(R82A) WITH MGAMPCPP AND 6-HYDROXYMETHYL-7,8-DIHYDROPTERIN AT 1.25 ANGSTROM RESOLUTION",https://www.rcsb.org/structure/1HQ2
+1IM6,apo_or_no_organic_ligand,,CRYSTAL STRUCTURE OF UNLIGATED HPPK(R82A) FROM E.COLI AT 1.74 ANGSTROM RESOLUTION,https://www.rcsb.org/structure/1IM6
+1KBR,apo_or_no_organic_ligand,,CRYSTAL STRUCTURE OF UNLIGATED HPPK(R92A) FROM E.COLI AT 1.55 ANGSTROM RESOLUTION,https://www.rcsb.org/structure/1KBR
+1Q0N,organic_ligand_complex,"APC,MG,PH2","CRYSTAL STRUCTURE OF A TERNARY COMPLEX OF 6-HYDROXYMETHYL-7,8-DIHYDROPTERIN PYROPHOSPHOKINASE FROM E. COLI WITH MGAMPCPP AND 6-HYDROXYMETHYL-7,8-DIHYDROPTERIN AT 1.25 ANGSTROM RESOLUTION",https://www.rcsb.org/structure/1Q0N
+1RAO,organic_ligand_complex,,CRYSTAL STRUCTURE OF A TERNARY COMPLEX OF E. COLI HPPK WITH AMP AND 6-HYDROXYMETHYLPTERIN-DIPHOSPHATE AT 1.56 ANGSTROM RESOLUTION,https://www.rcsb.org/structure/1RAO
+1RB0,organic_ligand_complex,,CRYSTAL STRUCTURE OF A BINARY COMPLEX OF E. COLI HPPK WITH 6-HYDROXYMETHYLPTERIN-DIPHOSPHATE AT 1.35 ANGSTROM RESOLUTION,https://www.rcsb.org/structure/1RB0
+1RTZ,apo_or_no_organic_ligand,"GOL,MG",CRYSTAL STRUCTURE OF E.COLI APO-HPPK(V83G/DEL84-89) AT 1.33 ANGSTROM RESOLUTION,https://www.rcsb.org/structure/1RTZ
+1RU1,organic_ligand_complex,"APC,MG,PH2","CRYSTAL STRUCTURE OF A TERNARY COMPLEX OF E. COLI HPPK(V83G/DEL84-89) WITH MGAMPCPP AND 6-HYDROXYMETHYL-7,8-DIHYDROPTERIN AT 1.40 ANGSTROM RESOLUTION (MONOCLINIC FORM)",https://www.rcsb.org/structure/1RU1
+1RU2,organic_ligand_complex,"APC,HHR,MG",CRYSTAL STRUCTURE OF A TERNARY COMPLEX OF E.COLI HPPK(V83G/DEL84-89) WITH MGAMPCPP AND 6-HYDROXYMETHYLPTERIN AT 1.48 ANGSTROM RESOLUTION (ORTHORHOMBIC FORM),https://www.rcsb.org/structure/1RU2
+1TMJ,apo_or_no_organic_ligand,MG,Crystal structure of E.coli apo-HPPK(W89A) at 1.45 Angstrom resolution,https://www.rcsb.org/structure/1TMJ
+1TMM,organic_ligand_complex,"APC,HHR,MG",Crystal structure of ternary complex of E.coli HPPK(W89A) with MGAMPCPP and 6-Hydroxymethylpterin,https://www.rcsb.org/structure/1TMM
+3HCX,apo_or_no_organic_ligand,,Crystal structure of E. coli HPPK(N10A),https://www.rcsb.org/structure/3HCX
+3HD1,organic_ligand_complex,"APC,MG",Crystal structure of E. coli HPPK(N10A) in complex with MgAMPCPP,https://www.rcsb.org/structure/3HD1
+3HD2,organic_ligand_complex,"APC,MG",Crystal structure of E. coli HPPK(Q50A) in complex with MgAMPCPP and pterin,https://www.rcsb.org/structure/3HD2
+3HSD,metal_only,MG,Crystal structure of E. coli HPPK(Y53A),https://www.rcsb.org/structure/3HSD
+3HSG,organic_ligand_complex,"APC,MG",Crystal structure of E. coli HPPK(Y53A) in complex with MgAMPCPP,https://www.rcsb.org/structure/3HSG
+3HSJ,apo_or_no_organic_ligand,,Crystal structure of E. coli HPPK(N55A),https://www.rcsb.org/structure/3HSJ
+3HSZ,apo_or_no_organic_ligand,,Crystal structure of E. coli HPPK(F123A),https://www.rcsb.org/structure/3HSZ
+3HT0,organic_ligand_complex,"APC,MG",Crystal structure of E. coli HPPK(F123A) in complex with MgAMPCPP,https://www.rcsb.org/structure/3HT0
+3ILI,apo_or_no_organic_ligand,,Crystal structure of E. coli HPPK(D95A),https://www.rcsb.org/structure/3ILI
+3ILJ,organic_ligand_complex,"APC,MG",Crystal structure of E. coli HPPK(D95A) in complex with MgAMPCPP,https://www.rcsb.org/structure/3ILJ
+3ILL,apo_or_no_organic_ligand,,Crystal structure of E. coli HPPK(D97A),https://www.rcsb.org/structure/3ILL
+3ILO,organic_ligand_complex,"APC,MG","Crystal structure of E. coli HPPK(D97A) in complex with MgAMPCPP and 6-hydroxymethyl-7,8-dihydropterin",https://www.rcsb.org/structure/3ILO
+3IP0,organic_ligand_complex,"APC,HHR,HHS,MG",Crystal structure of E. coli HPPK in complex with MgAMPCPP and 6-hydroxymethylpterin/6-carboxypterin,https://www.rcsb.org/structure/3IP0
+3KUE,apo_or_no_organic_ligand,,Crystal structure of E. coli HPPK(E77A),https://www.rcsb.org/structure/3KUE
+3KUG,apo_or_no_organic_ligand,,Crystal structure of E. coli HPPK(H115A),https://www.rcsb.org/structure/3KUG
+3KUH,organic_ligand_complex,"APC,MG,PH2",Crystal structure of E. coli HPPK(H115A) in complex with AMPCPP and HP,https://www.rcsb.org/structure/3KUH
+3UD5,organic_ligand_complex,,Crystal structure of E. coli HPPK in complex with bisubstrate analogue inhibitor J1A,https://www.rcsb.org/structure/3UD5
+3UDE,organic_ligand_complex,,Crystal structure of E. coli HPPK in complex with bisubstrate analogue inhibitor J1B,https://www.rcsb.org/structure/3UDE
+3UDV,organic_ligand_complex,,Crystal structure of E. coli HPPK in complex with bisubstrate analogue inhibitor J1C,https://www.rcsb.org/structure/3UDV
+4F7V,organic_ligand_complex,,Crystal structure of E. coli HPPK in complex with bisubstrate analogue inhibitor J1D (HP26),https://www.rcsb.org/structure/4F7V
+4M5G,organic_ligand_complex,"APC,CA","The Identification, Analysis and Structure-Based Development of Novel Inhibitors of 6-hydroxymethyl-7,8-dihydropterin pyrophosphokinase",https://www.rcsb.org/structure/4M5G
+4M5H,organic_ligand_complex,"APC,CA","The Identification, Analysis and Structure-Based Development of Novel Inhibitors of 6-hydroxymethyl-7,8-dihydropterin pyrophosphokinase",https://www.rcsb.org/structure/4M5H
+4M5I,organic_ligand_complex,"APC,CA","The Identification, Analysis and Structure-Based Development of Novel Inhibitors of 6-hydroxymethyl-7,8-dihydropterin pyrophosphokinase",https://www.rcsb.org/structure/4M5I
+4M5J,organic_ligand_complex,"APC,MG","The Identification, Analysis and Structure-Based Development of Novel Inhibitors of 6-hydroxymethyl-7,8-dihydropterin pyrophosphokinase",https://www.rcsb.org/structure/4M5J
+4M5K,organic_ligand_complex,"APC,CA","The Identification, Analysis and Structure-Based Development of Novel Inhibitors of 6-hydroxymethyl-7,8-dihydropterin pyrophosphokinase",https://www.rcsb.org/structure/4M5K
+4M5L,organic_ligand_complex,"APC,CA","The Identification, Analysis and Structure-Based Development of Novel Inhibitors of 6-hydroxymethyl-7,8-dihydropterin pyrophosphokinase",https://www.rcsb.org/structure/4M5L
+4M5M,organic_ligand_complex,"APC,CA","The Identification, Analysis and Structure-Based Development of Novel Inhibitors of 6-hydroxymethyl-7,8-dihydropterin pyrophosphokinase",https://www.rcsb.org/structure/4M5M
+4M5N,organic_ligand_complex,"APC,MG","The Identification, Analysis and Structure-Based Development of Novel Inhibitors of 6-hydroxymethyl-7,8-dihydropterin pyrophosphokinase",https://www.rcsb.org/structure/4M5N
+5ETK,organic_ligand_complex,"APC,CA,NA","E. coli 6-hydroxymethyl-7,8-dihydropterin pyrophosphokinase complexed with AMPCPP and inhibitor at 1.09 angstrom resolution",https://www.rcsb.org/structure/5ETK
+5ETL,organic_ligand_complex,"ATP,CA","E. coli 6-hydroxymethyl-7,8-dihydropterin pyrophosphokinase complexed with AMPCPP and inhibitor at 1.82 angstrom resolution",https://www.rcsb.org/structure/5ETL
+5ETM,organic_ligand_complex,"APC,CA,NA","E. coli 6-hydroxymethyl-7,8-dihydropterin pyrophosphokinase complexed with AMPCPP and inhibitor at 1.46 angstrom resolution",https://www.rcsb.org/structure/5ETM
+5ETN,organic_ligand_complex,"ATP,CA,NA","E. coli 6-hydroxymethyl-7,8-dihydropterin pyrophosphokinase complexed with AMPCPP and inhibitor at 1.40 angstrom resolution",https://www.rcsb.org/structure/5ETN
+5ETO,organic_ligand_complex,"APC,CA","E. coli 6-hydroxymethyl-7,8-dihydropterin pyrophosphokinase complexed with AMPCPP and inhibitor at 1.07 angstrom resolution",https://www.rcsb.org/structure/5ETO
+5ETP,organic_ligand_complex,"APC,CA,NA","E. coli 6-hydroxymethyl-7,8-dihydropterin pyrophosphokinase complexed with AMPCPP and inhibitor at 1.05 angstrom resolution",https://www.rcsb.org/structure/5ETP
+6AN4,organic_ligand_complex,,Crystal structure of Escherichia coli HPPK in complex with bisubstrate analogue inhibitor HP-39 (J1F),https://www.rcsb.org/structure/6AN4
+6AN6,organic_ligand_complex,,Crystal structure of Escherichia coli HPPK in complex with bisubstrate analogue inhibitor HP-72,https://www.rcsb.org/structure/6AN6
+7KDO,organic_ligand_complex,,Crystal structure of Escherichia coli HPPK in complex with bisubstrate inhibitor HP-73,https://www.rcsb.org/structure/7KDO
+7KDR,organic_ligand_complex,,Crystal structure of Escherichia coli HPPK in complex with bisubstrate inhibitor HP-75,https://www.rcsb.org/structure/7KDR
+8SIF,organic_ligand_complex,,Crystal structure of Escherichia coli HPPK in complex with bisubstrate inhibitor HP-101,https://www.rcsb.org/structure/8SIF

@@ -1,0 +1,627 @@
+{
+  "1DY3": {
+    "struct": {
+      "title": "Ternary complex of 7,8-dihydro-6-hydroxymethylpterinpyrophosphokinase from Escherichia coli with ATP and a substrate analogue."
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": [
+        "87Y",
+        "ATP",
+        "MG"
+      ]
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/1DY3"
+  },
+  "1EQM": {
+    "struct": {
+      "title": "CRYSTAL STRUCTURE OF BINARY COMPLEX OF 6-HYDROXYMETHYL-7,8-DIHYDROPTERIN PYROPHOSPHOKINASE WITH ADENOSINE-5'-DIPHOSPHATE"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": [
+        "ADP",
+        "MG"
+      ]
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/1EQM"
+  },
+  "1EX8": {
+    "struct": {
+      "title": "CRYSTAL STRUCTURE OF 6-HYDROXYMETHYL-7,8-DIHYDROPTERIN PYROPHOSPHOKINASE COMPLEXED WITH HP4A, THE TWO-SUBSTRATE-MIMICKING INHIBITOR"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": [
+        "A4P",
+        "MG"
+      ]
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/1EX8"
+  },
+  "1F9H": {
+    "struct": {
+      "title": "CRYSTAL STRUCTURE OF THE TERNARY COMPLEX OF E. COLI HPPK(R92A) WITH MGAMPCPP AND 6-HYDROXYMETHYL-7,8-DIHYDROPTERIN AT 1.50 ANGSTROM RESOLUTION"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": [
+        "APC",
+        "MG",
+        "PH2"
+      ]
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/1F9H"
+  },
+  "1G4C": {
+    "struct": {
+      "title": "CRYSTAL STRUCTURE OF A COMPLEX OF HPPK(R92A) FROM E.COLI WITH MG2+ AT 1.65 ANGSTROM RESOLUTION"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": [
+        "MG"
+      ]
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/1G4C"
+  },
+  "1HKA": {
+    "struct": {
+      "title": "6-HYDROXYMETHYL-7,8-DIHYDROPTERIN PYROPHOSPHOKINASE"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": []
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/1HKA"
+  },
+  "1HQ2": {
+    "struct": {
+      "title": "CRYSTAL STRUCTURE OF A TERNARY COMPLEX OF E.COLI HPPK(R82A) WITH MGAMPCPP AND 6-HYDROXYMETHYL-7,8-DIHYDROPTERIN AT 1.25 ANGSTROM RESOLUTION"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": [
+        "APC",
+        "MG",
+        "PH2"
+      ]
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/1HQ2"
+  },
+  "1IM6": {
+    "struct": {
+      "title": "CRYSTAL STRUCTURE OF UNLIGATED HPPK(R82A) FROM E.COLI AT 1.74 ANGSTROM RESOLUTION"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": []
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/1IM6"
+  },
+  "1KBR": {
+    "struct": {
+      "title": "CRYSTAL STRUCTURE OF UNLIGATED HPPK(R92A) FROM E.COLI AT 1.55 ANGSTROM RESOLUTION"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": []
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/1KBR"
+  },
+  "1Q0N": {
+    "struct": {
+      "title": "CRYSTAL STRUCTURE OF A TERNARY COMPLEX OF 6-HYDROXYMETHYL-7,8-DIHYDROPTERIN PYROPHOSPHOKINASE FROM E. COLI WITH MGAMPCPP AND 6-HYDROXYMETHYL-7,8-DIHYDROPTERIN AT 1.25 ANGSTROM RESOLUTION"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": [
+        "APC",
+        "MG",
+        "PH2"
+      ]
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/1Q0N"
+  },
+  "1RAO": {
+    "struct": {
+      "title": "CRYSTAL STRUCTURE OF A TERNARY COMPLEX OF E. COLI HPPK WITH AMP AND 6-HYDROXYMETHYLPTERIN-DIPHOSPHATE AT 1.56 ANGSTROM RESOLUTION"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": []
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/1RAO"
+  },
+  "1RB0": {
+    "struct": {
+      "title": "CRYSTAL STRUCTURE OF A BINARY COMPLEX OF E. COLI HPPK WITH 6-HYDROXYMETHYLPTERIN-DIPHOSPHATE AT 1.35 ANGSTROM RESOLUTION"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": []
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/1RB0"
+  },
+  "1RTZ": {
+    "struct": {
+      "title": "CRYSTAL STRUCTURE OF E.COLI APO-HPPK(V83G/DEL84-89) AT 1.33 ANGSTROM RESOLUTION"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": [
+        "GOL",
+        "MG"
+      ]
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/1RTZ"
+  },
+  "1RU1": {
+    "struct": {
+      "title": "CRYSTAL STRUCTURE OF A TERNARY COMPLEX OF E. COLI HPPK(V83G/DEL84-89) WITH MGAMPCPP AND 6-HYDROXYMETHYL-7,8-DIHYDROPTERIN AT 1.40 ANGSTROM RESOLUTION (MONOCLINIC FORM)"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": [
+        "APC",
+        "MG",
+        "PH2"
+      ]
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/1RU1"
+  },
+  "1RU2": {
+    "struct": {
+      "title": "CRYSTAL STRUCTURE OF A TERNARY COMPLEX OF E.COLI HPPK(V83G/DEL84-89) WITH MGAMPCPP AND 6-HYDROXYMETHYLPTERIN AT 1.48 ANGSTROM RESOLUTION (ORTHORHOMBIC FORM)"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": [
+        "APC",
+        "HHR",
+        "MG"
+      ]
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/1RU2"
+  },
+  "1TMJ": {
+    "struct": {
+      "title": "Crystal structure of E.coli apo-HPPK(W89A) at 1.45 Angstrom resolution"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": [
+        "MG"
+      ]
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/1TMJ"
+  },
+  "1TMM": {
+    "struct": {
+      "title": "Crystal structure of ternary complex of E.coli HPPK(W89A) with MGAMPCPP and 6-Hydroxymethylpterin"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": [
+        "APC",
+        "HHR",
+        "MG"
+      ]
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/1TMM"
+  },
+  "3HCX": {
+    "struct": {
+      "title": "Crystal structure of E. coli HPPK(N10A)"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": []
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/3HCX"
+  },
+  "3HD1": {
+    "struct": {
+      "title": "Crystal structure of E. coli HPPK(N10A) in complex with MgAMPCPP"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": [
+        "APC",
+        "MG"
+      ]
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/3HD1"
+  },
+  "3HD2": {
+    "struct": {
+      "title": "Crystal structure of E. coli HPPK(Q50A) in complex with MgAMPCPP and pterin"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": [
+        "APC",
+        "MG"
+      ]
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/3HD2"
+  },
+  "3HSD": {
+    "struct": {
+      "title": "Crystal structure of E. coli HPPK(Y53A)"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": [
+        "MG"
+      ]
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/3HSD"
+  },
+  "3HSG": {
+    "struct": {
+      "title": "Crystal structure of E. coli HPPK(Y53A) in complex with MgAMPCPP"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": [
+        "APC",
+        "MG"
+      ]
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/3HSG"
+  },
+  "3HSJ": {
+    "struct": {
+      "title": "Crystal structure of E. coli HPPK(N55A)"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": []
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/3HSJ"
+  },
+  "3HSZ": {
+    "struct": {
+      "title": "Crystal structure of E. coli HPPK(F123A)"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": []
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/3HSZ"
+  },
+  "3HT0": {
+    "struct": {
+      "title": "Crystal structure of E. coli HPPK(F123A) in complex with MgAMPCPP"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": [
+        "APC",
+        "MG"
+      ]
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/3HT0"
+  },
+  "3ILI": {
+    "struct": {
+      "title": "Crystal structure of E. coli HPPK(D95A)"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": []
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/3ILI"
+  },
+  "3ILJ": {
+    "struct": {
+      "title": "Crystal structure of E. coli HPPK(D95A) in complex with MgAMPCPP"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": [
+        "APC",
+        "MG"
+      ]
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/3ILJ"
+  },
+  "3ILL": {
+    "struct": {
+      "title": "Crystal structure of E. coli HPPK(D97A)"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": []
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/3ILL"
+  },
+  "3ILO": {
+    "struct": {
+      "title": "Crystal structure of E. coli HPPK(D97A) in complex with MgAMPCPP and 6-hydroxymethyl-7,8-dihydropterin"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": [
+        "APC",
+        "MG"
+      ]
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/3ILO"
+  },
+  "3IP0": {
+    "struct": {
+      "title": "Crystal structure of E. coli HPPK in complex with MgAMPCPP and 6-hydroxymethylpterin/6-carboxypterin"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": [
+        "APC",
+        "HHR",
+        "HHS",
+        "MG"
+      ]
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/3IP0"
+  },
+  "3KUE": {
+    "struct": {
+      "title": "Crystal structure of E. coli HPPK(E77A)"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": []
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/3KUE"
+  },
+  "3KUG": {
+    "struct": {
+      "title": "Crystal structure of E. coli HPPK(H115A)"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": []
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/3KUG"
+  },
+  "3KUH": {
+    "struct": {
+      "title": "Crystal structure of E. coli HPPK(H115A) in complex with AMPCPP and HP"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": [
+        "APC",
+        "MG",
+        "PH2"
+      ]
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/3KUH"
+  },
+  "3UD5": {
+    "struct": {
+      "title": "Crystal structure of E. coli HPPK in complex with bisubstrate analogue inhibitor J1A"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": []
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/3UD5"
+  },
+  "3UDE": {
+    "struct": {
+      "title": "Crystal structure of E. coli HPPK in complex with bisubstrate analogue inhibitor J1B"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": []
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/3UDE"
+  },
+  "3UDV": {
+    "struct": {
+      "title": "Crystal structure of E. coli HPPK in complex with bisubstrate analogue inhibitor J1C"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": []
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/3UDV"
+  },
+  "4F7V": {
+    "struct": {
+      "title": "Crystal structure of E. coli HPPK in complex with bisubstrate analogue inhibitor J1D (HP26)"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": []
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/4F7V"
+  },
+  "4M5G": {
+    "struct": {
+      "title": "The Identification, Analysis and Structure-Based Development of Novel Inhibitors of 6-hydroxymethyl-7,8-dihydropterin pyrophosphokinase"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": [
+        "APC",
+        "CA"
+      ]
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/4M5G"
+  },
+  "4M5H": {
+    "struct": {
+      "title": "The Identification, Analysis and Structure-Based Development of Novel Inhibitors of 6-hydroxymethyl-7,8-dihydropterin pyrophosphokinase"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": [
+        "APC",
+        "CA"
+      ]
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/4M5H"
+  },
+  "4M5I": {
+    "struct": {
+      "title": "The Identification, Analysis and Structure-Based Development of Novel Inhibitors of 6-hydroxymethyl-7,8-dihydropterin pyrophosphokinase"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": [
+        "APC",
+        "CA"
+      ]
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/4M5I"
+  },
+  "4M5J": {
+    "struct": {
+      "title": "The Identification, Analysis and Structure-Based Development of Novel Inhibitors of 6-hydroxymethyl-7,8-dihydropterin pyrophosphokinase"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": [
+        "APC",
+        "MG"
+      ]
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/4M5J"
+  },
+  "4M5K": {
+    "struct": {
+      "title": "The Identification, Analysis and Structure-Based Development of Novel Inhibitors of 6-hydroxymethyl-7,8-dihydropterin pyrophosphokinase"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": [
+        "APC",
+        "CA"
+      ]
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/4M5K"
+  },
+  "4M5L": {
+    "struct": {
+      "title": "The Identification, Analysis and Structure-Based Development of Novel Inhibitors of 6-hydroxymethyl-7,8-dihydropterin pyrophosphokinase"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": [
+        "APC",
+        "CA"
+      ]
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/4M5L"
+  },
+  "4M5M": {
+    "struct": {
+      "title": "The Identification, Analysis and Structure-Based Development of Novel Inhibitors of 6-hydroxymethyl-7,8-dihydropterin pyrophosphokinase"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": [
+        "APC",
+        "CA"
+      ]
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/4M5M"
+  },
+  "4M5N": {
+    "struct": {
+      "title": "The Identification, Analysis and Structure-Based Development of Novel Inhibitors of 6-hydroxymethyl-7,8-dihydropterin pyrophosphokinase"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": [
+        "APC",
+        "MG"
+      ]
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/4M5N"
+  },
+  "5ETK": {
+    "struct": {
+      "title": "E. coli 6-hydroxymethyl-7,8-dihydropterin pyrophosphokinase complexed with AMPCPP and inhibitor at 1.09 angstrom resolution"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": [
+        "APC",
+        "CA",
+        "NA"
+      ]
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/5ETK"
+  },
+  "5ETL": {
+    "struct": {
+      "title": "E. coli 6-hydroxymethyl-7,8-dihydropterin pyrophosphokinase complexed with AMPCPP and inhibitor at 1.82 angstrom resolution"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": [
+        "ATP",
+        "CA"
+      ]
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/5ETL"
+  },
+  "5ETM": {
+    "struct": {
+      "title": "E. coli 6-hydroxymethyl-7,8-dihydropterin pyrophosphokinase complexed with AMPCPP and inhibitor at 1.46 angstrom resolution"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": [
+        "APC",
+        "CA",
+        "NA"
+      ]
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/5ETM"
+  },
+  "5ETN": {
+    "struct": {
+      "title": "E. coli 6-hydroxymethyl-7,8-dihydropterin pyrophosphokinase complexed with AMPCPP and inhibitor at 1.40 angstrom resolution"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": [
+        "ATP",
+        "CA",
+        "NA"
+      ]
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/5ETN"
+  },
+  "5ETO": {
+    "struct": {
+      "title": "E. coli 6-hydroxymethyl-7,8-dihydropterin pyrophosphokinase complexed with AMPCPP and inhibitor at 1.07 angstrom resolution"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": [
+        "APC",
+        "CA"
+      ]
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/5ETO"
+  },
+  "5ETP": {
+    "struct": {
+      "title": "E. coli 6-hydroxymethyl-7,8-dihydropterin pyrophosphokinase complexed with AMPCPP and inhibitor at 1.05 angstrom resolution"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": [
+        "APC",
+        "CA",
+        "NA"
+      ]
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/5ETP"
+  },
+  "6AN4": {
+    "struct": {
+      "pdbx_CASP_flag": "N",
+      "title": "Crystal structure of Escherichia coli HPPK in complex with bisubstrate analogue inhibitor HP-39 (J1F)"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": []
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/6AN4"
+  },
+  "6AN6": {
+    "struct": {
+      "pdbx_CASP_flag": "N",
+      "title": "Crystal structure of Escherichia coli HPPK in complex with bisubstrate analogue inhibitor HP-72"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": []
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/6AN6"
+  },
+  "7KDO": {
+    "struct": {
+      "pdbx_CASP_flag": "N",
+      "title": "Crystal structure of Escherichia coli HPPK in complex with bisubstrate inhibitor HP-73"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": []
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/7KDO"
+  },
+  "7KDR": {
+    "struct": {
+      "pdbx_CASP_flag": "N",
+      "title": "Crystal structure of Escherichia coli HPPK in complex with bisubstrate inhibitor HP-75"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": []
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/7KDR"
+  },
+  "8SIF": {
+    "struct": {
+      "pdbx_CASP_flag": "N",
+      "title": "Crystal structure of Escherichia coli HPPK in complex with bisubstrate inhibitor HP-101"
+    },
+    "rcsb_entry_info": {
+      "nonpolymer_bound_components": []
+    },
+    "source_url": "https://data.rcsb.org/rest/v1/core/entry/8SIF"
+  }
+}
