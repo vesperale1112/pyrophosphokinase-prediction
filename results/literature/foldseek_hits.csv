@@ -1,0 +1,662 @@
+target,sequence_identity_pct,alignment_length,query_coverage_pct,evalue,score,probability
+3hsj-assembly1.cif.gz_A Crystal structure of E. coli HPPK(N55A),99.3,158,100.0,1.022e-31,1226,1
+3ilj-assembly1.cif.gz_A Crystal structure of E. coli HPPK(D95A) in complex with MgAMPCPP,99.3,158,100.0,2.084e-30,1148,1
+7kdo-assembly1.cif.gz_A Crystal structure of Escherichia coli HPPK in complex with bisubstrate inhibitor HP-73,97.4,158,100.0,2.031e-29,1103,1
+3ht0-assembly1.cif.gz_A Crystal structure of E. coli HPPK(F123A) in complex with MgAMPCPP,99.3,158,100.0,1.242e-29,1090,1
+3udv-assembly1.cif.gz_A Crystal structure of E. coli HPPK in complex with bisubstrate analogue inhibitor J1C,97.4,158,100.0,9.459e-29,1082,1
+3hsg-assembly1.cif.gz_A Crystal structure of E. coli HPPK(Y53A) in complex with MgAMPCPP,99.3,158,100.0,2.443e-29,1082,1
+"3ilo-assembly1.cif.gz_A Crystal structure of E. coli HPPK(D97A) in complex with MgAMPCPP and 6-hydroxymethyl-7,8-dihydropterin",99.3,158,100.0,2.443e-29,1078,1
+3hd1-assembly1.cif.gz_A Crystal structure of E. coli HPPK(N10A) in complex with MgAMPCPP,99.3,158,100.0,2.297e-29,1075,1
+3kuh-assembly1.cif.gz_A Crystal structure of E. coli HPPK(H115A) in complex with AMPCPP and HP,99.3,158,100.0,3.534e-29,1072,1
+7kdr-assembly1.cif.gz_A Crystal structure of Escherichia coli HPPK in complex with bisubstrate inhibitor HP-75,100,158,100.0,3.323e-29,1061,1
+3kue-assembly1.cif.gz_A Crystal structure of E. coli HPPK(E77A),99.3,158,100.0,8.364e-29,1059,1
+1tmm-assembly1.cif.gz_A Crystal structure of ternary complex of E.coli HPPK(W89A) with MGAMPCPP and 6-Hydroxymethylpterin,99.3,158,100.0,7.864e-29,1058,1
+3hd2-assembly1.cif.gz_A Crystal structure of E. coli HPPK(Q50A) in complex with MgAMPCPP and pterin,99.3,158,100.0,1.006e-28,1057,1
+"1ru1-assembly2.cif.gz_B CRYSTAL STRUCTURE OF A TERNARY COMPLEX OF E. COLI HPPK(V83G/DEL84-89) WITH MGAMPCPP AND 6-HYDROXYMETHYL-7,8-DIHYDROPTERIN AT 1.40 ANGSTROM RESOLUTION (MONOCLINIC FORM)",95.5,158,100.0,9.218e-28,1039,1
+1im6-assembly1.cif.gz_A CRYSTAL STRUCTURE OF UNLIGATED HPPK(R82A) FROM E.COLI AT 1.74 ANGSTROM RESOLUTION,99.3,158,100.0,4.982e-28,1031,1
+6an4-assembly1.cif.gz_A Crystal structure of Escherichia coli HPPK in complex with bisubstrate analogue inhibitor HP-39 (J1F),95.5,158,100.0,2.182e-27,1027,1
+"4m5j-assembly1.cif.gz_A The Identification, Analysis and Structure-Based Development of Novel Inhibitors of 6-hydroxymethyl-7,8-dihydropterin pyrophosphokinase",98.7,158,100.0,1.254e-27,1019,1
+"5etl-assembly1.cif.gz_A E. coli 6-hydroxymethyl-7,8-dihydropterin pyrophosphokinase complexed with AMPCPP and inhibitor at 1.82 angstrom resolution",96.2,158,100.0,5.491e-27,1016,1
+"1ru1-assembly1.cif.gz_A CRYSTAL STRUCTURE OF A TERNARY COMPLEX OF E. COLI HPPK(V83G/DEL84-89) WITH MGAMPCPP AND 6-HYDROXYMETHYL-7,8-DIHYDROPTERIN AT 1.40 ANGSTROM RESOLUTION (MONOCLINIC FORM)",90.5,158,100.0,2.261e-26,1012,1
+"5etl-assembly3.cif.gz_C E. coli 6-hydroxymethyl-7,8-dihydropterin pyrophosphokinase complexed with AMPCPP and inhibitor at 1.82 angstrom resolution",97.4,158,100.0,8.447e-27,1000,1
+1kbr-assembly1.cif.gz_A CRYSTAL STRUCTURE OF UNLIGATED HPPK(R92A) FROM E.COLI AT 1.55 ANGSTROM RESOLUTION,99.3,158,100.0,4.037e-27,999,1
+"5etl-assembly2.cif.gz_B E. coli 6-hydroxymethyl-7,8-dihydropterin pyrophosphokinase complexed with AMPCPP and inhibitor at 1.82 angstrom resolution",96.2,158,100.0,2.557e-26,991,1
+1ru2-assembly1.cif.gz_A CRYSTAL STRUCTURE OF A TERNARY COMPLEX OF E.COLI HPPK(V83G/DEL84-89) WITH MGAMPCPP AND 6-HYDROXYMETHYLPTERIN AT 1.48 ANGSTROM RESOLUTION (ORTHORHOMBIC FORM),91.7,158,100.0,6.844e-26,975,1
+2qx0-assembly1.cif.gz_B Crystal Structure of Yersinia pestis HPPK (Ternary Complex),62.8,159,99.37,2.19e-20,731,1
+"1cbk-assembly1.cif.gz_B 7,8-DIHYDRO-6-HYDROXYMETHYLPTERIN-PYROPHOSPHOKINASE FROM HAEMOPHILUS INFLUENZAE",54.7,159,99.37,7.235e-21,730,1
+"4cyu-assembly2.cif.gz_B Staphylococcus aureus 7,8-Dihydro-6-hydroxymethylpterin- pyrophosphokinase in complex with AMPCPP",35.6,160,99.37,1.147e-14,518,1
+4ad6-assembly1.cif.gz_A Synthesis and SAR of guanine based analogues for HPPK inhibitors,36.8,160,99.37,5.48e-15,514,1
+"4cyu-assembly1.cif.gz_A Staphylococcus aureus 7,8-Dihydro-6-hydroxymethylpterin- pyrophosphokinase in complex with AMPCPP",35.6,160,99.37,2.122e-14,510,1
+"3mco-assembly1.cif.gz_A Crystal Structure of the 6-hyroxymethyl-7,8-dihydropterin pyrophosphokinase dihydropteroate synthase bifunctional enzyme from Francisella tularensis",31,161,98.73,1.393e-12,445,1
+4pzv-assembly1.cif.gz_A Crystal structure of Francisella tularensis HPPK-DHPS in complex with bisubstrate analog HPPK inhibitor J1D,31.7,164,99.37,9.054e-13,441,1
+"3mcn-assembly1.cif.gz_A Crystal Structure of the 6-hyroxymethyl-7,8-dihydropterin pyrophosphokinase dihydropteroate synthase bifunctional enzyme from Francisella tularensis",30.3,158,98.73,8.824e-12,421,1
+"3mcn-assembly2.cif.gz_B Crystal Structure of the 6-hyroxymethyl-7,8-dihydropterin pyrophosphokinase dihydropteroate synthase bifunctional enzyme from Francisella tularensis",30.3,158,98.73,1.736e-11,410,1
+"2bmb-assembly1.cif.gz_A X-ray structure of the bifunctional 6-hydroxymethyl-7,8- dihydroxypterin pyrophosphokinase dihydropteroate synthase from Saccharomyces cerevisiae",30.9,155,93.67,1.444e-11,405,1
+"3mco-assembly2.cif.gz_B Crystal Structure of the 6-hyroxymethyl-7,8-dihydropterin pyrophosphokinase dihydropteroate synthase bifunctional enzyme from Francisella tularensis",27.8,158,98.73,3.213e-11,400,1
+"3mcm-assembly2.cif.gz_B Crystal Structure of the 6-hyroxymethyl-7,8-dihydropterin pyrophosphokinase dihydropteroate synthase bifunctional enzyme from Francisella tularensis",28.3,159,99.37,1.323e-10,384,1
+"3mcm-assembly1.cif.gz_A Crystal Structure of the 6-hyroxymethyl-7,8-dihydropterin pyrophosphokinase dihydropteroate synthase bifunctional enzyme from Francisella tularensis",27.6,159,98.73,1.407e-10,382,1
+7mpy-assembly2.cif.gz_B Crystal structure of cytosolic HPPK-DHPS from A.thaliana,31.6,161,93.67,1.17e-10,359,1
+7mpy-assembly1.cif.gz_A Crystal structure of cytosolic HPPK-DHPS from A.thaliana,29.1,161,93.67,1.914e-10,338,1
+"2cg8-assembly1.cif.gz_B-2 The bifunctional dihydroneopterin aldolase 6-hydroxymethyl-7,8- dihydropterin synthase from Streptococcus pneumoniae",27.7,148,93.04,1.817e-08,317,1
+"2cg8-assembly1.cif.gz_D-2 The bifunctional dihydroneopterin aldolase 6-hydroxymethyl-7,8- dihydropterin synthase from Streptococcus pneumoniae",31.7,151,93.04,1.511e-08,302,1
+"2cg8-assembly1.cif.gz_C-2 The bifunctional dihydroneopterin aldolase 6-hydroxymethyl-7,8- dihydropterin synthase from Streptococcus pneumoniae",27,148,93.04,3.576e-08,300,1
+"2cg8-assembly1.cif.gz_A-2 The bifunctional dihydroneopterin aldolase 6-hydroxymethyl-7,8- dihydropterin synthase from Streptococcus pneumoniae",27.7,148,93.04,4.044e-08,296,1
+5z79-assembly1.cif.gz_A Crystal Structure Analysis of the HPPK-DHPS in complex with substrates,13.4,261,94.3,3.981e-05,177,1
+5z79-assembly3.cif.gz_F Crystal Structure Analysis of the HPPK-DHPS in complex with substrates,14.2,259,94.3,7.833e-05,168,1
+5z79-assembly2.cif.gz_D Crystal Structure Analysis of the HPPK-DHPS in complex with substrates,13.3,270,94.3,9.421e-05,166,1
+5z79-assembly1.cif.gz_B Crystal Structure Analysis of the HPPK-DHPS in complex with substrates,14.3,251,94.3,7.365e-05,165,1
+5z79-assembly2.cif.gz_C Crystal Structure Analysis of the HPPK-DHPS in complex with substrates,13.4,275,94.3,0.0001449,160,1
+6jwy-assembly1.cif.gz_A Crystal structure of Plasmodium falciparum HPPK-DHPS A437G with SDX-DHP,13.1,251,94.3,0.0003033,154,1
+5z79-assembly3.cif.gz_E Crystal Structure Analysis of the HPPK-DHPS in complex with substrates,13,261,94.3,0.0001971,154,1
+6jwx-assembly1.cif.gz_B Crystal structure of Plasmodium falciparum HPPK-DHPS wild type with SDX-DHP,12.6,237,94.3,0.0001743,150,1
+6jwv-assembly1.cif.gz_A Crystal structure of Plasmodium falciparum HPPK-DHPS A437G with STZ-DHP,12.5,254,94.3,0.0004387,150,1
+6kcm-assembly1.cif.gz_A Crystal structure of Plasmodium falciparum HPPK-DHPS S436F/A437G/A613S with pterin and p-hydrobenzoate,14,249,94.3,0.0002522,149,1
+6jwx-assembly1.cif.gz_A Crystal structure of Plasmodium falciparum HPPK-DHPS wild type with SDX-DHP,13.2,249,94.3,0.0004666,149,1
+6jwr-assembly1.cif.gz_B Crystal structure of Plasmodium falciparum HPPK-DHPS wild type with Pteroate,13.6,242,94.3,0.0005968,149,1
+6jwq-assembly1.cif.gz_A Crystal structure of Plasmodium falciparum HPPK-DHPS wild type,13,253,94.3,0.0008633,145,1
+6jwz-assembly1.cif.gz_A Crystal structure of Plasmodium falciparum HPPK-DHPS S436F/A437G/A613S triple mutant with SDX-DHP,13.2,249,94.3,0.0005612,145,1
+6kck-assembly1.cif.gz_A Crystal structure of Plasmodium falciparum HPPK-DHPS wild type with pterin and p-hydroxybenzoate,13,245,94.3,0.0004125,145,1
+6jwt-assembly1.cif.gz_A Crystal structure of Plasmodium falciparum HPPK-DHPS S436F/A437G/A613T triple mutant with Pteroate,12.6,246,94.3,0.0005612,143,1
+6jww-assembly1.cif.gz_A Crystal structure of Plasmodium falciparum HPPK-DHPS S436F/A437G/A613T triple mutant with STZ-DHP,13.1,244,94.3,0.0009181,140,1
+6jwt-assembly1.cif.gz_B Crystal structure of Plasmodium falciparum HPPK-DHPS S436F/A437G/A613T triple mutant with Pteroate,12.6,246,94.3,0.0007633,140,1
+6jwq-assembly1.cif.gz_B Crystal structure of Plasmodium falciparum HPPK-DHPS wild type,13.6,250,94.3,0.0009181,140,1
+6kcl-assembly1.cif.gz_A Crystal structure of Plasmodium falciparum HPPK-DHPS A437G/K540E with pterin and p-hydroxybenzoate,12.8,241,94.3,0.001104,137,1
+6jws-assembly1.cif.gz_A Crystal structure of Plasmodium falciparum HPPK-DHPS A437G with Pteroate,10.8,249,94.3,0.0004387,137,1
+6jwu-assembly1.cif.gz_A Crystal structure of Plasmodium falciparum HPPK-DHPS wild type with STZ-DHP,12.8,250,94.3,0.001502,137,1
+6jwr-assembly1.cif.gz_A Crystal structure of Plasmodium falciparum HPPK-DHPS wild type with Pteroate,12.3,252,94.3,0.001597,136,1
+6jwv-assembly1.cif.gz_B Crystal structure of Plasmodium falciparum HPPK-DHPS A437G with STZ-DHP,13.3,239,94.3,0.001104,135,1
+6jwy-assembly1.cif.gz_B Crystal structure of Plasmodium falciparum HPPK-DHPS A437G with SDX-DHP,13.4,238,94.3,0.0009181,128,1
+6jwu-assembly1.cif.gz_B Crystal structure of Plasmodium falciparum HPPK-DHPS wild type with STZ-DHP,14.5,233,94.94,0.00378,127,1
+6jws-assembly1.cif.gz_B Crystal structure of Plasmodium falciparum HPPK-DHPS A437G with Pteroate,11.1,252,94.3,0.001412,126,1
+6jwz-assembly1.cif.gz_B Crystal structure of Plasmodium falciparum HPPK-DHPS S436F/A437G/A613S triple mutant with SDX-DHP,12.7,243,94.3,0.002779,125,1
+6jww-assembly1.cif.gz_B Crystal structure of Plasmodium falciparum HPPK-DHPS S436F/A437G/A613T triple mutant with STZ-DHP,13.1,243,94.3,0.005142,121,1
+6kcl-assembly1.cif.gz_B Crystal structure of Plasmodium falciparum HPPK-DHPS A437G/K540E with pterin and p-hydroxybenzoate,12.6,246,94.3,0.005816,117,1
+6kck-assembly1.cif.gz_B Crystal structure of Plasmodium falciparum HPPK-DHPS wild type with pterin and p-hydroxybenzoate,13,246,94.3,0.005816,114,1
+6kcm-assembly1.cif.gz_B Crystal structure of Plasmodium falciparum HPPK-DHPS S436F/A437G/A613S with pterin and p-hydrobenzoate,13.6,257,94.3,0.01012,108,1
+1lou-assembly1.cif.gz_A RIBOSOMAL PROTEIN S6,7.7,103,62.03,0.01217,86,0.993
+4rvz-assembly1.cif.gz_Z Crystal structure of tRNA fluorescent labeling enzyme,10.5,85,50.63,0.01991,86,0.993
+2bvz-assembly1.cif.gz_A Mutant of the Ribosomal Protein S6,8.8,102,62.03,0.02395,81,0.986
+2lqj-assembly1.cif.gz_A Solution structure of the C-terminal domain of the MgtC protein from Mycobacterium tuberculosis,9,99,61.39,0.01655,80,0.984
+2bxj-assembly2.cif.gz_B Double Mutant of the Ribosomal Protein S6,9.7,103,62.03,0.0288,80,0.984
+8apo-assembly1.cif.gz_Bf Structure of the mitochondrial ribosome from Polytomella magna with tRNAs bound to the A and P sites,7.5,119,69.62,0.01012,78,0.978
+6ywy-assembly1.cif.gz_FF The structure of the mitoribosome from Neurospora crassa with bound tRNA at the P-site,12.5,112,64.56,0.01076,77,0.975
+3t1h-assembly1.cif.gz_F Structure of the Thermus thermophilus 30S ribosomal subunit complexed with a human anti-codon stem loop (HASL) of transfer RNA lysine 3 (tRNALys3) bound to an mRNA with an AAA-codon in the A-site and Paromomycin,8.7,114,68.35,0.02547,76,0.971
+"6i69-assembly1.cif.gz_A Circular permutant of ribosomal protein S6, adding 5aa to C terminal of P97-3, L10A mutant",14,100,60.13,0.02117,75,0.967
+1nza-assembly1.cif.gz_A Divalent cation tolerance protein (Cut A1) from thermus thermophilus HB8,8.6,104,65.19,0.01655,75,0.967
+2nyi-assembly1.cif.gz_B Crystal Structure of an Unknown Protein from Galdieria sulphuraria,13.1,99,61.39,0.0288,75,0.967
+3amu-assembly1.cif.gz_A Crystal structure of the TiaS-tRNA(Ile2)-AMPCPP-agmatine complex,12,83,50.0,0.03257,75,0.967
+7db7-assembly1.cif.gz_B Crystal structure of Mycobacterium tuberculosis phenylalanyl-tRNA synthetase in complex with compound GDI05-001,14,107,62.03,0.04167,75,0.967
+1cqn-assembly2.cif.gz_B PROTEIN AGGREGATION AND ALZHEIMER'S DISEASE: CRYSTALLOGRAPHIC ANALYSIS OF THE PHENOMENON. ENGINEERED VERSION OF THE RIBOSOMAL PROTEIN S6 USED AS A STABLE SCAFFOLD TO STUDY OLIGOMERIZATION.,11.7,102,61.39,0.04431,74,0.961
+5ms0-assembly1.cif.gz_E pseudo-atomic model of the RNA polymerase lambda-based antitermination complex solved by cryo-EM,11.3,115,63.92,0.01464,74,0.961
+7r30-assembly1.cif.gz_B Carbon regulatory PII-like protein SbtB from Synechocystis sp. 6803 in complex with ADP and AMP resulting from ADP soak,10.5,104,63.92,0.01655,74,0.961
+4zk7-assembly1.cif.gz_M Crystal structure of rescued two-component self-assembling tetrahedral cage T33-31,7.6,104,65.19,0.01872,74,0.961
+7jil-assembly1.cif.gz_k 70S ribosome Flavobacterium johnsoniae,9.6,104,62.03,0.03063,74,0.961
+"4v1a-assembly1.cif.gz_k Structure of the large subunit of the mammalian mitoribosome, part 2 of 2",10.8,111,65.19,0.02395,74,0.961
+2nyi-assembly1.cif.gz_A Crystal Structure of an Unknown Protein from Galdieria sulphuraria,12.1,99,61.39,0.03464,74,0.961
+4e98-assembly1.cif.gz_B Crystal structure of possible CutA1 divalent ion tolerance protein from Cryptosporidium parvum Iowa II,12.2,106,65.19,0.01557,73,0.956
+7pnv-assembly1.cif.gz_E Assembly intermediate of mouse mitochondrial ribosome small subunit without mS37 in complex with RbfA and Mettl15,9.2,130,75.95,0.008413,73,0.956
+"3l7p-assembly1.cif.gz_C Crystal structure of SMU.1657c, Putative nitrogen regulatory protein PII from streptococcus mutans",13.6,110,68.99,0.006995,72,0.949
+"7nhn-assembly1.cif.gz_g VgaL, an antibiotic resistance ABCF, in complex with 70S ribosome from Listeria monocytogenes",12.5,104,61.39,0.03063,72,0.949
+7obj-assembly1.cif.gz_C Carbon regulatory PII-like protein SbtB from Synechocystis sp. 6803 in complex with cyclic di-AMP (c-di-AMP),10.7,102,63.92,0.01557,72,0.949
+2j9d-assembly3.cif.gz_G Structure of GlnK1 with bound effectors indicates regulatory mechanism for ammonia uptake,15.5,109,65.82,0.01376,72,0.949
+4zk7-assembly1.cif.gz_Q Crystal structure of rescued two-component self-assembling tetrahedral cage T33-31,7.6,104,65.19,0.02395,72,0.949
+6nf8-assembly1.cif.gz_F Structure of human mitochondrial translation initiation factor 3 bound to the small ribosomal subunit -Class I,11.2,124,71.52,0.01294,72,0.949
+1xmb-assembly1.cif.gz_A X-ray structure of IAA-aminoacid hydrolase from Arabidopsis thaliana gene AT5G56660,14.6,143,81.65,0.00402,72,0.949
+7unu-assembly1.cif.gz_f Pseudomonas aeruginosa 70S ribosome initiation complex bound to compact IF2-GDP (composite structure I-B),9.4,116,70.25,0.0641,71,0.941
+3amt-assembly1.cif.gz_A Crystal structure of the TiaS-tRNA(Ile2)-ATP complex,10.5,85,50.0,0.03918,71,0.941
+"3l7p-assembly1.cif.gz_D Crystal structure of SMU.1657c, Putative nitrogen regulatory protein PII from streptococcus mutans",17.4,109,67.72,0.005816,70,0.933
+8qpp-assembly1.cif.gz_F Bacillus subtilis MutS2-collided disome complex (stalled 70S),9.9,101,61.39,0.03684,70,0.933
+7qa5-assembly1.cif.gz_A Solution structure of the C terminal domain of MgtC (PA4635) from Pseudomonas aeruginosa,13.1,99,61.39,0.02395,70,0.933
+"7p7r-assembly1.cif.gz_g PoxtA-EQ2 antibiotic resistance ABCF bound to E. faecalis 70S ribosome, state I",10.4,105,62.03,0.06817,70,0.933
+"1ysj-assembly1.cif.gz_B Crystal Structure of Bacillus Subtilis YXEP Protein (APC1829), a Dinuclear Metal Binding Peptidase from M20 Family",9.6,104,60.76,0.01557,70,0.933
+"2n76-assembly1.cif.gz_A Solution NMR Structure of De novo designed protein LFR1 1 with ferredoxin fold, Northeast Structural Genomics Consortium (NESG) Target OR414",10.1,118,68.99,0.01991,69,0.923
+6i9r-assembly1.cif.gz_f Large subunit of the human mitochondrial ribosome in complex with Virginiamycin M and Quinupristin,11.4,114,67.09,0.009515,69,0.923
+"7oic-assembly1.cif.gz_f Cryo-EM structure of late human 39S mitoribosome assembly intermediates, state 4",14.2,112,65.19,0.05668,69,0.923
+4v4w-assembly1.cif.gz_AF Structure of a SecM-stalled E. coli ribosome complex obtained by fitting atomic models for RNA and protein components into cryo-EM map EMD-1143,9.4,106,64.56,0.05329,68,0.912
+8d8l-assembly1.cif.gz_J Yeast mitochondrial small subunit assembly intermediate (State 3),12,124,75.32,0.01872,68,0.912
+3n0v-assembly1.cif.gz_C Crystal structure of a formyltetrahydrofolate deformylase (PP_0327) from PSEUDOMONAS PUTIDA KT2440 at 2.25 A resolution,6.4,108,66.46,0.09272,68,0.912
+"3ta1-assembly1.cif.gz_C A. fulgidus GlnK3, MgADP complex",11.7,111,67.09,0.03464,67,0.9
+2wvc-assembly1.cif.gz_A Structural and mechanistic insights into Helicobacter pylori NikR function,14.2,98,60.76,0.01376,67,0.9
+6csx-assembly1.cif.gz_A Single particles Cryo-EM structure of AcrB D407A associated with lipid bilayer at 3.0 Angstrom,6.3,110,63.29,0.05011,67,0.9
+1qjh-assembly1.cif.gz_A-2 Protein Aggregation and Alzheimer's Disease: Crystallographic Analysis of the Phenomenon. Engineered version of the ribosomal protein S6 used as a stable scaffold to study oligomerization.,6.7,103,61.39,0.07709,66,0.887
+"8cwo-assembly1.cif.gz_F Cutibacterium acnes 30S ribosomal subunit with Sarecycline bound, body domain only in the local refined map",7.8,102,61.39,0.07249,66,0.887
+8ove-assembly1.cif.gz_AQ CRYO-EM STRUCTURE OF TRYPANOSOMA BRUCEI PROCYCLIC FORM 80S RIBOSOME : TB11CS6H1 snoRNA mutant,11.1,108,60.76,0.01144,66,0.887
+2j5a-assembly1.cif.gz_A Folding of S6 structures with divergent amino-acid composition: pathway flexibility within partly overlapping foldons,11.4,114,67.72,0.04431,66,0.887
+2ca9-assembly1.cif.gz_A apo-NIKR from helicobacter pylori in closed trans-conformation,15.1,99,60.76,0.01217,66,0.887
+3n0v-assembly1.cif.gz_D Crystal structure of a formyltetrahydrofolate deformylase (PP_0327) from PSEUDOMONAS PUTIDA KT2440 at 2.25 A resolution,7.4,108,66.46,0.05329,66,0.887
+"1ysj-assembly1.cif.gz_A Crystal Structure of Bacillus Subtilis YXEP Protein (APC1829), a Dinuclear Metal Binding Peptidase from M20 Family",10.6,103,60.76,0.02708,66,0.887
+2j9d-assembly3.cif.gz_H Structure of GlnK1 with bound effectors indicates regulatory mechanism for ammonia uptake,14.5,117,70.89,0.02708,65,0.872
+7of7-assembly1.cif.gz_f Structure of a human mitochondrial ribosome large subunit assembly intermediate in complex with MTERF4-NSUN4 and GTPBP5 (dataset1).,13,100,62.03,0.1049,65,0.872
+2wvb-assembly1.cif.gz_A Structural and mechanistic insights into Helicobacter pylori NikR function,14.1,99,61.39,0.02117,65,0.872
+8d8k-assembly1.cif.gz_F Yeast mitochondrial small subunit assembly intermediate (State 2),11.1,153,85.44,0.0176,65,0.872
+3n0v-assembly1.cif.gz_B Crystal structure of a formyltetrahydrofolate deformylase (PP_0327) from PSEUDOMONAS PUTIDA KT2440 at 2.25 A resolution,7.4,108,66.46,0.06817,65,0.872
+2v8d-assembly1.cif.gz_A Crystal structure of mutant E159A of beta-alanine synthase from Saccharomyces kluyveri,7.7,116,61.39,0.0641,65,0.872
+3w1y-assembly2.cif.gz_C-3 Crystal structure of T brucei ATG8.2 in complex with E coli S10,9.7,103,63.92,0.02395,64,0.855
+4c3k-assembly2.cif.gz_C Structure of mixed PII-ADP complexes from S. elongatus,13.2,113,68.99,0.03684,64,0.855
+5tp4-assembly1.cif.gz_B Crystal structure of a hydantoinase/carbamoylase family amidase from Burkholderia ambifaria,6,116,61.39,0.02547,64,0.855
+6p8t-assembly1.cif.gz_B Acinetobacter baumannii tRNA synthetase in complex with compound 1,15.8,101,61.39,0.07709,64,0.855
+6yt9-assembly1.cif.gz_g Acinetobacter baumannii ribosome-tigecycline complex - 30S subunit body,9,111,67.09,0.05329,63,0.837
+1qd1-assembly1.cif.gz_B THE CRYSTAL STRUCTURE OF THE FORMIMINOTRANSFERASE DOMAIN OF FORMIMINOTRANSFERASE-CYCLODEAMINASE.,16.4,85,51.9,0.02547,63,0.837
+4wjb-assembly1.cif.gz_A X-ray crystal structure of a putative amidohydrolase/peptidase from Burkholderia cenocepacia,7.5,120,62.66,0.02547,63,0.837
+8aq0-assembly1.cif.gz_B Crystal structure of L-N-Carbamoylase from Sinorhizobium meliloti mutant L217G/F329C,13.7,116,61.39,0.03918,63,0.837
+4ewt-assembly1.cif.gz_D The crystal structure of a putative aminohydrolase from methicillin resistant Staphylococcus aureus,12.8,132,70.25,0.01464,62,0.817
+3io1-assembly1.cif.gz_A-2 Crystal Structure of Aminobenzoyl-glutamate utilization protein from Klebsiella pneumoniae,11.7,179,98.73,0.00402,62,0.817
+4wjb-assembly2.cif.gz_C X-ray crystal structure of a putative amidohydrolase/peptidase from Burkholderia cenocepacia,7.5,120,62.66,0.02708,62,0.817
+8apz-assembly1.cif.gz_B Crystal structure of wild-type L-N-Carbamoylase from Sinorhizobium meliloti,13.7,116,61.39,0.04431,62,0.817
+4co3-assembly1.cif.gz_A Structure of PII signaling protein GlnZ from Azospirillum brasilense in complex with adenosine triphosphate,13.7,116,67.72,0.01217,61,0.795
+4usi-assembly1.cif.gz_B Nitrogen regulatory protein PII from Chlamydomonas reinhardtii in complex with MgATP and 2-oxoglutarate,9.4,117,70.25,0.03464,61,0.795
+7p4v-assembly1.cif.gz_A GlnK1 from Methanothermococcus thermolithotrophicus with dADP at a resolution of 1.94 A,12.5,112,60.76,0.05329,61,0.795
+8csu-assembly1.cif.gz_H Human mitochondrial small subunit assembly intermediate (State C*),11.5,104,62.03,0.06817,61,0.795
+7uoi-assembly1.cif.gz_A-2 Crystallographic structure of DapE from Enterococcus faecium,10.5,123,61.39,0.02117,61,0.795
+2qyv-assembly1.cif.gz_B Crystal structure of putative Xaa-His dipeptidase (YP_718209.1) from Haemophilus somnus 129PT at 2.11 A resolution,12.1,115,62.03,0.09272,61,0.795
+6v55-assembly1.cif.gz_A Full extracellular region of zebrafish Gpr126/Adgrg6,7.4,107,62.66,0.02252,61,0.795
+6vmi-assembly1.cif.gz_f Structure of the human mitochondrial ribosome-EF-G1 complex (ClassIII),13.2,113,61.39,0.008413,60,0.772
+2v8v-assembly2.cif.gz_C Crystal structure of mutant R322A of beta-alanine synthase from Saccharomyces kluyveri,6.7,118,61.39,0.05668,60,0.772
+6p8t-assembly2.cif.gz_E Acinetobacter baumannii tRNA synthetase in complex with compound 1,15.6,102,61.39,0.04431,60,0.772
+5lm7-assembly2.cif.gz_E Crystal structure of the lambda N-Nus factor complex,9.9,101,62.03,0.04167,59,0.747
+8bh6-assembly1.cif.gz_f Mature 30S ribosomal subunit from Staphylococcus aureus,7.6,105,62.03,0.1049,59,0.747
+4co5-assembly1.cif.gz_A Structure of PII signaling protein GlnZ from Azospirillum brasilense in complex with tartrate,14.8,101,62.03,0.009515,59,0.747
+2xul-assembly1.cif.gz_A Structure of PII from Synechococcus elongatus in complex with 2- oxoglutarate at high 2-OG concentrations,13.2,113,67.09,0.05329,59,0.747
+4iyq-assembly1.cif.gz_C Crystal structure of divalent ion tolerance protein CutA1 from Ehrlichia chaffeensis,7.3,122,74.05,0.05668,59,0.747
+2wvf-assembly1.cif.gz_A Structural and mechanistic insights into Helicobacter pylori NikR function,14.2,98,60.76,0.03257,59,0.747
+1qd1-assembly1.cif.gz_A THE CRYSTAL STRUCTURE OF THE FORMIMINOTRANSFERASE DOMAIN OF FORMIMINOTRANSFERASE-CYCLODEAMINASE.,16.4,85,51.9,0.04167,59,0.747
+2gx8-assembly1.cif.gz_B The Crystal Structure of Bacillus cereus protein related to NIF3,12.6,103,61.39,0.0641,59,0.747
+7lji-assembly1.cif.gz_B-2 Structure of poly(aspartic acid) hydrolase PahZ2 with Gd+3 bound,12.2,188,98.73,0.005142,59,0.747
+5tp4-assembly1.cif.gz_A Crystal structure of a hydantoinase/carbamoylase family amidase from Burkholderia ambifaria,6.8,117,60.76,0.05329,59,0.747
+2pfd-assembly1.cif.gz_A Anisotropically refined structure of FTCD,17.9,106,62.03,0.03257,59,0.747
+"1q8b-assembly1.cif.gz_A Structural Genomics, protein YJCS",12.2,106,61.39,0.02547,58,0.72
+8fmw-assembly1.cif.gz_F The structure of a hibernating ribosome in the Lyme disease pathogen,9.4,106,62.03,0.06027,58,0.72
+2cz4-assembly1.cif.gz_A Crystal structure of a putative PII-like signaling protein (TTHA0516) from Thermus thermophilus HB8,10.4,105,61.39,0.07709,58,0.72
+7q0f-assembly1.cif.gz_V Structure of Candida albicans 80S ribosome in complex with phyllanthoside,12.5,112,62.03,0.03257,58,0.72
+"3ta1-assembly2.cif.gz_E A. fulgidus GlnK3, MgADP complex",12.3,113,67.09,0.03063,58,0.72
+2zdo-assembly2.cif.gz_C Crystal structure of IsdG-N7A in complex with hemin,9.4,117,67.72,0.01144,58,0.72
+3lgh-assembly1.cif.gz_A Crystal structure of NikR from Helicobacter pylori with variable Ni site coordination,13.5,96,60.76,0.04167,58,0.72
+4co3-assembly2.cif.gz_B Structure of PII signaling protein GlnZ from Azospirillum brasilense in complex with adenosine triphosphate,14.7,115,67.09,0.02252,57,0.692
+1ufl-assembly1.cif.gz_A Crystal Structure of TT1020 from Thermus thermophilus HB8,14,121,70.89,0.01012,57,0.692
+4rx6-assembly1.cif.gz_A Structure of B. subtilis GlnK-ATP complex to 2.6 Angstrom,9.8,102,60.76,0.05668,57,0.692
+7nql-assembly1.cif.gz_AF 55S mammalian mitochondrial ribosome with ICT1 and P site tRNAMet,14.1,134,76.58,0.03257,57,0.692
+8oiq-assembly1.cif.gz_Bw 39S mammalian mitochondrial large ribosomal subunit with mtRF1 and P-site tRNA,8.9,112,61.39,0.01991,57,0.692
+6ofs-assembly1.cif.gz_A The crystal structure of the periplasmic protease PqqL from Escherichia coli,18.2,93,50.0,0.04167,57,0.692
+6ows-assembly1.cif.gz_C Cryo-EM structure of an Acinetobacter baumannii multidrug efflux pump,12.5,127,74.05,0.09272,57,0.692
+1hwu-assembly3.cif.gz_B STRUCTURE OF PII PROTEIN FROM HERBASPIRILLUM SEROPEDICAE,11.5,113,68.35,0.02547,56,0.663
+3bn7-assembly1.cif.gz_A-2 CRYSTAL STRUCTURE OF A DIMERIC FERREDOXIN-LIKE PROTEIN (CC_2267) FROM CAULOBACTER CRESCENTUS CB15 AT 1.64 A RESOLUTION,11.9,109,62.03,0.03063,56,0.663
+4cnz-assembly2.cif.gz_F Structure of PII signaling protein GlnZ from Azospirillum brasilense in complex with adenosine diphosphate,20.3,103,62.03,0.06027,56,0.663
+"5d4p-assembly1.cif.gz_A Structure of CPII bound to ADP and bicarbonate, from Thiomonas intermedia K12",10.5,104,60.76,0.1341,56,0.663
+6s47-assembly1.cif.gz_BV Saccharomyces cerevisiae 80S ribosome bound with ABCF protein New1,11.3,115,63.92,0.05668,56,0.663
+7cyf-assembly1.cif.gz_D Cryo-EM structure of bicarbonate transporter SbtA in complex with PII-like signaling protein SbtB from Synechocystis sp. PCC 6803,13.2,113,63.92,0.1049,56,0.663
+1q79-assembly1.cif.gz_A CRYSTAL STRUCTURE OF MAMMALIAN POLY(A) POLYMERASE,9.8,112,61.39,0.03257,56,0.663
+2iy5-assembly1.cif.gz_B-2 PHENYLALANYL-TRNA SYNTHETASE FROM THERMUS THERMOPHILUS complexed with tRNA and a phenylalanyl-adenylate analog,18.8,101,60.13,0.1049,56,0.663
+8cf1-assembly1.cif.gz_J Tetracycline bound to the 30S head,11.8,110,63.29,0.01557,55,0.632
+2xzw-assembly3.cif.gz_I STRUCTURE OF PII FROM SYNECHOCOCCUS ELONGATUS IN COMPLEX WITH 2- OXOGLUTARATE AT LOW 2-OG CONCENTRATIONS,14.7,102,61.39,0.04431,55,0.632
+1o5j-assembly1.cif.gz_A Crystal structure of Periplasmic divalent cation tolerance protein (TM1056) from Thermotoga maritima at 1.95 A resolution,11.6,112,68.99,0.05011,55,0.632
+7oii-assembly1.cif.gz_j CspA-70 cotranslational folding intermediate 2,13.5,118,68.99,0.1261,55,0.632
+3opk-assembly1.cif.gz_A Crystal structure of divalent-cation tolerance protein CutA from Salmonella enterica subsp. enterica serovar Typhimurium str. LT2,7.7,103,63.92,0.09861,55,0.632
+4v8m-assembly1.cif.gz_AQ High-resolution cryo-electron microscopy structure of the Trypanosoma brucei ribosome,9.8,112,61.39,0.06027,55,0.632
+2xul-assembly2.cif.gz_F Structure of PII from Synechococcus elongatus in complex with 2- oxoglutarate at high 2-OG concentrations,15.3,111,67.09,0.02547,55,0.632
+4y65-assembly1.cif.gz_A Crystal structure of E.coli CutA1 C16A/C39A/C79A mutation,9.6,125,77.85,0.06027,55,0.632
+7rsf-assembly1.cif.gz_B Acetylornithine deacetylase from Escherichia coli,11.8,127,62.03,0.2063,55,0.632
+6slf-assembly1.cif.gz_D Nalpha-acylglutamine aminoacylase from Corynebacterium sp.releasing human axilla odorants co-crystallised with high affinity inhibitor,11.8,177,98.1,0.04431,55,0.632
+6c0d-assembly1.cif.gz_A-2 Crystal structure of an Amidase (hydantoinase/carbamoylase family) from Burkholderia phymatum,5.8,119,61.39,0.06817,55,0.632
+"7r31-assembly1.cif.gz_A Carbon regulatory PII-like protein SbtB from Synechocystis sp. 6803, C105A+C110A variant, in complex with ATP (co-crystal), tetragonal crystal form",12,116,64.56,0.07249,54,0.601
+8uf0-assembly1.cif.gz_A T33-ml23 - Designed Tetrahedral Protein Cage Using Machine Learning Algorithms,16.1,130,80.38,0.04712,54,0.601
+4d3h-assembly1.cif.gz_C Structure of PstA,8.2,97,61.39,0.08719,54,0.601
+3ah6-assembly2.cif.gz_F Remarkable improvement of the heat stability of CutA1 from E.coli by rational protein designing,8.6,104,63.92,0.03063,54,0.601
+1iuj-assembly1.cif.gz_B The structure of TT1380 protein from thermus thermophilus,14.9,114,65.82,0.01144,54,0.601
+3aa8-assembly1.cif.gz_C Crystal Structure Analysis of the Mutant CutA1 (S11V/E61V) from E. coli,11.4,105,63.92,0.07709,54,0.601
+8csr-assembly1.cif.gz_E Human mitochondrial small subunit assembly intermediate (State C),10.6,122,70.89,0.02708,54,0.601
+"3ta1-assembly1.cif.gz_A A. fulgidus GlnK3, MgADP complex",11.3,115,67.09,0.07709,54,0.601
+8csp-assembly1.cif.gz_H Human mitochondrial small subunit assembly intermediate (State A),14.5,103,62.03,0.06027,54,0.601
+4u7u-assembly2.cif.gz_D Crystal structure of RNA-guided immune Cascade complex from E.coli,16.2,123,62.03,0.1426,54,0.601
+7m6u-assembly1.cif.gz_C-3 Crystal structure of a circular permutation and computationally designed pro-enzyme of carboxypeptidase G2,8.4,119,61.39,0.07249,54,0.601
+5mgh-assembly1.cif.gz_A Crystal structure of pathogenic mutants of human mitochodnrial PheRS,11.7,85,50.0,0.1613,54,0.601
+1fno-assembly1.cif.gz_A-2 PEPTIDASE T (TRIPEPTIDASE),12,124,62.03,0.05011,54,0.601
+1r43-assembly1.cif.gz_A Crystal structure of beta-alanine synthase from Saccharomyces kluyveri (selenomethionine substituted protein),5.9,118,61.39,0.07709,54,0.601
+3nog-assembly1.cif.gz_A Designed ankyrin repeat protein (DARPin) Binders to AcrB: Plasticity of the Interface,7.4,107,62.66,0.1186,54,0.601
+6iok-assembly1.cif.gz_F Cryo-EM structure of multidrug efflux pump MexAB-OprM (0 degree state),11.5,121,67.72,0.0641,54,0.601
+8f4r-assembly1.cif.gz_C Gentamicin bound aminoglycoside efflux pump AcrD,10,109,63.92,0.1115,54,0.601
+4v7h-assembly1.cif.gz_AJ Structure of the 80S rRNA and proteins and P/E tRNA for eukaryotic ribosome based on cryo-EM map of Thermomyces lanuginosus ribosome at 8.9A resolution,11,109,60.13,0.08199,53,0.569
+2dcl-assembly1.cif.gz_B-2 Structure of PH1503 protein from Pyrococcus Horikoshii OT3,12.8,101,61.39,0.1115,53,0.569
+4cnz-assembly1.cif.gz_C Structure of PII signaling protein GlnZ from Azospirillum brasilense in complex with adenosine diphosphate,19.6,102,62.03,0.03063,53,0.569
+6uz7-assembly1.cif.gz_U K.lactis 80S ribosome with p/PE tRNA and eIF5B,14.4,111,61.39,0.03063,53,0.569
+"3ahp-assembly2.cif.gz_F Crystal structure of stable protein, CutA1, from a psychrotrophic bacterium Shewanella sp. SIB1",9.6,104,63.92,0.1186,53,0.569
+4ozn-assembly1.cif.gz_C GlnK2 from Haloferax mediterranei complexed with ATP,8,112,66.46,0.1825,53,0.569
+"5thw-assembly2.cif.gz_D Crystal structure of Amidase, hydantoinase/carbamoylase family from Burkholderia multivorans",9.6,125,62.66,0.06817,53,0.569
+5a6w-assembly1.cif.gz_A Complex of rice blast (Magnaporthe oryzae) effector protein AVR-PikD with the HMA domain of Pikp1 from rice (Oryza sativa),11.2,98,61.39,0.08719,52,0.537
+7msm-assembly1.cif.gz_f Mtb 70SIC in complex with MtbEttA at Trans_R0 state,5.7,105,62.03,0.2334,52,0.537
+2ril-assembly1.cif.gz_A-2 Crystal structure of a putative monooxygenase (YP_001095275.1) from Shewanella loihica PV-4 at 1.26 A resolution,16.9,112,67.72,0.04712,52,0.537
+7qri-assembly1.cif.gz_B Regulatory domain dimer of tryptophan hydroxylase 2 in complex with L-Phe,7.4,81,50.0,0.2482,52,0.537
+6nuk-assembly1.cif.gz_A De novo designed protein Ferredog-Diesel,15.5,103,61.39,0.09861,52,0.537
+1vhf-assembly1.cif.gz_A Crystal structure of periplasmic divalent cation tolerance protein,13.1,114,69.62,0.0641,52,0.537
+1osc-assembly1.cif.gz_B Crystal structure of rat CUTA1 at 2.15 A resolution,6.5,107,65.19,0.2482,52,0.537
+7pd3-assembly1.cif.gz_f Structure of the human mitoribosomal large subunit in complex with NSUN4.MTERF4.GTPBP7 and MALSU1.L0R8F8.mt-ACP,10.2,98,62.03,0.1261,52,0.537
+6nf8-assembly1.cif.gz_J Structure of human mitochondrial translation initiation factor 3 bound to the small ribosomal subunit -Class I,10.6,113,62.03,0.05668,52,0.537
+2ihr-assembly1.cif.gz_1 RF2 of Thermus thermophilus,14.7,129,68.35,0.04431,52,0.537
+6xj5-assembly2.cif.gz_D Carboxypeptidase G2 modified with a versatile bioconjugate for metalloprotein design,10.9,119,61.39,0.07709,52,0.537
+8p8x-assembly1.cif.gz_A Crystal structure of a pathogenic mutant variant of human mitochodnrial PheRS,11.1,81,48.1,0.1825,52,0.537
+1z2l-assembly1.cif.gz_B Crystal structure of Allantoate-amidohydrolase from E.coli K12 in complex with substrate Allantoate,11.6,120,61.39,0.04167,52,0.537
+6s0x-assembly1.cif.gz_f Erythromycin Resistant Staphylococcus aureus 70S ribosome (delta R88 A89 uL22) in complex with erythromycin.,11.2,107,62.03,0.2194,51,0.505
+7oyb-assembly1.cif.gz_U2 Cryo-EM structure of the 6 hpf zebrafish embryo 80S ribosome,12.7,110,62.03,0.03257,51,0.505
+5ovo-assembly1.cif.gz_B Structure of DraG-GlnZ-delta42-54 complex from Azospirillum brasilense,19.3,119,70.25,0.02708,51,0.505
+1p1l-assembly1.cif.gz_A Structure of the Periplasmic divalent cation tolerance protein CutA from Archaeoglobus fulgidus,10,120,74.05,0.04712,51,0.505
+4zos-assembly1.cif.gz_C 2.20 Angstrom resolution crystal structure of protein YE0340 of unidentified function from Yersinia enterocolitica subsp. enterocolitica 8081],9.6,104,61.39,0.1341,51,0.505
+3j7p-assembly1.cif.gz_SU Structure of the 80S mammalian ribosome bound to eEF2,15.1,112,61.39,0.02395,51,0.505
+4rx6-assembly1.cif.gz_D Structure of B. subtilis GlnK-ATP complex to 2.6 Angstrom,9,110,65.82,0.06817,51,0.505
+4y6i-assembly1.cif.gz_B Crystal structure of E.coli CutA1 E61V/C16A/C39A/C79A mutation,7.6,105,64.56,0.06027,51,0.505
+2zfh-assembly1.cif.gz_A Crystal structure of putative CutA1 from Homo sapiens at 2.05A resolution,6.6,106,65.19,0.2985,51,0.505
+4r25-assembly1.cif.gz_A Structure of B. subtilis GlnK,8.6,116,65.82,0.05668,51,0.505
+4k2j-assembly2.cif.gz_A Decameric ring structure of KSHV (HHV-8) latency-associated nuclear antigen (LANA) DNA binding domain,13.2,98,61.39,0.1613,51,0.505
+4ewt-assembly1.cif.gz_B The crystal structure of a putative aminohydrolase from methicillin resistant Staphylococcus aureus,10.7,176,98.1,0.0176,51,0.505
+"5mgw-assembly1.cif.gz_A Kinetic and Structural Changes in HsmtPheRS, Induced by Pathogenic Mutations in Human FARS2",11,100,60.13,0.2334,51,0.505
+"5i4m-assembly1.cif.gz_B Crystal structure of Amidase, hydantoinase/carbamoylase family from Burkholderia vietnamiensis",9.6,125,62.66,0.08719,51,0.505
+7k9m-assembly1.cif.gz_B-2 Crystal structure of the complex of M. tuberculosis PheRS with cognate precursor tRNA and 5'-O-(N-phenylalanyl)sulfamoyl-adenosine,18,100,59.49,0.3376,51,0.505
+8ffk-assembly1.cif.gz_C Klebsiella pneumoniae AcrB multidrug efflux pump apo form,8.5,105,61.39,0.2985,51,0.505
+3lo3-assembly2.cif.gz_C The crystal structure of a conserved functionally unknown protein from Colwellia psychrerythraea 34H.,15,106,62.03,0.03918,50,0.473
+6zon-assembly1.cif.gz_h SARS-CoV-2 Nsp1 bound to a human 43S preinitiation ribosome complex - state 1,11.6,112,63.29,0.02395,50,0.473
+1j2v-assembly1.cif.gz_A Crystal Structure of CutA1 from Pyrococcus Horikoshii,9.9,111,69.62,0.09861,50,0.473
+6xu7-assembly1.cif.gz_AU Drosophila melanogaster Testis polysome ribosome,11.3,115,63.92,0.09861,50,0.473
+7of6-assembly1.cif.gz_f Structure of mature human mitochondrial ribosome large subunit in complex with GTPBP6 (PTC conformation 2).,10.2,98,62.03,0.2334,50,0.473
+6yc7-assembly1.cif.gz_E Structure of adenylylated C. glutamicum GlnK,13.8,101,61.39,0.08199,50,0.473
+2xg8-assembly1.cif.gz_A-2 Structural basis of gene regulation by protein PII: The crystal complex of PII and PipX from Synechococcus elongatus PCC 7942,14.5,117,70.89,0.03918,50,0.473
+8bsj-assembly1.cif.gz_SX Giardia Ribosome in PRE-T Classical State (C),10.5,114,65.19,0.09272,50,0.473
+6gdu-assembly1.cif.gz_A Structure of CutA from Synechococcus elongatus PCC7942,9,99,61.39,0.1716,50,0.473
+3lf0-assembly1.cif.gz_B Crystal structure of the ATP bound Mycobacterium tuberculosis nitrogen regulatory PII protein,10.1,108,61.39,0.08719,50,0.473
+2imo-assembly1.cif.gz_B Crystal structure of allantoate amidohydrolase from Escherichia coli at pH 4.6,10.9,119,61.39,0.04167,50,0.473
+1iwg-assembly1.cif.gz_A-3 Crystal structure of Bacterial Multidrug Efflux transporter AcrB,8.4,107,61.39,0.1186,50,0.473
+6rbd-assembly1.cif.gz_U State 1 of yeast Tsr1-TAP Rps20-Deltaloop pre-40S particles,10.8,83,48.1,0.3174,49,0.442
+6spf-assembly1.cif.gz_f Pseudomonas aeruginosa 70s ribosome from an aminoglycoside resistant clinical isolate,12.8,78,46.2,0.3818,49,0.442
+7olc-assembly1.cif.gz_SU Thermophilic eukaryotic 80S ribosome at idle POST state,11.3,115,62.03,0.05329,49,0.442
+1vmb-assembly1.cif.gz_A Crystal structure of 30S ribosomal protein S6 (TM0603) from Thermotoga maritima at 1.70 A resolution,12.2,106,61.39,0.2482,49,0.442
+2xul-assembly2.cif.gz_E Structure of PII from Synechococcus elongatus in complex with 2- oxoglutarate at high 2-OG concentrations,16.3,104,61.39,0.05668,49,0.442
+2xzw-assembly2.cif.gz_F STRUCTURE OF PII FROM SYNECHOCOCCUS ELONGATUS IN COMPLEX WITH 2- OXOGLUTARATE AT LOW 2-OG CONCENTRATIONS,16.5,103,61.39,0.05668,49,0.442
+"1kr4-assembly1.cif.gz_A Structure Genomics, Protein TM1056, cutA",11.8,101,61.39,0.1341,49,0.442
+6gb2-assembly1.cif.gz_Bk Unique features of mammalian mitochondrial translation initiation revealed by cryo-EM. This file contains the 39S ribosomal subunit.,9.1,109,60.76,0.2334,49,0.442
+3n5f-assembly1.cif.gz_B Crystal Structure of L-N-carbamoylase from Geobacillus stearothermophilus CECT43,9.5,178,93.67,0.03684,49,0.442
+4pxd-assembly1.cif.gz_B The crystal structure of EcAAH in complex with allantoate,11.7,119,61.39,0.05011,49,0.442
+4lt6-assembly2.cif.gz_B Crystal Structure of human poly(A) polymerase gamma,9.4,106,60.76,0.05011,49,0.442
+6dgd-assembly1.cif.gz_A PriA helicase bound to dsDNA of a DNA replication fork,13.2,106,61.39,0.2639,49,0.442
+7b5p-assembly1.cif.gz_C AcrB in cycloalkane amphipol,10.5,142,75.32,0.09272,49,0.442
+1naq-assembly3.cif.gz_B Crystal structure of CUTA1 from E.coli at 1.7 A resolution,8.5,105,64.56,0.1261,48,0.411
+3dxb-assembly2.cif.gz_D Structure of the UHM domain of Puf60 fused to thioredoxin,12.8,101,60.13,0.1426,48,0.411
+7t1q-assembly1.cif.gz_B Crystal Structure of the Succinyl-diaminopimelate Desuccinylase (DapE) from Acinetobacter baumannii in complex with Succinic Acid,9.2,184,98.73,0.03684,48,0.411
+6xj5-assembly3.cif.gz_F Carboxypeptidase G2 modified with a versatile bioconjugate for metalloprotein design,13.2,113,61.39,0.04431,48,0.411
+3tup-assembly1.cif.gz_A Crystal structure of human mitochondrial PheRS complexed with tRNAPhe in the active open state,10.7,84,50.0,0.359,48,0.411
+"5mgu-assembly1.cif.gz_A Kinetic and Structural Changes in HsmtPheRS, Induced by Pathogenic Mutations in Human FARS2",11.7,85,50.0,0.3376,48,0.411
+2rhs-assembly1.cif.gz_B PheRS from Staphylococcus haemolyticus- rational protein engineering and inhibitor studies,15.6,83,50.63,0.3818,48,0.411
+5njt-assembly1.cif.gz_F Structure of the Bacillus subtilis hibernating 100S ribosome reveals the basis for 70S dimerization.,8.8,102,62.03,0.7064,47,0.382
+2fiu-assembly1.cif.gz_B Crystal Structure of the Conserved Protein of Unknown Function ATU0297 from Agrobacterium tumefaciens,12.7,102,62.03,0.1613,47,0.382
+5zeb-assembly1.cif.gz_f M. Smegmatis P/P state 70S ribosome structure,5.8,103,61.39,0.4884,47,0.382
+3gz7-assembly1.cif.gz_B Crystal structure of Putative antibiotic biosynthesis monooxygenase (NP_888398.1) from BORDETELLA BRONCHISEPTICA at 2.15 A resolution,10.9,110,63.29,0.1049,47,0.382
+4d3h-assembly1.cif.gz_B Structure of PstA,7,113,67.09,0.1517,47,0.382
+6ip5-assembly1.cif.gz_21 Cryo-EM structure of the CMV-stalled human 80S ribosome (Structure ii),13.3,112,61.39,0.09272,47,0.382
+7bio-assembly1.cif.gz_A Crystal structure of monooxygenase RslO4 from Streptomyces bottropensis,13.7,116,68.99,0.03063,47,0.382
+6yc6-assembly1.cif.gz_C Structure of C. glutamicum GlnK,14.6,109,66.46,0.03257,47,0.382
+4usi-assembly1.cif.gz_C Nitrogen regulatory protein PII from Chlamydomonas reinhardtii in complex with MgATP and 2-oxoglutarate,9,100,62.03,0.2063,47,0.382
+2nuu-assembly2.cif.gz_K Regulating the Escherichia coli ammonia channel: the crystal structure of the AmtB-GlnK complex,12,116,66.46,0.03918,47,0.382
+2xg8-assembly1.cif.gz_C Structural basis of gene regulation by protein PII: The crystal complex of PII and PipX from Synechococcus elongatus PCC 7942,13.5,118,70.89,0.03684,47,0.382
+3us5-assembly1.cif.gz_A Crystal structure of a RNA-binding domain of a poly-U binding splicing factor 60KDa (PUF60) from Homo sapiens at 1.38 A resolution,13.2,98,59.49,0.194,47,0.382
+"2dny-assembly1.cif.gz_A Solution structure of the third RNA binding domain of FBP-interacting repressor, SIAHBP1",14.6,116,68.99,0.1426,47,0.382
+4q7a-assembly1.cif.gz_D-2 Crystal Structure of N-acetyl-ornithine/N-acetyl-lysine Deacetylase from Sphaerobacter thermophilus,7.6,117,62.66,0.1186,47,0.382
+7m6u-assembly2.cif.gz_D-2 Crystal structure of a circular permutation and computationally designed pro-enzyme of carboxypeptidase G2,11.5,121,61.39,0.09272,47,0.382
+6xj5-assembly3.cif.gz_E Carboxypeptidase G2 modified with a versatile bioconjugate for metalloprotein design,12.1,115,61.39,0.03918,47,0.382
+7b8t-assembly1.cif.gz_C Levofloxacin bound structure of bacterial efflux pump.,9.1,120,65.19,0.2063,47,0.382
+5enr-assembly1.cif.gz_C MBX3135 bound structure of bacterial efflux pump.,7.3,109,63.92,0.2194,47,0.382
+5en5-assembly1.cif.gz_C Apo structure of bacterial efflux pump.,7.5,106,62.03,0.3376,47,0.382
+"7uzi-assembly1.cif.gz_a Rat Kidney V-ATPase lacking subunit H, with SidK and NCOA7B, State 2",9.2,97,59.49,0.5523,47,0.382
+"6brs-assembly1.cif.gz_A The Crystal Structure of the Ferredoxin Protease FusC in complex with Arabidopsis Ferredoxin, Ethylmercury phosphate soaked dataset",16.3,92,50.0,0.09272,47,0.382
+6zo5-assembly1.cif.gz_C Fusidic acid binding to the TM1/TM2 groove of AcrB-G619P_G621P,9.1,109,62.66,0.2334,47,0.382
+6fu9-assembly1.cif.gz_A Complex of rice blast (Magnaporthe oryzae) effector protein AVR-PikD with the HMA domain of Pikm-1 from rice (Oryza sativa),7,99,62.03,0.1716,46,0.353
+2gff-assembly1.cif.gz_A Crystal Structure of Yersinia pestis LsrG,15.5,109,63.29,0.06817,46,0.353
+6ntb-assembly1.cif.gz_B PII-like SbtB from Cyanobium sp PCC 7001 bound to ATP,12.2,114,70.25,0.2807,46,0.353
+4dpo-assembly1.cif.gz_B Crystal structure of a conserved protein MM_1583 from Methanosarcina mazei Go1,6.8,102,61.39,0.2063,46,0.353
+3aa9-assembly1.cif.gz_B Crystal Structure Analysis of the Mutant CutA1 (E61V) from E. coli,8.5,105,64.56,0.1426,46,0.353
+4y65-assembly1.cif.gz_C Crystal structure of E.coli CutA1 C16A/C39A/C79A mutation,8.6,104,64.56,0.1261,46,0.353
+3gsd-assembly1.cif.gz_A 2.05 Angstrom structure of a divalent-cation tolerance protein (CutA) from Yersinia pestis,10.1,108,65.19,0.1517,46,0.353
+3bgu-assembly1.cif.gz_A Crystal structure of a dimeric ferredoxin-like protein of unknown function (tfu_0763) from thermobifida fusca yx at 1.50 A resolution,15.2,105,61.39,0.07249,46,0.353
+2xzw-assembly3.cif.gz_G STRUCTURE OF PII FROM SYNECHOCOCCUS ELONGATUS IN COMPLEX WITH 2- OXOGLUTARATE AT LOW 2-OG CONCENTRATIONS,15.3,98,61.39,0.08199,46,0.353
+3opk-assembly1.cif.gz_B Crystal structure of divalent-cation tolerance protein CutA from Salmonella enterica subsp. enterica serovar Typhimurium str. LT2,8.9,101,61.39,0.2063,46,0.353
+6zm9-assembly1.cif.gz_A PHAGE SAM LYASE IN COMPLEX WITH S-METHYL-5'-THIOADENOSINE,12.7,110,61.39,0.2334,46,0.353
+1eks-assembly1.cif.gz_A ASP128ALA VARIANT OF MOAC PROTEIN FROM E. COLI,16,125,59.49,0.02117,46,0.353
+4u7u-assembly3.cif.gz_P Crystal structure of RNA-guided immune Cascade complex from E.coli,15.4,123,62.03,0.1186,46,0.353
+3isz-assembly1.cif.gz_B Crystal structure of mono-zinc form of succinyl-diaminopimelate desuccinylase from Haemophilus influenzae,8.1,111,62.03,0.2063,46,0.353
+2rhs-assembly1.cif.gz_D PheRS from Staphylococcus haemolyticus- rational protein engineering and inhibitor studies,13.9,86,50.63,0.5523,46,0.353
+6b05-assembly1.cif.gz_A The Crystal Structure of the Ferredoxin Protease FusC E83A mutant in complex with Arabidopsis Ferredoxin,16.3,92,50.0,0.09861,46,0.353
+1f60-assembly1.cif.gz_B CRYSTAL STRUCTURE OF THE YEAST ELONGATION FACTOR COMPLEX EEF1A:EEF1BA,14.4,104,61.39,0.07249,45,0.326
+5a9z-assembly1.cif.gz_BJ Complex of Thermous thermophilus ribosome bound to BipA-GDPCP,17.3,104,63.92,0.2807,45,0.326
+2eey-assembly1.cif.gz_A Structure of GK0241 protein from Geobacillus kaustophilus,16.8,125,58.86,0.09272,45,0.326
+7lgp-assembly1.cif.gz_A DapE enzyme from Shigella flexneri,10.1,187,98.73,0.07709,45,0.326
+2imo-assembly1.cif.gz_A Crystal structure of allantoate amidohydrolase from Escherichia coli at pH 4.6,11.5,182,98.1,0.03063,45,0.326
+7b5p-assembly1.cif.gz_B AcrB in cycloalkane amphipol,10,139,75.95,0.1613,45,0.326
+8i8y-assembly1.cif.gz_B A mutant of the C-terminal complex of proteins 4.1G and NuMA,13.2,68,41.14,0.3174,44,0.301
+1x7v-assembly3.cif.gz_C Crystal structure of PA3566 from Pseudomonas aeruginosa,16.1,105,63.29,0.1261,44,0.301
+6yc7-assembly1.cif.gz_B Structure of adenylylated C. glutamicum GlnK,15,100,61.39,0.05329,44,0.301
+4co0-assembly2.cif.gz_B Structure of PII signaling protein GlnZ from Azospirillum brasilense in complex with adenosine diphosphate,18.6,107,62.03,0.0641,44,0.301
+6yc6-assembly1.cif.gz_B Structure of C. glutamicum GlnK,14.7,102,61.39,0.05011,44,0.301
+4co0-assembly1.cif.gz_A Structure of PII signaling protein GlnZ from Azospirillum brasilense in complex with adenosine diphosphate,19.2,109,62.03,0.0641,44,0.301
+"2ypz-assembly5.cif.gz_E KSHV LANA (ORF73) C-terminal domain, decameric ring: orthorhombic crystal form",14.2,98,60.76,0.2482,44,0.301
+6ywy-assembly1.cif.gz_JJ The structure of the mitoribosome from Neurospora crassa with bound tRNA at the P-site,12.2,172,94.94,0.08199,44,0.301
+6vxm-assembly1.cif.gz_A Cryo-EM structure of Arabidopsis thaliana MSL1,13.4,82,50.63,0.2063,44,0.301
+1ftr-assembly1.cif.gz_D FORMYLMETHANOFURAN:TETRAHYDROMETHANOPTERIN FORMYLTRANSFERASE FROM METHANOPYRUS KANDLERI,13.7,116,67.09,0.2063,44,0.301
+7m6u-assembly1.cif.gz_A Crystal structure of a circular permutation and computationally designed pro-enzyme of carboxypeptidase G2,11.5,121,61.39,0.1049,44,0.301
+1vix-assembly1.cif.gz_B Crystal structure of a putative peptidase T,9.8,122,61.39,0.08199,44,0.301
+2d1c-assembly1.cif.gz_B Crystal Structure Of TT0538 protein from Thermus thermophilus HB8,15,106,62.03,0.4592,44,0.301
+2nuh-assembly1.cif.gz_A Crystal structure of CutA from the phytopathgen bacterium Xylella fastidiosa,5.8,120,74.05,0.5193,43,0.277
+2zom-assembly1.cif.gz_C Crystal structure of CutA1 from Oryza sativa,6.4,108,64.56,0.2639,43,0.277
+6qa2-assembly1.cif.gz_B R80A MUTANT OF NUCLEOSIDE DIPHOSPHATE KINASE FROM MYCOBACTERIUM TUBERCULOSIS,6.8,88,51.27,0.5523,43,0.277
+7q4g-assembly1.cif.gz_E Structure of coproheme decarboxylase from Corynebacterium dipththeriae Y135A mutant in complex with coproheme,9.1,87,50.0,0.2063,43,0.277
+"3u02-assembly1.cif.gz_B Crystal Structure of the tRNA modifier TiaS from Pyrococcus furiosus, Northeast Structural Genomics Consortium Target PfR225",13.5,111,65.82,0.4318,43,0.277
+6p24-assembly1.cif.gz_B Escherichia coli tRNA synthetase,15.6,83,50.0,0.961,43,0.277
+6zof-assembly1.cif.gz_C Fusidic acid binding to the TM7/TM8 groove of AcrB-F380A T protomer,6.4,108,62.66,0.1426,43,0.277
+4zos-assembly2.cif.gz_B 2.20 Angstrom resolution crystal structure of protein YE0340 of unidentified function from Yersinia enterocolitica subsp. enterocolitica 8081],10,109,63.29,0.3174,42,0.254
+"1xbw-assembly2.cif.gz_D 1.9A Crystal Structure of the protein isdG from Staphylococcus aureus aureus, Structural genomics, MCSG",8.3,108,67.09,0.08199,42,0.254
+6y57-assembly1.cif.gz_SU Structure of human ribosome in hybrid-PRE state,15,106,60.76,0.03063,42,0.254
+8ump-assembly1.cif.gz_B T33-ml35 - Designed Tetrahedral Protein Cage Using Machine Learning Algorithms,8.7,103,61.39,0.2482,42,0.254
+4rx6-assembly1.cif.gz_B Structure of B. subtilis GlnK-ATP complex to 2.6 Angstrom,6.9,115,65.82,0.09861,42,0.254
+6qa2-assembly1.cif.gz_F R80A MUTANT OF NUCLEOSIDE DIPHOSPHATE KINASE FROM MYCOBACTERIUM TUBERCULOSIS,5.1,116,60.13,0.799,42,0.254
+6lyp-assembly1.cif.gz_A Cryo-EM structure of AtMSL1 wild type,16.4,97,60.13,0.6246,42,0.254
+6s6y-assembly2.cif.gz_P X-ray crystal structure of the formyltransferase/hydrolase complex (FhcABCD) from Methylorubrum extorquens in complex with methylofuran,7.2,110,49.37,0.8497,42,0.254
+8eau-assembly1.cif.gz_a Yeast VO in complex with Vma21p,7.3,109,67.72,0.9036,42,0.254
+6z12-assembly1.cif.gz_A Salmonella AcrB solubilised in the SMA copolymer,6.6,105,61.39,0.5193,42,0.254
+4c48-assembly1.cif.gz_A-2 Crystal structure of AcrB-AcrZ complex,8.3,108,62.03,0.6246,42,0.254
+6zog-assembly1.cif.gz_C Minocycline binding to the deep binding pocket of AcrB-I38F_I671T,7.2,111,63.92,0.2334,42,0.254
+"3onr-assembly1.cif.gz_B Crystal structure of the calcium chelating immunodominant antigen, calcium dodecin (Rv0379),from Mycobacterium tuberculosis with a novel calcium-binding site",10.6,66,41.77,0.8497,41,0.233
+7nlj-assembly1.cif.gz_A Complex of rice blast (Magnaporthe oryzae) effector protein APikL2A with host target sHMA25 from Setaria italica,7.1,98,61.39,0.359,41,0.233
+5lm7-assembly1.cif.gz_J Crystal structure of the lambda N-Nus factor complex,13.3,105,62.03,0.1716,41,0.233
+2dcl-assembly1.cif.gz_C-2 Structure of PH1503 protein from Pyrococcus Horikoshii OT3,13.3,105,61.39,0.5874,41,0.233
+3bde-assembly1.cif.gz_A Crystal structure of a dabb family protein with a ferredoxin-like fold (mll5499) from mesorhizobium loti maff303099 at 1.79 A resolution,14.1,113,63.92,0.1825,41,0.233
+2ftr-assembly1.cif.gz_B Crystal structure of an ethyl tert-butyl ether d (ethd) family protein (bh0200) from bacillus halodurans c-125 at 1.40 A resolution,11.6,112,61.39,0.2334,41,0.233
+1osc-assembly3.cif.gz_E Crystal structure of rat CUTA1 at 2.15 A resolution,10.8,83,50.0,0.3818,41,0.233
+3gpa-assembly2.cif.gz_D-3 Crystal structure of the Mimivirus NDK N62L mutant complexed with CDP,8.1,123,61.39,0.8497,41,0.233
+1ekr-assembly1.cif.gz_A MOAC PROTEIN FROM E. COLI,14.7,122,58.86,0.05329,41,0.233
+8f5g-assembly1.cif.gz_A NusG-RNA complex,11.1,81,46.84,0.2334,41,0.233
+1sgv-assembly2.cif.gz_B STRUCTURE OF TRNA PSI55 PSEUDOURIDINE SYNTHASE (TRUB),12,100,47.47,0.1825,41,0.233
+3pfo-assembly1.cif.gz_B Crystal structure of a putative acetylornithine deacetylase (RPA2325) from RHODOPSEUDOMONAS PALUSTRIS CGA009 at 1.90 A resolution,9.7,144,63.92,0.1825,41,0.233
+8ate-assembly1.cif.gz_A Galacturonic acid oxidase from Citrus sinensis,9.6,104,61.39,0.194,41,0.233
+6ri3-assembly1.cif.gz_A Dodecin from Streptomyces davaonensis,9.2,65,41.14,0.8497,40,0.214
+2b7c-assembly1.cif.gz_B Yeast guanine nucleotide exchange factor eEF1Balpha K205A mutant in complex with eEF1A,9.8,81,46.84,0.09861,40,0.214
+"5b0d-assembly1.cif.gz_A Polyketide cyclase OAC from Cannabis sativa, Y27W mutant",11,109,60.76,0.3174,40,0.214
+3bb5-assembly2.cif.gz_C CRYSTAL STRUCTURE OF A DIMERIC FERREDOXIN-LIKE PROTEIN OF UNKNOWN FUNCTION (JANN_3925) FROM JANNASCHIA SP. CCS1 AT 2.30 A RESOLUTION,9.4,116,61.39,0.1517,40,0.214
+3bf4-assembly1.cif.gz_B Crystal structure of an ethd-like protein (reut_b5694) from ralstonia eutropha jmp134 at 2.10 A resolution,6,116,63.29,0.4884,40,0.214
+3fbc-assembly2.cif.gz_D-3 Crystal structure of the Mimivirus NDK N62L-R107G double mutant complexed with dTDP,8.1,123,61.39,1.087,40,0.214
+8hdr-assembly1.cif.gz_G Cyanophage Pam3 neck,13.8,108,61.39,0.2807,40,0.214
+4c9d-assembly1.cif.gz_A Cas6 (TTHB231) product complex,13,115,61.39,0.1341,40,0.214
+6vxn-assembly1.cif.gz_A Cryo-EM structure of Arabidopsis thaliana MSL1 A320V,13.4,97,60.13,0.359,40,0.214
+1m5s-assembly1.cif.gz_D Formylmethanofuran:tetrahydromethanopterin fromyltransferase from Methanosarcina barkeri,15.5,103,60.76,0.6246,40,0.214
+4v5j-assembly2.cif.gz_CY Structure of the 70S ribosome bound to Release factor 2 and a substrate analog provides insights into catalysis of peptide release,12.5,127,68.99,0.1186,40,0.214
+6p8t-assembly2.cif.gz_F Acinetobacter baumannii tRNA synthetase in complex with compound 1,12.8,101,61.39,1.39,40,0.214
+2ux9-assembly1.cif.gz_C Crystal structure of the T. thermophilus dodecin R65A mutant,7.6,65,41.14,0.8497,39,0.196
+8ecp-assembly1.cif.gz_B R16A PA0709 with BME modifications,12.6,79,46.84,0.359,39,0.196
+2op5-assembly2.cif.gz_D CRYSTAL STRUCTURE OF A DIMERIC FERREDOXIN-LIKE PROTEIN (JCVI_PEP_1096672785533) FROM UNCULTURED MARINE ORGANISM AT 2.20 A RESOLUTION,8.4,118,67.72,0.09861,39,0.196
+3gp9-assembly2.cif.gz_B-3 Crystal structure of the Mimivirus NDK complexed with GDP,9.3,139,73.42,1.156,39,0.196
+2pgc-assembly1.cif.gz_C Crystal structure of a a marine metagenome protein (jcvi_pep_1096685590403) from uncultured marine organism at 2.53 A resolution,10.4,115,68.35,0.4318,39,0.196
+6zvp-assembly1.cif.gz_D Atomic model of the EM-based structure of the full-length tyrosine hydroxylase in complex with dopamine (residues 40-497) in which the regulatory domain (residues 40-165) has been included only with the backbone atoms,14.4,76,47.47,1.087,39,0.196
+2akw-assembly1.cif.gz_B Crystal Structure of T.Thermophilus Phenylalanyl-tRNA synthetase complexed with p-Cl-Phenylalanine,19.8,101,60.76,1.229,39,0.196
+4k7q-assembly1.cif.gz_A Crystal Structure of AcrB Complexed with Linezolid at 3.5 Resolution,10.8,129,70.89,0.3376,39,0.196
+2vxa-assembly1.cif.gz_A H. halophila dodecin in complex with riboflavin,12.5,64,40.51,1.307,38,0.179
+2v19-assembly1.cif.gz_D Crystal structure of the T. thermophilus dodecin R45A mutant,7.6,65,41.14,0.961,38,0.179
+"1xbw-assembly2.cif.gz_C 1.9A Crystal Structure of the protein isdG from Staphylococcus aureus aureus, Structural genomics, MCSG",6.4,108,67.09,0.09272,38,0.179
+5b08-assembly1.cif.gz_A Polyketide cyclase OAC from Cannabis sativa,9.1,109,60.76,0.3818,38,0.179
+"5b0e-assembly1.cif.gz_A Polyketide cyclase OAC from Cannabis sativa, V59M mutant",9,110,60.76,0.359,38,0.179
+2q3p-assembly1.cif.gz_A Ensemble refinement of the protein crystal structure of At3g17210 from Arabidopsis thaliana,9.6,114,68.35,0.5193,38,0.179
+1q53-assembly1.cif.gz_B SOLUTION STRUCTURE OF HYPOTHETICAL ARABIDOPSIS THALIANA PROTEIN AT3G17210. CENTER FOR EUKARYOTIC STRUCTURAL GENOMICS TARGET 13081,10.6,103,61.39,0.5523,38,0.179
+7phb-assembly1.cif.gz_E 70S ribosome with A- and P-site tRNAs in chloramphenicol-treated Mycoplasma pneumoniae cells,10.6,132,77.22,0.4592,38,0.179
+2vv5-assembly1.cif.gz_F The open structure of MscS,14.9,114,70.25,0.6246,38,0.179
+2apo-assembly1.cif.gz_A Crystal Structure of the Methanococcus jannaschii Cbf5 Nop10 Complex,6.7,104,60.76,0.4884,38,0.179
+2hvy-assembly1.cif.gz_A Crystal structure of an H/ACA box RNP from Pyrococcus furiosus,13.1,114,65.19,0.4592,38,0.179
+4v5e-assembly2.cif.gz_CY Insights into translational termination from the structure of RF2 bound to the ribosome,14.4,125,68.99,0.2194,38,0.179
+2cz8-assembly1.cif.gz_D Crystal Structure of tt0972 protein from Thermus thermophilus,9.2,65,41.14,1.156,37,0.164
+6v3b-assembly1.cif.gz_f Cryo-EM structure of the Acinetobacter baumannii Ribosome: 70S in Empty state,7.6,105,62.03,1.478,37,0.164
+4za1-assembly1.cif.gz_A Crystal Structure of NosA Involved in Nosiheptide Biosynthesis,14.1,78,43.67,0.1825,37,0.164
+"5b0c-assembly1.cif.gz_B Polyketide cyclase OAC from Cannabis sativa, Y27F mutant",11,109,61.39,0.5874,37,0.164
+1osc-assembly3.cif.gz_F Crystal structure of rat CUTA1 at 2.15 A resolution,9.9,101,60.13,0.4592,37,0.164
+4pyd-assembly1.cif.gz_B MoaC in complex with cPMP crystallized in space group P212121,14.6,123,60.76,0.1261,37,0.164
+4pyd-assembly1.cif.gz_A MoaC in complex with cPMP crystallized in space group P212121,14.4,125,58.86,0.1115,37,0.164
+1tel-assembly1.cif.gz_A Crystal structure of a RubisCO-like protein from Chlorobium tepidum,5.3,75,38.61,1.39,37,0.164
+8eas-assembly1.cif.gz_a Yeast VO in complex with Vma12-22p,8.1,98,61.39,1.39,37,0.164
+7tap-assembly1.cif.gz_A Cryo-EM structure of archazolid A bound to yeast VO V-ATPase,7.6,78,48.1,1.891,37,0.164
+2hqc-assembly1.cif.gz_A Conformation of the AcrB Multidrug Efflux Pump in Mutants of the Putative Proton Relay Pathway,9.1,109,62.66,0.7064,37,0.164
+8ecx-assembly1.cif.gz_B PA0709 with glyoxal and BME modifications,10.7,112,64.56,0.406,36,0.15
+3b49-assembly1.cif.gz_A Crystal structure of an uncharacterized conserved protein from Listeria innocua,8.9,178,94.94,0.1825,36,0.15
+7q4f-assembly1.cif.gz_E Structure of coproheme decarboxylase from Corynebacterium dipththeriae W183Y mutant in complex with coproheme,8.7,114,64.56,0.2639,36,0.15
+"6gxo-assembly1.cif.gz_v Cryo-EM structure of a rotated E. coli 70S ribosome in complex with RF3-GDPCP, RF1(GAQ) and P/E-tRNA (State IV)",9.9,121,67.09,0.4318,36,0.15
+2oau-assembly1.cif.gz_G Mechanosensitive Channel of Small Conductance (MscS),14.6,116,70.25,1.229,36,0.15
+4age-assembly1.cif.gz_G MTSSL spin labeled D67C mutant of MscS in the open form,15.6,115,70.25,0.961,36,0.15
+4agf-assembly1.cif.gz_F MTSSL spin labeled L124C mutant of MscS in the open form,15.6,115,70.25,0.961,36,0.15
+4pxc-assembly1.cif.gz_A The crystal structure of AtUAH in complex with (S)-hydroxyglycine,6.9,130,62.66,0.2985,36,0.15
+6fye-assembly1.cif.gz_B-2 The crystal structure of EncM H138T mutant,14.4,104,61.39,1.478,36,0.15
+"4k0j-assembly2.cif.gz_F X-ray crystal structure of a heavy metal efflux pump, crystal form I",7.6,104,61.39,1.778,36,0.15
+1ofd-assembly2.cif.gz_B Glutamate Synthase from Synechocystis sp in complex with 2-Oxoglutarate at 2.0 Angstrom resolution,9,88,47.47,1.778,36,0.15
+2vyx-assembly1.cif.gz_F Crystal structure of the T. thermophilus dodecin W38F mutant,7.6,65,41.14,1.39,35,0.138
+2aar-assembly1.cif.gz_R Structure of trigger factor binding domain in biologically homologous complex with eubacterial ribosome.,18.8,69,37.97,0.7064,35,0.138
+5opt-assembly1.cif.gz_l Structure of KSRP in context of Trypanosoma cruzi 40S,13.6,110,62.03,0.5523,35,0.138
+8amu-assembly1.cif.gz_A RepB pMV158 OBD domain bound to DDR region,11.5,104,62.03,0.8497,35,0.138
+3jqk-assembly1.cif.gz_A Crystal structure of the molybdenum cofactor biosynthesis protein C (TTHA1789) from Thermus Theromophilus HB8 (H32 FORM),15.1,119,61.39,0.2639,35,0.138
+4lub-assembly1.cif.gz_B X-ray structure of prephenate dehydratase from Streptococcus mutans,10.8,101,62.03,2.735,35,0.138
+6j1k-assembly1.cif.gz_B Crystal structure of ribose-5-phosphate isomerase A from Ochrobactrum sp. CSL1,7.8,76,44.94,1.778,35,0.138
+2b3t-assembly1.cif.gz_B Structure of complex between E. coli translation termination factor RF1 and the PrmC methyltransferase,9,144,70.89,0.359,35,0.138
+3bh7-assembly1.cif.gz_B Crystal structure of the RP2-Arl3 complex bound to GDP-AlF4,5.2,114,60.13,2.011,35,0.138
+3lwr-assembly1.cif.gz_A Structure of H/ACA RNP bound to a substrate RNA containing 4SU,12.7,102,60.13,0.7513,35,0.138
+4pxe-assembly1.cif.gz_B The crystal structure of AtUAH in complex with glyoxylate,6,132,62.66,0.3376,35,0.138
+"6wqn-assembly1.cif.gz_F Structure of the 50S subunit of the ribosome from Methicillin Resistant Staphylococcus aureus in complex with the antibiotic, contezolid",14.5,62,38.61,2.909,34,0.126
+"5b0f-assembly1.cif.gz_B Polyketide cyclase OAC from Cannabis sativa, Y72F mutant",10.7,112,60.76,0.7064,34,0.126
+3evw-assembly1.cif.gz_A-2 Crystal structure of the Mimivirus NDK R107G mutant complexed with dTDP,9.9,121,60.76,1.39,34,0.126
+6xub-assembly1.cif.gz_B Structure of coproheme decarboxylase from Corynebacterium diphteriae in complex with monovinyl monopropionyl deuteroheme,7.8,114,64.56,0.5193,34,0.126
+6zyd-assembly1.cif.gz_E YnaI,16.4,85,50.0,1.39,34,0.126
+"6gxn-assembly1.cif.gz_v Cryo-EM structure of an E. coli 70S ribosome in complex with RF3-GDPCP, RF1(GAQ) and Pint-tRNA (State III)",11.2,125,68.35,0.2985,34,0.126
+6c5l-assembly2.cif.gz_CY Conformation of methylated GGQ in the Peptidyl Transferase Center during translation termination (T. thermophilus),10.3,126,68.35,0.4592,34,0.126
+2f7v-assembly1.cif.gz_A Structure of acetylcitrulline deacetylase complexed with one Co,12.3,97,47.47,0.4884,34,0.126
+2hqg-assembly1.cif.gz_A-3 Conformation of the AcrB Multidrug Efflux Pump in Mutants of the Putative Proton Relay Pathway,5.8,103,59.49,0.799,34,0.126
+3oqt-assembly1.cif.gz_C-2 Crystal structure of Rv1498A protein from mycobacterium tuberculosis,7.9,63,39.87,2.419,33,0.116
+2bky-assembly1.cif.gz_A Crystal structure of the Alba1:Alba2 heterodimer from sulfolobus solfataricus,7.4,67,38.61,2.419,33,0.116
+7unw-assembly1.cif.gz_F Pseudomonas aeruginosa 70S ribosome initiation complex bound to IF2-GDPCP (structure II-B),13.3,127,60.76,0.5193,33,0.116
+1rq0-assembly1.cif.gz_C Crystal structure of peptide releasing factor 1,8.7,126,68.99,0.7064,33,0.116
+7pbd-assembly1.cif.gz_E a1b3 GABA-A receptor + GABA,12.5,48,30.38,1.778,33,0.116
+6czm-assembly1.cif.gz_C Crystal structure of Medicago truncatula ATP-phosphoribosyltransferase in tense form,14.1,78,47.47,2.735,33,0.116
+4xlo-assembly1.cif.gz_C Crystal Structure of EncM (crystallized with 4 mM NADPH),14.4,104,61.39,2.139,33,0.116
+6r1e-assembly1.cif.gz_A Structure of dodecin from Streptomyces coelicolor,11.7,68,41.14,1.229,32,0.106
+6gzz-assembly1.cif.gz_J4 T. thermophilus hibernating 100S ribosome (amc),8.9,112,62.66,0.5193,32,0.106
+7msc-assembly1.cif.gz_j Mtb 70SIC in complex with MtbEttA at Pre_R0 state,7.8,115,62.03,0.4318,32,0.106
+8c91-assembly1.cif.gz_S Cryo-EM captures early ribosome assembly in action,8,99,38.61,2.274,32,0.106
+3f44-assembly1.cif.gz_A Crystal structure of putative monooxygenase (YP_193413.1) from Lactobacillus acidophilus NCFM at 1.55 A resolution,8.7,103,60.13,1.39,32,0.106
+8ca7-assembly1.cif.gz_J Omadacycline and spectinomycin bound to the 30S ribosomal subunit head,10,110,62.03,0.406,31,0.098
+3hhl-assembly2.cif.gz_C Crystal structure of methylated RPA0582 protein,10.5,123,65.19,0.5193,31,0.098
+5tcu-assembly1.cif.gz_LK Methicillin sensitive Staphylococcus aureus 70S ribosome,7.6,78,48.73,0.6643,31,0.098
+7raz-assembly1.cif.gz_D Small conductance mechanosensitive channel MscS,11.2,116,70.25,2.735,31,0.098
+6tqo-assembly1.cif.gz_V rrn anti-termination complex,16.3,49,30.38,1.778,31,0.098
+1hqm-assembly1.cif.gz_B CRYSTAL STRUCTURE OF THERMUS AQUATICUS CORE RNA POLYMERASE-INCLUDES COMPLETE STRUCTURE WITH SIDE-CHAINS (EXCEPT FOR DISORDERED REGIONS)-FURTHER REFINED FROM ORIGINAL DEPOSITION-CONTAINS ADDITIONAL SEQUENCE INFORMATION,18.6,59,37.34,1.478,31,0.098
+5aji-assembly1.cif.gz_E MscS D67R1 high resolution,18,83,50.0,3.499,31,0.098
+6l6h-assembly1.cif.gz_B Crystal structure of Lpg0189,5.6,107,62.03,1.891,31,0.098
+8ddj-assembly1.cif.gz_A Open MscS in PC14.1 Nanodiscs,12.3,113,70.25,1.778,31,0.098
+1m5h-assembly2.cif.gz_E Formylmethanofuran:tetrahydromethanopterin formyltransferase from Archaeoglobus fulgidus,12.2,98,60.13,1.891,31,0.098
+6czm-assembly1.cif.gz_F Crystal structure of Medicago truncatula ATP-phosphoribosyltransferase in tense form,12.6,111,66.46,2.572,31,0.098
+6dw0-assembly1.cif.gz_B Cryo-EM structure of the benzodiazepine-sensitive alpha1beta1gamma2S tri-heteromeric GABAA receptor in complex with GABA (Whole map),9.6,52,32.91,2.139,31,0.098
+4v9n-assembly2.cif.gz_CY Crystal structure of the 70S ribosome bound with the Q253P mutant of release factor RF2.,10.4,124,67.09,0.7064,31,0.098
+2mda-assembly1.cif.gz_B The Solution Structure of the Regulatory Domain of Tyrosine Hydroxylase,15.6,83,47.47,0.9036,30,0.09
+6ae2-assembly1.cif.gz_A Crystal structure of Csm3 of the type III-A CRISPR-Cas effector complex,5.4,165,60.76,1.022,30,0.09
+5x5r-assembly1.cif.gz_A Crystal structure of a hydrolase from Listeria innocua,9.4,116,62.03,0.9036,30,0.09
+"3u8l-assembly2.cif.gz_J Crystal structure of the acetylcholine binding protein (AChBP) from Lymnaea stagnalis in complex with NS3570 (1-(5-phenylpyridin-3-yl)-1,4-diazepane)",7.6,39,24.68,3.721,30,0.09
+7xl3-assembly1.cif.gz_B Cryo-EM structure of Pseudomonas aeruginosa RNAP sigmaS holoenzyme complexes with transcription factor SutA (open lobe),24.4,49,30.38,2.419,30,0.09
+7l7b-assembly1.cif.gz_B Clostridioides difficile RNAP with fidaxomicin,19.1,47,29.75,2.011,30,0.09
+1zbt-assembly1.cif.gz_A Crystal structure of Peptide chain release factor 1 (RF-1) (SMU.1085) from Streptococcus mutans at 2.34 A resolution,12.4,129,68.35,0.5874,30,0.09
+7pbd-assembly1.cif.gz_B a1b3 GABA-A receptor + GABA,12.5,48,30.38,2.572,30,0.09
+7oj0-assembly1.cif.gz_8 Cryo-EM structure of 70S ribosome stalled with TnaC peptide and RF2,10,130,68.99,0.6246,30,0.09
+6fyd-assembly1.cif.gz_D The crystal structure of EncM T139V mutant,14.7,102,61.39,3.721,30,0.09
+6fyb-assembly1.cif.gz_A The crystal structure of EncM L144M mutant,14.4,104,61.39,3.499,30,0.09
+"7tmt-assembly1.cif.gz_a V-ATPase from Saccharomyces cerevisiae, State 3",6.8,147,93.04,1.672,30,0.09
+1y9x-assembly1.cif.gz_B Solution structure of Archaeon DNA-binding protein ssh10b,7.6,65,38.61,5.382,29,0.082
+7vba-assembly1.cif.gz_K Structure of the pre state human RNA Polymerase I Elongation Complex,12.9,62,38.61,2.274,29,0.082
+4tlh-assembly1.cif.gz_A Monoclinic Crystal Structure of EutL from Clostridium Perfringens,13.4,97,48.1,1.672,29,0.082
+1rq0-assembly1.cif.gz_A Crystal structure of peptide releasing factor 1,8.8,125,68.99,1.478,29,0.082
+7qnb-assembly1.cif.gz_B Cryo-EM structure of human full-length beta3gamma2 GABA(A)R in complex with GABA and nanobody Nb25,10.6,47,29.75,3.094,29,0.082
+5o8f-assembly1.cif.gz_A Structure of a chimaeric beta3-alpha5 GABAA receptor in complex with nanobody Nb25 and pregnanolone,10.8,37,23.42,4.759,29,0.082
+6czm-assembly1.cif.gz_A Crystal structure of Medicago truncatula ATP-phosphoribosyltransferase in tense form,11.7,111,66.46,3.721,29,0.082
+7khr-assembly1.cif.gz_a Cryo-EM structure of bafilomycin A1-bound intact V-ATPase from bovine brain,9.8,152,94.94,2.735,29,0.082
+5xyu-assembly1.cif.gz_F Small subunit of Mycobacterium smegmatis ribosome,8.3,96,60.13,3.499,28,0.076
+2ek0-assembly1.cif.gz_A Stage V Sporolation Protein S (SPOVS) from Thermus thermophilus Zinc form,12.3,65,39.24,8.28,28,0.076
+"7os7-assembly1.cif.gz_B Circular permutant of ribosomal protein S6, swap helix 2, L75A, A92K mutant",18.2,82,46.84,5.061,28,0.076
+"6i6u-assembly1.cif.gz_B Circular permutant of ribosomal protein S6, adding 9aa to N terminal of P81-82, L75A mutant",19.5,82,46.84,5.061,28,0.076
+8ipd-assembly1.cif.gz_C human nuclear pre-60S ribosomal particle - State C,11.5,138,70.89,0.8497,28,0.076
+7szy-assembly1.cif.gz_A High-resolution structure of the nuclease domain from the main replication protein NS1 of Human Parvovirus B19,5.6,160,77.22,2.011,28,0.076
+3g2e-assembly1.cif.gz_D Structure of putative OORC subunit of 2-oxoglutarate:acceptor oxidoreductase from Campylobacter jejuni,4.5,66,41.14,3.094,28,0.076
+3sh1-assembly2.cif.gz_J Ac-AChBP ligand binding domain mutated to human alpha-7 nAChR,12.5,40,24.05,3.29,28,0.076
+"3i82-assembly1.cif.gz_A Ethanolamine Utilization Microcompartment Shell Subunit, EutL Closed Form",16.6,78,49.37,5.061,28,0.076
+7a46-assembly1.cif.gz_A small conductance mechanosensitive channel YbiO,12.6,95,50.63,2.139,28,0.076
+8syi-assembly1.cif.gz_B Cyanobacterial RNAP-EC,20.8,48,29.75,2.909,28,0.076
+6skw-assembly2.cif.gz_BBB Crystal structure of the Legionella pneumophila type II secretion system substrate NttE,8.3,108,62.03,2.572,28,0.076
+3t9n-assembly1.cif.gz_A Crystal structure of a membrane protein,8.6,92,50.63,2.419,28,0.076
+"6d6t-assembly1.cif.gz_C Human GABA-A receptor alpha1-beta2-gamma2 subtype in complex with GABA and flumazenil, conformation B",9.4,53,33.54,3.094,28,0.076
+6czm-assembly1.cif.gz_D Crystal structure of Medicago truncatula ATP-phosphoribosyltransferase in tense form,13.8,108,66.46,2.735,28,0.076
+4tnw-assembly1.cif.gz_A C. elegans glutamate-gated chloride channel (GluCl) in complex with Fab and POPC in a lipid-modulated conformation,10.2,39,24.68,4.475,28,0.076
+6vvt-assembly1.cif.gz_B Crystal structure of a Mycobacterium smegmatis transcription initiation complex with Rifampicin-resistant RNA polymerase and antibiotic Sorangicin,16.6,48,29.75,3.29,27,0.069
+8hvr-assembly1.cif.gz_A Cryo-EM structure of AfsR-dependent transcription activation complex with afsS promoter,12.5,48,29.75,3.29,27,0.069
+4c8y-assembly1.cif.gz_B Cas6 (TTHA0078) substrate mimic complex,10.6,113,62.03,1.229,27,0.069
+6fbv-assembly1.cif.gz_B Single particle cryo em structure of Mycobacterium tuberculosis RNA polymerase in complex with Fidaxomicin,17.7,62,37.34,2.139,27,0.069
+3t9n-assembly1.cif.gz_D Crystal structure of a membrane protein,10.7,121,70.89,1.891,27,0.069
+7qne-assembly1.cif.gz_B Cryo-EM structure of human full-length synaptic alpha1beta3gamma2 GABA(A)R in complex with Ro15-4513 and megabody Mb38,10.6,47,29.75,4.208,27,0.069
+"6f5e-assembly1.cif.gz_B Crystal structure of DARPin-DARPin rigid fusion, variant DD_D12_10_47 in complex JNK1a1 and JIP1 peptide",11.5,69,40.51,4.475,27,0.069
+6fyc-assembly1.cif.gz_B-2 The crystal structure of EncM L144M mutant complex with dioxygen under 15 bars O2 pressure,14.4,104,61.39,5.061,27,0.069
+6fyg-assembly1.cif.gz_A The crystal structure of EncM V135T mutant,14.7,102,61.39,5.724,27,0.069
+5d79-assembly2.cif.gz_B Structure of BBE-like #28 from Arabidopsis thaliana,10.7,102,61.39,2.909,27,0.069
+6f74-assembly4.cif.gz_D Crystal structure of VAO-type flavoprotein MtVAO713 from Myceliophthora thermophila C1,9.9,111,60.76,2.909,27,0.069
+6ae2-assembly1.cif.gz_B Crystal structure of Csm3 of the type III-A CRISPR-Cas effector complex,4.2,163,60.76,2.139,26,0.063
+7xyb-assembly1.cif.gz_B The cryo-EM structure of an AlpA-loaded complex,23.5,51,29.75,2.572,26,0.063
+8igs-assembly1.cif.gz_H Cryo-EM structure of RNAP-promoter open complex at lambda promoter PRE,14.5,48,30.38,4.759,26,0.063
+"5oaj-assembly1.cif.gz_B Crystal structure of mutant AChBP in complex with tropisetron (T53F, Q74R, Y110A, I135S, G162E)",14.6,41,24.68,3.499,26,0.063
+8h40-assembly1.cif.gz_D Cryo-EM structure of the transcription activation complex NtcA-TAC,18.7,48,29.75,4.208,26,0.063
+6hug-assembly1.cif.gz_E CryoEM structure of human full-length alpha1beta3gamma2L GABA(A)R in complex with picrotoxin and megabody Mb38.,12,50,31.65,4.759,26,0.063
+8bej-assembly1.cif.gz_A GABA-A receptor a5 homomer - a5V3 - APO,8.1,37,23.42,6.884,26,0.063
+6a96-assembly1.cif.gz_A Cryo-EM structure of the human alpha5beta3 GABAA receptor in complex with GABA and Nb25,7.8,38,24.05,7.321,26,0.063
+2cja-assembly1.cif.gz_B Crystal structure of Methanosarcina barkeri seryl-tRNA synthetase complexed with ATP,7.5,133,72.78,1.307,26,0.063
+8iqh-assembly1.cif.gz_H Structure of Full-Length AsfvPrimPol in Apo-Form,15.3,130,62.66,0.8497,26,0.063
+5ehk-assembly1.cif.gz_B Crystal structure of tRNA dependent lantibiotic dehydratase MibB from Microbispora sp. 107891,8.8,102,60.13,4.208,26,0.063
+"6qib-assembly1.cif.gz_A The crystal structure of Pol2CORE in complex with DNA and an incoming nucleotide, carrying an Fe-S cluster",14.1,85,50.0,6.474,26,0.063
+2vx9-assembly1.cif.gz_A H. salinarum dodecin E45A mutant,9,66,40.51,6.087,25,0.057
+2ifx-assembly1.cif.gz_A Crystal structure of a putative 4-methylmuconolactone methylisomerase (YP_295714.1) from Ralstonia eutropha JMP134 at 2.00 A resolution,10.9,91,46.84,4.208,25,0.057
+3vgv-assembly7.cif.gz_N E134A mutant nucleoside diphosphate kinase derived from Halomonas sp. 593,5.6,106,46.84,3.29,25,0.057
+4mey-assembly2.cif.gz_G Crystal structure of Escherichia coli RNA polymerase holoenzyme,14.2,49,29.75,4.475,25,0.057
+5uh8-assembly1.cif.gz_A Crystal structure of Mycobacterium tuberculosis transcription initiation complex containing 4nt RNA,16.6,48,29.75,4.208,25,0.057
+6dcf-assembly1.cif.gz_B Crystal structure of a Mycobacterium smegmatis transcription initiation complex with Rifampicin-resistant RNA polymerase and bound to kanglemycin A,16.6,48,29.75,4.759,25,0.057
+6kop-assembly1.cif.gz_B Mycobacterium tuberculosis initial transcription complex comprising sigma H and 5'-OH RNA of 9 nt,18.7,48,29.75,6.087,25,0.057
+6kon-assembly1.cif.gz_B Mycobacterium tuberculosis initial transcription complex comprising sigma H and 5'-OH RNA of 5 nt,18.7,48,29.75,5.061,25,0.057
+2bx6-assembly1.cif.gz_A Crystal Structure of the human Retinitis Pigmentosa protein 2 (RP2),4.5,111,60.13,7.321,25,0.057
+8dy9-assembly1.cif.gz_B Streptomyces venezuelae RNAP unconstrained open promoter complex with WhiA and WhiB transcription factors,16.3,61,36.71,2.735,25,0.057
+7qn5-assembly1.cif.gz_B Cryo-EM structure of human full-length extrasynaptic alpha4beta3delta GABA(A)R in complex with nanobody Nb25,9.4,53,33.54,4.759,25,0.057
+"4cof-assembly1.cif.gz_E Crystal structure of a human gamma-aminobutyric acid receptor, the GABA(A)R-beta3 homopentamer",8.7,57,34.81,3.957,25,0.057
+"8foi-assembly1.cif.gz_B Native GABA-A receptor from the mouse brain, alpha1-beta2-gamma2 subtype, in complex with GABA and allopregnanolone",11.1,54,32.91,5.061,25,0.057
+3eni-assembly1.cif.gz_A Crystal structure of the Fenna-Matthews-Olson Protein from Chlorobaculum Tepidum,15.9,44,27.85,4.759,25,0.057
+5h8z-assembly1.cif.gz_A Crystal structure of the C49A C353A mutant Fenna-Matthews-Olson Protein from Chlorobaculum Tepidum,11.6,77,48.73,2.139,25,0.057
+6fyf-assembly3.cif.gz_C The crystal structure of EncM V135M mutant,14.7,102,61.39,7.786,25,0.057
+8b67-assembly1.cif.gz_A The crystal structure of M644G variant of DNA Pol Epsilon containing CTP in the polymerase active site,12.9,85,50.0,8.28,25,0.057
+1mog-assembly1.cif.gz_A Crystal structure of H. salinarum dodecin,7.6,65,39.87,7.786,24,0.051
+"1nfh-assembly1.cif.gz_B-2 Structure of a Sir2 substrate, alba, reveals a mechanism for deactylation-induced enhancement of DNA-binding",9.8,61,37.34,6.087,24,0.051
+8c96-assembly1.cif.gz_S Cryo-EM captures early ribosome assembly in action,9.9,101,38.61,6.087,24,0.051
+2q3v-assembly1.cif.gz_B Ensemble refinement of the protein crystal structure of gene product from Arabidopsis thaliana At2g34160,9.3,75,46.84,7.321,24,0.051
+2qlw-assembly1.cif.gz_A Crystal structure of rhamnose mutarotase RhaU of Rhizobium leguminosarum,8.6,115,63.92,2.274,24,0.051
+6aes-assembly2.cif.gz_B Crystal structure of Nucleoside diphosphate kinase from Pseudomonas aeruginosa at 3.55 A resolution.,4.6,129,60.76,8.28,24,0.051
+8gzg-assembly1.cif.gz_B Cryo-EM structure of Synechocystis sp. PCC 6803 RPitc,17,47,29.75,4.475,24,0.051
+2y7y-assembly1.cif.gz_A APLYSIA CALIFORNICA ACHBP IN APO STATE,13.8,36,22.78,5.724,24,0.051
+5ui8-assembly1.cif.gz_H structure of sigmaN-holoenzyme,16.3,49,30.38,5.724,24,0.051
+6koq-assembly1.cif.gz_A Mycobacterium tuberculosis initial transcription complex comprising sigma H and 5'-OH RNA of 10 nt,17,47,29.75,3.721,24,0.051
+4yg2-assembly1.cif.gz_B X-ray crystal structur of Escherichia coli RNA polymerase sigma70 holoenzyme,16.3,49,30.38,6.087,24,0.051
+8gzh-assembly1.cif.gz_A Cryo-EM structure of Synechocystis sp. PCC 6803 CTP-bound RPitc,16.6,48,29.75,5.724,24,0.051
+7qxi-assembly1.cif.gz_B Cryo-EM structure of RNA polymerase-sigma54 holo enzyme with promoter DNA closed complex,14.5,48,30.38,6.474,24,0.051
+7p5x-assembly1.cif.gz_AA Mycobacterial RNAP with transcriptional activator PafBC,16.6,48,29.75,4.759,24,0.051
+4noi-assembly1.cif.gz_A 2.17 Angstrom Crystal Structure of DNA-directed RNA Polymerase Subunit Alpha from Campylobacter jejuni.,18,50,30.38,1.891,24,0.051
+4c97-assembly2.cif.gz_B Cas6 (TTHA0078) H37A mutant,12.1,115,62.03,2.011,24,0.051
+8iqd-assembly4.cif.gz_D Crystal structure of AsfvPrimPol N-terminal Prim/Pol domain in complex with Mn2+ and dCTP,13,92,48.73,2.572,24,0.051
+4c9d-assembly1.cif.gz_B Cas6 (TTHB231) product complex,12.6,95,50.0,2.011,24,0.051
+8igr-assembly1.cif.gz_G Cryo-EM structure of CII-dependent transcription activation complex,17.6,51,30.38,3.721,24,0.051
+"7qn9-assembly1.cif.gz_B Cryo-EM structure of human full-length extrasynaptic alpha4beta3delta GABA(A)R in complex with GABA, histamine and nanobody Nb25 in a pre-open/closed state",9.4,53,33.54,5.382,24,0.051
+"3v3v-assembly1.cif.gz_A Structural and functional analysis of quercetagetin, a natural JNK1 inhibitor",11.5,69,40.51,5.724,24,0.051
+7e2v-assembly1.cif.gz_B Crystal structure of MaDA-3,6.9,101,60.13,5.382,24,0.051
+7e2v-assembly1.cif.gz_A Crystal structure of MaDA-3,7.8,102,61.39,6.474,24,0.051
+6jqh-assembly2.cif.gz_B Crystal structure of MaDA,8.4,107,62.03,5.061,24,0.051
+2nck-assembly1.cif.gz_R CRYSTAL STRUCTURE OF MYXOCOCCUS XANTHUS NUCLEOSIDE DIPHOSPHATE KINASE AND ITS INTERACTION WITH A NUCLEOTIDE SUBSTRATE AT 2.0 ANGSTROMS RESOLUTION,4.9,81,37.34,4.475,23,0.045
+7tmu-assembly4.cif.gz_D Crystal Structure of the Protein of Unknown Function YPO0625 from Yersinia pestis,10.6,131,50.63,2.011,23,0.045
+6hma-assembly1.cif.gz_F Improved model derived from cryo-EM map of Staphylococcus aureus large ribosomal subunit,12.1,82,48.1,3.499,23,0.045
+4v70-assembly1.cif.gz_BF E. coli 70S-fMetVal-tRNAVal-tRNAfMet complex in intermediate pre-translocation state (pre3),13.5,81,49.37,3.29,23,0.045
+4kn4-assembly1.cif.gz_B X-ray crystal structure of the Escherichia coli RNA polymerase in complex with Benzoxazinorifamycin-2b,16.3,49,30.38,7.321,23,0.045
+"6j0n-assembly1.cif.gz_b Cryo-EM Structure of an Extracellular Contractile Injection System, baseplate in extended state, refined in C6 symmetry",13.4,104,46.2,7.321,23,0.045
+4hw9-assembly1.cif.gz_E Crystal Structure of Helicobacter pylori MscS (Closed State),12.3,113,68.99,4.759,23,0.045
+3t9n-assembly1.cif.gz_E Crystal structure of a membrane protein,11.4,122,70.89,3.499,23,0.045
+6i53-assembly1.cif.gz_E Cryo-EM structure of the human synaptic alpha1-beta3-gamma2 GABAA receptor in complex with Megabody38 in a lipid nanodisc,12,50,31.65,6.884,23,0.045
+4tnv-assembly1.cif.gz_B C. elegans glutamate-gated chloride channel (GluCl) in complex with Fab in a non-conducting conformation,11.1,36,22.78,7.786,23,0.045
+"3jae-assembly1.cif.gz_A Structure of alpha-1 glycine receptor by single particle electron cryo-microscopy, glycine-bound state",10.5,38,23.42,9.959,23,0.045
+5eou-assembly2.cif.gz_B Pseudomonas aeruginosa PilM:PilN1-12 bound to ATP,13.4,82,47.47,5.724,23,0.045
+4ud8-assembly1.cif.gz_A AtBBE15,10.4,163,98.1,2.572,23,0.045
+"7fdc-assembly1.cif.gz_Q CryoEM Structures of Reconstituted V-ATPase, state3",6.8,87,52.53,3.499,23,0.045
+2yj0-assembly1.cif.gz_A X-ray structure of chemically engineered Mycobacterium tuberculosis Dodecin,7.3,68,41.14,6.884,22,0.04
+7kpf-assembly1.cif.gz_F NME2 bound to myristoyl-CoA,6.2,64,36.71,9.365,22,0.04
+6wl5-assembly4.cif.gz_D Crystal structure of EcmrR C-terminal domain,7.7,77,40.51,4.759,22,0.04
+"8fvh-assembly1.cif.gz_b Pseudomonas phage E217 neck (portal, head-to-tail connector, collar and gateway proteins)",7.2,96,60.13,3.094,22,0.04
+3sq9-assembly1.cif.gz_B Crystal Structures of the Ligand Binding Domain of a Pentameric Alpha7 Nicotinic Receptor Chimera,10,40,23.42,5.724,22,0.04
+"4qaa-assembly1.cif.gz_B X-RAY STRUCTURE OF ACETYLCHOLINE BINDING PROTEIN (ACHBP) IN COMPLEX WITH 6-(4-Methoxyphenyl)-N4-octylpyrimidine-2,4-diamine",7.8,38,24.05,8.806,22,0.04
+8gzh-assembly1.cif.gz_B Cryo-EM structure of Synechocystis sp. PCC 6803 CTP-bound RPitc,16.3,49,29.75,5.382,22,0.04
+8h3v-assembly1.cif.gz_D Cryo-EM structure of the full transcription activation complex NtcA-NtcB-TAC,18.7,48,29.75,6.884,22,0.04
+6czm-assembly1.cif.gz_B Crystal structure of Medicago truncatula ATP-phosphoribosyltransferase in tense form,12.6,111,66.46,9.365,22,0.04
+4jk1-assembly1.cif.gz_A X-ray crystal structure of Escherichia coli sigma70 holoenzyme in complex with Guanosine tetraphosphate (ppGpp),16,50,30.38,2.419,22,0.04
+"8g4x-assembly1.cif.gz_E Native GABA-A receptor from the mouse brain, meta-alpha1-alpha3-beta2-gamma2 subtype, in complex with GABA and allopregnanolone",8.7,57,34.81,6.884,22,0.04
+"7a5v-assembly1.cif.gz_A CryoEM structure of a human gamma-aminobutyric acid receptor, the GABA(A)R-beta3 homopentamer, in complex with histamine and megabody Mb25 in lipid nanodisc",9.4,53,33.54,7.321,22,0.04
+8bgi-assembly1.cif.gz_B GABA-A receptor a5 homomer - a5V1 - Flumazenil,7.6,78,34.18,6.474,22,0.04
+5eox-assembly1.cif.gz_A Pseudomonas aeruginosa PilM bound to ADP,14.8,81,47.47,3.957,22,0.04
+6w08-assembly1.cif.gz_A Crystal Structure of Motility Associated Killing Factor E from Vibrio cholerae,11.2,71,41.14,2.274,22,0.04
+5eoy-assembly1.cif.gz_A Pseudomonas aeruginosa SeMet-PilM bound to ADP,14.8,81,47.47,3.957,22,0.04
+"6his-assembly1.cif.gz_A Mouse serotonin 5-HT3 receptor, tropisetron-bound, T conformation",12.9,54,33.54,5.382,22,0.04
+5hhz-assembly1.cif.gz_A Crystal structure of maize cytokinin oxidase/dehydrogenase 4 (ZmCKO4) in complex with 6-(3-methylpyrrol-1-yl)-9H-purine,10,100,60.13,8.28,22,0.04
+"4k5r-assembly2.cif.gz_B-3 The 2.0 angstrom crystal structure of MTMOIV, a baeyer-villiger monooxygenase from the mithramycin biosynthetic pathway in streptomyces argillaceus.",10.1,99,62.03,3.499,22,0.04
+4ud8-assembly2.cif.gz_B AtBBE15,9.7,103,61.39,4.208,22,0.04
+6dd5-assembly2.cif.gz_B Crystal Structure of the Cas6 Domain of Marinomonas mediterranea MMB-1 Cas6-RT-Cas1 Fusion Protein,12.6,103,60.76,5.382,22,0.04
+3ggn-assembly3.cif.gz_B Crystal structure of DR_A0006 from Deinococcus radiodurans. Northeast Structural Genomics Consortium Target DrR147D,10.6,131,50.63,6.474,21,0.034
+3r6p-assembly1.cif.gz_A Crystal structure of abscisic acid-bound PYL10,7.6,52,31.01,8.806,21,0.034
+2wn9-assembly1.cif.gz_D Crystal structure of Aplysia ACHBP in complex with 4-0H-DMXBA,14.2,35,22.15,4.475,21,0.034
+2p8j-assembly1.cif.gz_A Crystal structure of S-adenosylmethionine-dependent methyltransferase (NP_349143.1) from Clostridium acetobutylicum at 2.00 A resolution,9.8,51,32.28,7.786,21,0.034
+"8e6z-assembly1.cif.gz_D Escherichia coli Rho-dependent transcription pre-termination complex containing 18 nt long RNA spacer, dC75 rut mimic RNA, Mg-ADP-BeF3, and NusG; TEC part",18,50,30.38,2.909,21,0.034
+5zx3-assembly1.cif.gz_B Mycobacterium tuberculosis RNA polymerase holoenzyme with ECF sigma factor sigma H,16.3,49,29.75,6.474,21,0.034
+5ax9-assembly3.cif.gz_C Crystal structure of the kinase domain of human TRAF2 and NCK-interacting protein kinase in complex with compund 9,15.5,58,36.08,4.208,21,0.034
+7m6p-assembly1.cif.gz_A Full length alpha1 Glycine receptor in presence of 1mM Glycine,11.7,51,32.28,8.28,21,0.034
+2cim-assembly1.cif.gz_A Crystal structure of Methanosarcina barkeri seryl-tRNA synthetase,8.9,134,72.15,5.382,21,0.034
+6wjv-assembly1.cif.gz_A Structure of the Saccharomyces cerevisiae polymerase epsilon holoenzyme,12.7,86,50.0,9.959,21,0.034
+"5oal-assembly2.cif.gz_G Crystal structure of mutant AChBP in complex with strychnine (T53F, Q74R, Y110A, I135S, G162E)",13.1,38,24.05,4.759,20,0.029
+"4wv9-assembly1.cif.gz_B Crystal structure of acetylcholine binding protein (AChBP) from Aplysia Californica in complex with click chemistry compound (3-exo)-8,8-dimethyl-3-[4-(pyridin-4-yl)-1H-1,2,3-triazol-1-yl]-8-azoniabicyclo[3.2.1]octane",17.1,35,20.89,9.365,20,0.029
+3u27-assembly1.cif.gz_C Crystal structure of ethanolamine utilization protein EutL from Leptotrichia buccalis C-1013-b,11.1,99,48.1,4.759,20,0.029
+6cce-assembly1.cif.gz_B Crystal structure of a Mycobacterium smegmatis RNA polymerase transcription initiation complex with inhibitor Kanglemycin A,20.4,49,29.75,8.806,20,0.029
+8dkc-assembly1.cif.gz_B P. gingivalis RNA Polymerase,18.7,48,29.75,8.806,20,0.029
+3udc-assembly1.cif.gz_B Crystal structure of a membrane protein,9.1,87,50.0,5.724,20,0.029
+"6x6t-assembly1.cif.gz_AD Cryo-EM structure of an Escherichia coli coupled transcription-translation complex B1 (TTC-B1) containing an mRNA with a 24 nt long spacer, transcription factors NusA and NusG, and fMet-tRNAs at P-site and E-site",18,50,30.38,3.721,20,0.029
+7pc0-assembly1.cif.gz_B GABA-A receptor bound by a-Cobratoxin,9.7,41,24.68,6.474,20,0.029
+5eox-assembly1.cif.gz_B Pseudomonas aeruginosa PilM bound to ADP,14.8,81,47.47,7.321,20,0.029
+7vrt-assembly1.cif.gz_bq-5 The unexpanded head structure of phage T4,9.5,42,26.58,2.909,20,0.029
+6wxe-assembly1.cif.gz_2 Cryo-EM reconstruction of VP5*/VP8* assembly from rhesus rotavirus particles - Upright conformation,11.4,35,22.15,4.475,20,0.029
+7uqo-assembly1.cif.gz_A-2 Pathogenesis related 10-10 (S)-tetrahydropapaverine complex,12.9,62,31.01,3.29,19,0.024
+8eon-assembly1.cif.gz_o Pseudomonas phage E217 baseplate complex,10.3,77,40.51,9.959,19,0.024
+6c9y-assembly1.cif.gz_B Cryo-EM structure of E. coli RNAP sigma70 holoenzyme,16,50,30.38,5.724,19,0.024
+"1pzp-assembly1.cif.gz_A TEM-1 Beta-Lactamase in Complex with a Novel, Core-Disrupting, Allosteric Inhibitor",16.2,80,44.3,4.475,19,0.024
+7r3w-assembly3.cif.gz_C Crystal structure of the albicidin resistance protein STM3175 from Salmonella typhimurium,11.1,72,40.51,5.724,19,0.024
+"8dn4-assembly1.cif.gz_D Cryo-EM structure of human Glycine Receptor alpha-1 beta heteromer, glycine-bound state3(desensitized state)",7.6,78,31.65,8.806,19,0.024
+6mez-assembly2.cif.gz_B X-ray structure of the Fenna-Matthews-Olsen antenna complex from Prosthecochloris aestuarii,11.7,85,53.8,4.475,19,0.024
+6w1m-assembly1.cif.gz_A Cryo-EM structure of 5HT3A receptor in presence of Ondansetron,12.9,62,33.54,6.474,19,0.024
+"8fsb-assembly1.cif.gz_B Full-length mouse 5-HT3A receptor in complex with serotonin, open-like",14,71,39.24,6.087,19,0.024
+7ekp-assembly1.cif.gz_A human alpha 7 nicotinic acetylcholine receptor bound to EVP-6124,12.7,55,32.28,9.365,19,0.024
+7uqn-assembly1.cif.gz_A-2 Pathogenesis related 10-10 noscapine complex,11.6,43,24.68,6.474,18,0.02
+6ka2-assembly1.cif.gz_B Crystal structure of a Thebaine synthase from Papaver somniferum in complex with TBN,4.9,142,50.63,7.786,18,0.02
+7kjk-assembly1.cif.gz_A5 The Neck region of Phage XM1 (6-fold symmetry),9.8,112,63.92,7.786,18,0.02
+"6y5b-assembly1.cif.gz_B 5-HT3A receptor in Salipro (apo, asymmetric)",11.2,80,33.54,8.806,18,0.02
+4pir-assembly1.cif.gz_A X-ray structure of the mouse serotonin 5-HT3 receptor,11.2,80,33.54,8.806,18,0.02
+2yfl-assembly1.cif.gz_I Crystal Structure of Biphenyl dioxygenase variant RR41 with 2-chloro dibenzofuran,18.6,43,26.58,3.721,18,0.02
+6jqh-assembly1.cif.gz_A Crystal structure of MaDA,12.7,118,65.82,8.806,18,0.02
+7df8-assembly1.cif.gz_A full length hNPC1L1-Apo,8.5,70,37.34,9.365,18,0.02
+5y6g-assembly1.cif.gz_A PilZ domain with c-di-GMP of YcgR from Escherichia coli,8.6,58,36.08,8.806,17,0.016
+5bp0-assembly1.cif.gz_B X-ray crystal structure of Lymnaea stagnalis acetylcholine binding protein (Ls-AChBP) in complex with 5-Fluoronicotine (TI-4650),12.8,39,23.42,7.321,17,0.016
+6n60-assembly1.cif.gz_B Escherichia coli RNA polymerase sigma70-holoenzyme bound to upstream fork promoter DNA and Microcin J25 (MccJ25),14,50,29.75,5.382,17,0.016
+5f9p-assembly2.cif.gz_B Crystal structure study of anthrone oxidase-like protein,12.9,77,46.84,6.884,17,0.016
+4c98-assembly1.cif.gz_A-2 Thermus thermophilus Cas6 (TTHB231),13.1,91,47.47,3.29,17,0.016
+3eoj-assembly1.cif.gz_A Fmo protein from Prosthecochloris Aestuarii 2K AT 1.3A Resolution,11.6,77,48.73,7.786,17,0.016
+"6hio-assembly1.cif.gz_A Mouse serotonin 5-HT3 receptor, serotonin-bound, I1 conformation",14.2,56,33.54,7.786,17,0.016
+8cc7-assembly1.cif.gz_B Mouse serotonin 5-HT3A receptor in complex with PZ-1939,11.2,80,33.54,9.959,17,0.016
+6ssp-assembly2.cif.gz_I Structure of the pentameric ligand-gated ion channel ELIC in complex with a NAM nanobody,14.5,55,33.54,5.724,16,0.014
+7ye1-assembly1.cif.gz_A The cryo-EM structure of C. crescentus GcrA-TACup,20,50,30.38,9.365,16,0.014
+3f08-assembly1.cif.gz_A Crystal structure of the putative uncharacterized protein Q6HG14 from Bacilllus thuringiensis. Northeast Structural Genomics Consortium target BuR153.,9.6,52,30.38,9.365,15,0.011
+6jnx-assembly1.cif.gz_B Cryo-EM structure of a Q-engaged arrested complex,16,50,29.75,7.786,15,0.011
+5o7h-assembly1.cif.gz_F Structure of the Cascade-I-Fv complex from Shewanella putrefaciens,9.2,65,37.97,9.365,15,0.011
+8gmo-assembly1.cif.gz_AD Bacteriophage T4 capsid shell containing 9DE insertions into the gp23* major capsid protein subunits,3.2,31,18.99,9.365,15,0.011
+8em6-assembly1.cif.gz_B-40 Bacteriophage HRP29 Procapsid Icosohedral Reconstruction,9.6,31,19.62,8.806,14,0.01
+3j7v-assembly1.cif.gz_G Capsid Expansion Mechanism Of Bacteriophage T7 Revealed By Multi-State Atomic Models Derived From Cryo-EM Reconstructions,16.6,36,22.78,9.959,14,0.01

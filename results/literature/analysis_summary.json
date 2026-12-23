@@ -1,0 +1,42 @@
+{
+  "raw_sequences": 41,
+  "accepted_unique_aligned_sequences": 31,
+  "region_summary": {
+    "core": {
+      "n_positions": 127,
+      "mean_reference_identity_pct": 40.27,
+      "mean_entropy_conservation": 0.4962
+    },
+    "pocket": {
+      "n_positions": 14,
+      "mean_reference_identity_pct": 71.3,
+      "mean_entropy_conservation": 0.7988
+    },
+    "loop1": {
+      "n_positions": 8,
+      "mean_reference_identity_pct": 48.46,
+      "mean_entropy_conservation": 0.6732
+    },
+    "loop2": {
+      "n_positions": 10,
+      "mean_reference_identity_pct": 40.86,
+      "mean_entropy_conservation": 0.4995
+    },
+    "loop3": {
+      "n_positions": 13,
+      "mean_reference_identity_pct": 62.08,
+      "mean_entropy_conservation": 0.6272
+    },
+    "all": {
+      "n_positions": 158,
+      "mean_reference_identity_pct": 42.52,
+      "mean_entropy_conservation": 0.5161
+    }
+  },
+  "pdb_count": 56,
+  "pdb_classes": {
+    "organic_ligand_complex": 42,
+    "metal_only": 2,
+    "apo_or_no_organic_ligand": 12
+  }
+}
